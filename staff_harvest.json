@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T07:07:29.533Z",
+  "generated_at": "2026-12-01T23:40:06.348Z",
   "source": "mal_anime.json + mal_manga.json (alle bewerteten Titel) x AniList GraphQL Staff",
   "purpose": "Autoren-/Staff-Anker-Analyse: Mangaka, LN-Autoren, Regie, Charakterdesign, Series Composition, Studios je bewertetem Titel + Haeufigkeits-Aggregate",
   "concept_reference": "Knowledge anime-manga/autoren-staff-analyse.md (Erst-Analyse 02.11.2026: extreme Streuung, Studios/Design nur als Sekundaer-Indikator)",
-  "count_manga": 388,
+  "count_manga": 390,
   "count_anime": 510,
   "aggregates": {
     "mangaka_freq": [
@@ -42,6 +42,12 @@
         "count": 2,
         "mean_score": 9,
         "hi_count": 2
+      },
+      {
+        "name": "Takako Shimura",
+        "count": 2,
+        "mean_score": 8.5,
+        "hi_count": 1
       },
       {
         "name": "You Midorikawa",
@@ -932,12 +938,6 @@
         "hi_count": 0
       },
       {
-        "name": "Takako Shimura",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
         "name": "Jeiichi Kaidou",
         "count": 1,
         "mean_score": 8,
@@ -1281,6 +1281,12 @@
       },
       {
         "name": "Yasaiko Midorihana",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Aogiri Makoto ",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2807,6 +2813,12 @@
       },
       {
         "name": "Fehu Kazuno",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Yuu Shimizu",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -15188,7 +15200,7 @@
       "title": "Isekai Mofumofu Café",
       "score": 8,
       "status": "reading",
-      "volumes_read": 3,
+      "volumes_read": 4,
       "anilist_title": "Isekai Mofumofu Cafe",
       "mangaka": [
         {
@@ -15220,6 +15232,26 @@
         {
           "name": "Fehu Kazuno",
           "role": "Original Story"
+        }
+      ]
+    },
+    {
+      "id": 124919,
+      "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "mangaka": [
+        {
+          "name": "Aogiri Makoto ",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Yuu Shimizu",
+          "role": "Original Creator"
         }
       ]
     },
@@ -17385,6 +17417,21 @@
         {
           "name": "Sakana Uozumi",
           "role": "Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
+      "id": 120410,
+      "title": "Otona ni Nattemo",
+      "score": 9,
+      "status": "reading",
+      "volumes_read": 2,
+      "anilist_title": "Otona ni Nattemo",
+      "mangaka": [
+        {
+          "name": "Takako Shimura",
+          "role": "Story & Art"
         }
       ],
       "original_story": []
@@ -22556,7 +22603,7 @@
       "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
       "score": 9,
       "status": "watching",
-      "episodes_watched": 8,
+      "episodes_watched": 9,
       "anilist_title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "studios": [
         "diomedéa"
@@ -35448,7 +35495,7 @@
       "title": "Tensei Goblin dakedo Shitsumon Aru?",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 8,
+      "episodes_watched": 9,
       "anilist_title": "Tensei Goblin Dakedo Shitsumon Aru?",
       "studios": [
         "BAKKKA"
