@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-02T19:35:22.273Z",
+  "generated_at": "2026-12-01T07:07:29.533Z",
   "source": "mal_anime.json + mal_manga.json (alle bewerteten Titel) x AniList GraphQL Staff",
   "purpose": "Autoren-/Staff-Anker-Analyse: Mangaka, LN-Autoren, Regie, Charakterdesign, Series Composition, Studios je bewertetem Titel + Haeufigkeits-Aggregate",
   "concept_reference": "Knowledge anime-manga/autoren-staff-analyse.md (Erst-Analyse 02.11.2026: extreme Streuung, Studios/Design nur als Sekundaer-Indikator)",
-  "count_manga": 349,
-  "count_anime": 497,
+  "count_manga": 388,
+  "count_anime": 510,
   "aggregates": {
     "mangaka_freq": [
       {
@@ -74,6 +74,12 @@
         "hi_count": 1
       },
       {
+        "name": "Keigo Shinzo",
+        "count": 1,
+        "mean_score": 10,
+        "hi_count": 1
+      },
+      {
         "name": "Nanashi",
         "count": 1,
         "mean_score": 10,
@@ -81,6 +87,18 @@
       },
       {
         "name": "Masakuni Igarashi",
+        "count": 1,
+        "mean_score": 10,
+        "hi_count": 1
+      },
+      {
+        "name": "hat.",
+        "count": 1,
+        "mean_score": 10,
+        "hi_count": 1
+      },
+      {
+        "name": "Akira Ozaki",
         "count": 1,
         "mean_score": 10,
         "hi_count": 1
@@ -518,7 +536,25 @@
         "hi_count": 1
       },
       {
+        "name": "Anan Zazalon",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Akane Tamura",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
+        "name": "Bi-Nam Ga",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
+        "name": "Harara",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -626,6 +662,12 @@
         "hi_count": 1
       },
       {
+        "name": "Zurikishi",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Minori Chigusa",
         "count": 1,
         "mean_score": 9,
@@ -639,6 +681,12 @@
       },
       {
         "name": "Tobi Tana",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
+        "name": "Arupa",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -734,13 +782,13 @@
         "hi_count": 1
       },
       {
-        "name": "Akira Ozaki",
+        "name": "Mika Yamamori",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
       },
       {
-        "name": "Mika Yamamori",
+        "name": "FLOWERCHILD",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -818,6 +866,12 @@
         "hi_count": 1
       },
       {
+        "name": "Ryou Tajima",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Guntao",
         "count": 1,
         "mean_score": 8,
@@ -837,6 +891,12 @@
       },
       {
         "name": "Tsubasa Nanaki",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Moke Yuzuhara",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -885,6 +945,12 @@
       },
       {
         "name": "Yuu Kamena",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Yukino Sonoyama",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1070,6 +1136,12 @@
         "hi_count": 0
       },
       {
+        "name": "Tokiwa",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Riyo Yorima",
         "count": 1,
         "mean_score": 8,
@@ -1077,6 +1149,12 @@
       },
       {
         "name": "Yuuichi Hiiragi",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Monika Kaname",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1100,6 +1178,12 @@
         "hi_count": 0
       },
       {
+        "name": "Risuno",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Fuu Araki",
         "count": 1,
         "mean_score": 8,
@@ -1113,6 +1197,12 @@
       },
       {
         "name": "Genki Ono",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Keyyan",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1166,6 +1256,12 @@
         "hi_count": 0
       },
       {
+        "name": "Mei Noguchi",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Jun Sasameyuki",
         "count": 1,
         "mean_score": 8,
@@ -1185,6 +1281,12 @@
       },
       {
         "name": "Yasaiko Midorihana",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Hizumi Itou",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1232,6 +1334,12 @@
         "hi_count": 0
       },
       {
+        "name": "Namura Katamura",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Yoshino Himori",
         "count": 1,
         "mean_score": 8,
@@ -1239,6 +1347,12 @@
       },
       {
         "name": "Kyouko Hikawa",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Kyouhei Tawara",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1269,6 +1383,12 @@
       },
       {
         "name": "Eiji Masuda",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Tsutomu Oono",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1316,6 +1436,12 @@
         "hi_count": 0
       },
       {
+        "name": "Ryou Miyama",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Kon Arareya",
         "count": 1,
         "mean_score": 8,
@@ -1335,6 +1461,12 @@
       },
       {
         "name": "Haruki Yoshimura",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Ran Kuze",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1388,6 +1520,18 @@
         "hi_count": 0
       },
       {
+        "name": "Sola Ishihara",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Shoubu",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Midori Morimasa",
         "count": 1,
         "mean_score": 8,
@@ -1395,6 +1539,12 @@
       },
       {
         "name": "La-na",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Sora Hoonoki",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1442,6 +1592,18 @@
         "hi_count": 0
       },
       {
+        "name": "Ant Studio",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Hanheun",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Akira",
         "count": 1,
         "mean_score": 8,
@@ -1467,6 +1629,12 @@
       },
       {
         "name": "Bokutengo",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Tsuki Anmi",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1502,6 +1670,12 @@
         "hi_count": 0
       },
       {
+        "name": "Masakazu Ishiguro",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Yuuki Oto",
         "count": 1,
         "mean_score": 8,
@@ -1509,6 +1683,12 @@
       },
       {
         "name": "Atto",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Gu-Raeng Mo",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1527,6 +1707,12 @@
       },
       {
         "name": "Takamaru Uzaki",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Sayu Yudono",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1562,6 +1748,12 @@
         "hi_count": 0
       },
       {
+        "name": "Karino Takatsu",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Shinya Misu",
         "count": 1,
         "mean_score": 8,
@@ -1587,6 +1779,18 @@
       },
       {
         "name": "Naoko Kodama",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Takuzou Kome",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Katami Shoulder",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1646,6 +1850,18 @@
         "hi_count": 0
       },
       {
+        "name": "Shuuichi Tsukishima",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Nagi Isawa",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Atsushi Takeda",
         "count": 1,
         "mean_score": 8,
@@ -1659,6 +1875,12 @@
       },
       {
         "name": "Kenichi Kisaragi",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Shisomaru",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1706,6 +1928,18 @@
         "hi_count": 0
       },
       {
+        "name": "Manose",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Miharu",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Masahiro Ikeno",
         "count": 1,
         "mean_score": 8,
@@ -1713,6 +1947,12 @@
       },
       {
         "name": "Mokuba Matsu",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Ryou Mitsuya",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1796,6 +2036,12 @@
         "hi_count": 0
       },
       {
+        "name": "Jie Peng",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "nini",
         "count": 1,
         "mean_score": 8,
@@ -1815,6 +2061,12 @@
       },
       {
         "name": "Asuka Takase",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Kuro Mizutani",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -1886,6 +2138,12 @@
         "hi_count": 0
       },
       {
+        "name": "Miki Kamitani",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Konkichi",
         "count": 1,
         "mean_score": 8,
@@ -1952,6 +2210,12 @@
         "hi_count": 0
       },
       {
+        "name": "Renjuurou Kindaichi",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Homura Kawamoto",
         "count": 1,
         "mean_score": 8,
@@ -1983,6 +2247,12 @@
       },
       {
         "name": "Kenta Ishizaka",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Shin Arakawa",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2194,6 +2464,12 @@
         "hi_count": 0
       },
       {
+        "name": "Puni-chan",
+        "count": 2,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Nazuna Miki",
         "count": 2,
         "mean_score": 8,
@@ -2209,6 +2485,24 @@
         "name": "Fuurou",
         "count": 2,
         "mean_score": 8,
+        "hi_count": 1
+      },
+      {
+        "name": "Shotou Shinkou",
+        "count": 2,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Jyogesayuu",
+        "count": 2,
+        "mean_score": 7.5,
+        "hi_count": 0
+      },
+      {
+        "name": "Nanigashi Shima",
+        "count": 1,
+        "mean_score": 10,
         "hi_count": 1
       },
       {
@@ -2284,6 +2578,18 @@
         "hi_count": 1
       },
       {
+        "name": "Tamutamu",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
+        "name": "Jeong-Yeon",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Mayo Momoyo",
         "count": 1,
         "mean_score": 9,
@@ -2338,6 +2644,12 @@
         "hi_count": 1
       },
       {
+        "name": "Miyako Miyano",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Ginga Hoshikawa",
         "count": 1,
         "mean_score": 8,
@@ -2345,6 +2657,12 @@
       },
       {
         "name": "Momotomoe",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Hitoma Iruma",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2428,7 +2746,25 @@
         "hi_count": 0
       },
       {
+        "name": "Hikaru Taiyou",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Zeroki",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Tomato Fuji",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Tooru Shirogane",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2452,6 +2788,12 @@
         "hi_count": 0
       },
       {
+        "name": "Ringo Amasawa",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Rokujuuyon Okazawa",
         "count": 1,
         "mean_score": 8,
@@ -2464,13 +2806,13 @@
         "hi_count": 0
       },
       {
-        "name": "Puni-chan",
+        "name": "Fehu Kazuno",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
       },
       {
-        "name": "Fehu Kazuno",
+        "name": "Nagi Yagami",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2530,6 +2872,12 @@
         "hi_count": 0
       },
       {
+        "name": "Neko Suzumori",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Kureru Shiki",
         "count": 1,
         "mean_score": 8,
@@ -2584,7 +2932,19 @@
         "hi_count": 0
       },
       {
+        "name": "Thor",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Rui Tsukiyo",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "KEN",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2632,6 +2992,12 @@
         "hi_count": 0
       },
       {
+        "name": "ILU",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Owari Heisei",
         "count": 1,
         "mean_score": 8,
@@ -2645,6 +3011,12 @@
       },
       {
         "name": "Toudou Daiki",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Yukino Yukino",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2704,12 +3076,6 @@
         "hi_count": 0
       },
       {
-        "name": "Shotou Shinkou",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
         "name": "Zappon",
         "count": 1,
         "mean_score": 8,
@@ -2717,6 +3083,12 @@
       },
       {
         "name": "Shikiso Utsuzawa",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Mato Satou",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2753,6 +3125,12 @@
       },
       {
         "name": "Susumu Sorano",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Kon Takagi",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -2812,6 +3190,12 @@
         "hi_count": 0
       },
       {
+        "name": "Haka Tokura",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Ichirou Sakaki",
         "count": 1,
         "mean_score": 8,
@@ -2843,12 +3227,6 @@
       },
       {
         "name": "Mizuki Ushiono",
-        "count": 1,
-        "mean_score": 7,
-        "hi_count": 0
-      },
-      {
-        "name": "Jyogesayuu",
         "count": 1,
         "mean_score": 7,
         "hi_count": 0
@@ -2910,6 +3288,12 @@
         "hi_count": 0
       },
       {
+        "name": "Ayumu Watanabe",
+        "count": 6,
+        "mean_score": 9,
+        "hi_count": 6
+      },
+      {
         "name": "Yasuhiro Takemoto",
         "count": 5,
         "mean_score": 9,
@@ -2940,6 +3324,12 @@
         "hi_count": 1
       },
       {
+        "name": "Yoshiaki Kyougoku",
+        "count": 4,
+        "mean_score": 10,
+        "hi_count": 4
+      },
+      {
         "name": "Norihiro Naganuma",
         "count": 4,
         "mean_score": 9.25,
@@ -2950,12 +3340,6 @@
         "count": 4,
         "mean_score": 9,
         "hi_count": 3
-      },
-      {
-        "name": "Ayumu Watanabe",
-        "count": 4,
-        "mean_score": 9,
-        "hi_count": 4
       },
       {
         "name": "Hiroaki Akagi",
@@ -2983,6 +3367,12 @@
       },
       {
         "name": "Shinji Ishihira",
+        "count": 4,
+        "mean_score": 8.5,
+        "hi_count": 2
+      },
+      {
+        "name": "Masato Jinbou",
         "count": 4,
         "mean_score": 8.5,
         "hi_count": 2
@@ -3084,6 +3474,12 @@
         "hi_count": 1
       },
       {
+        "name": "Hisashi Ishii",
+        "count": 3,
+        "mean_score": 8.33,
+        "hi_count": 2
+      },
+      {
         "name": "Katsumi Ono",
         "count": 3,
         "mean_score": 8,
@@ -3124,12 +3520,6 @@
         "count": 3,
         "mean_score": 8,
         "hi_count": 0
-      },
-      {
-        "name": "Masato Jinbou",
-        "count": 3,
-        "mean_score": 8,
-        "hi_count": 1
       },
       {
         "name": "Atsuko Ishizuka",
@@ -3174,6 +3564,12 @@
         "hi_count": 2
       },
       {
+        "name": "Hitoshi Nanba",
+        "count": 2,
+        "mean_score": 10,
+        "hi_count": 2
+      },
+      {
         "name": "Takehiro Miura",
         "count": 2,
         "mean_score": 10,
@@ -3199,12 +3595,6 @@
       },
       {
         "name": "Hiroshi Nishikiori",
-        "count": 2,
-        "mean_score": 9.5,
-        "hi_count": 2
-      },
-      {
-        "name": "Hitoshi Nanba",
         "count": 2,
         "mean_score": 9.5,
         "hi_count": 2
@@ -3277,6 +3667,12 @@
       },
       {
         "name": "Ryouma Mizuno",
+        "count": 2,
+        "mean_score": 9,
+        "hi_count": 2
+      },
+      {
+        "name": "Yuu Nobuta",
         "count": 2,
         "mean_score": 9,
         "hi_count": 2
@@ -3372,6 +3768,12 @@
         "hi_count": 1
       },
       {
+        "name": "Masahiko Oota",
+        "count": 2,
+        "mean_score": 8.5,
+        "hi_count": 1
+      },
+      {
         "name": "Shinsuke Yanagi",
         "count": 2,
         "mean_score": 8.5,
@@ -3414,6 +3816,12 @@
         "hi_count": 0
       },
       {
+        "name": "Shin Katagai",
+        "count": 2,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Takashi Watanabe",
         "count": 2,
         "mean_score": 8,
@@ -3442,12 +3850,6 @@
         "count": 2,
         "mean_score": 8,
         "hi_count": 0
-      },
-      {
-        "name": "Hisashi Ishii",
-        "count": 2,
-        "mean_score": 8,
-        "hi_count": 1
       },
       {
         "name": "Mitsutaka Noshitani",
@@ -3804,12 +4206,6 @@
         "hi_count": 1
       },
       {
-        "name": "Yuu Nobuta",
-        "count": 1,
-        "mean_score": 9,
-        "hi_count": 1
-      },
-      {
         "name": "Ryousuke Senbo",
         "count": 1,
         "mean_score": 9,
@@ -3877,6 +4273,12 @@
       },
       {
         "name": "Ken Yamamoto",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
+        "name": "Kotomi Deai",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -4014,6 +4416,12 @@
         "hi_count": 0
       },
       {
+        "name": "Yoshimitsu Oohashi",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Junichi Kitamura",
         "count": 1,
         "mean_score": 8,
@@ -4021,12 +4429,6 @@
       },
       {
         "name": "Masaki Tachibana",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
-        "name": "Yoshimitsu Oohashi",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -4063,12 +4465,6 @@
       },
       {
         "name": "Hiroyuki Ooshima",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
-        "name": "Shin Katagai",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -4278,6 +4674,12 @@
         "hi_count": 0
       },
       {
+        "name": "Shigeyasu Yamauchi",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Yuuta Takamura",
         "count": 1,
         "mean_score": 8,
@@ -4434,12 +4836,6 @@
         "hi_count": 0
       },
       {
-        "name": "Masahiko Oota",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
         "name": "Tomonori Mine",
         "count": 1,
         "mean_score": 8,
@@ -4518,12 +4914,6 @@
         "hi_count": 0
       },
       {
-        "name": "Shigeyasu Yamauchi",
-        "count": 1,
-        "mean_score": 7,
-        "hi_count": 0
-      },
-      {
         "name": "Kazuya Tsurumaki",
         "count": 1,
         "mean_score": 7,
@@ -4590,6 +4980,12 @@
         "count": 8,
         "mean_score": 8,
         "hi_count": 0
+      },
+      {
+        "name": "Mutsumi Sasaki",
+        "count": 7,
+        "mean_score": 9.86,
+        "hi_count": 7
       },
       {
         "name": "Haruko Iizuka",
@@ -4662,6 +5058,12 @@
         "count": 5,
         "mean_score": 7.8,
         "hi_count": 1
+      },
+      {
+        "name": "Yuka Shibata",
+        "count": 4,
+        "mean_score": 9.75,
+        "hi_count": 4
       },
       {
         "name": "Seira Minami",
@@ -4790,12 +5192,6 @@
         "hi_count": 0
       },
       {
-        "name": "Yuka Shibata",
-        "count": 3,
-        "mean_score": 10,
-        "hi_count": 3
-      },
-      {
         "name": "Touko Shino",
         "count": 3,
         "mean_score": 10,
@@ -4838,7 +5234,7 @@
         "hi_count": 3
       },
       {
-        "name": "Raemz",
+        "name": "raemz",
         "count": 3,
         "mean_score": 9,
         "hi_count": 3
@@ -4854,6 +5250,12 @@
         "count": 3,
         "mean_score": 8.67,
         "hi_count": 1
+      },
+      {
+        "name": "Yuki Nakano",
+        "count": 3,
+        "mean_score": 8.67,
+        "hi_count": 2
       },
       {
         "name": "Yoshihiro Sawada",
@@ -4880,7 +5282,7 @@
         "hi_count": 2
       },
       {
-        "name": "Tomoka Ootaki",
+        "name": "Yasuka Ootaki",
         "count": 3,
         "mean_score": 8.33,
         "hi_count": 2
@@ -5048,6 +5450,12 @@
         "hi_count": 2
       },
       {
+        "name": "Shiori Hiraiwa",
+        "count": 2,
+        "mean_score": 10,
+        "hi_count": 2
+      },
+      {
         "name": "Takuya Miyahara",
         "count": 2,
         "mean_score": 10,
@@ -5090,13 +5498,13 @@
         "hi_count": 2
       },
       {
-        "name": "Yuuki Fukuda",
+        "name": "Manami Umeshita",
         "count": 2,
         "mean_score": 9.5,
         "hi_count": 2
       },
       {
-        "name": "Shiori Hiraiwa",
+        "name": "Yuuki Fukuda",
         "count": 2,
         "mean_score": 9.5,
         "hi_count": 2
@@ -5181,6 +5589,12 @@
       },
       {
         "name": "Junko Yamanaka",
+        "count": 2,
+        "mean_score": 9,
+        "hi_count": 2
+      },
+      {
+        "name": "029",
         "count": 2,
         "mean_score": 9,
         "hi_count": 2
@@ -5331,12 +5745,6 @@
       },
       {
         "name": "Shuuji Maruyama",
-        "count": 2,
-        "mean_score": 8.5,
-        "hi_count": 1
-      },
-      {
-        "name": "Yuki Nakano",
         "count": 2,
         "mean_score": 8.5,
         "hi_count": 1
@@ -5834,12 +6242,6 @@
         "hi_count": 1
       },
       {
-        "name": "Manami Umeshita",
-        "count": 1,
-        "mean_score": 10,
-        "hi_count": 1
-      },
-      {
         "name": "Keiko Oota",
         "count": 1,
         "mean_score": 10,
@@ -5985,6 +6387,12 @@
       },
       {
         "name": "Yuri Fujinaka",
+        "count": 1,
+        "mean_score": 10,
+        "hi_count": 1
+      },
+      {
+        "name": "Youko Fukushima",
         "count": 1,
         "mean_score": 10,
         "hi_count": 1
@@ -6272,12 +6680,6 @@
         "hi_count": 1
       },
       {
-        "name": "Mutsumi Sasaki",
-        "count": 1,
-        "mean_score": 9,
-        "hi_count": 1
-      },
-      {
         "name": "Kazuhiro Oota",
         "count": 1,
         "mean_score": 9,
@@ -6356,6 +6758,12 @@
         "hi_count": 1
       },
       {
+        "name": "Tomoyasu Kurashima",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Azuma Tozawa",
         "count": 1,
         "mean_score": 9,
@@ -6380,6 +6788,12 @@
         "hi_count": 1
       },
       {
+        "name": "Takaharu Ookuma",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Hanako Mitsubachi",
         "count": 1,
         "mean_score": 9,
@@ -6387,12 +6801,6 @@
       },
       {
         "name": "Yuka Hashimori",
-        "count": 1,
-        "mean_score": 9,
-        "hi_count": 1
-      },
-      {
-        "name": "029",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -6788,12 +7196,6 @@
         "hi_count": 1
       },
       {
-        "name": "Youko Fukushima",
-        "count": 1,
-        "mean_score": 9,
-        "hi_count": 1
-      },
-      {
         "name": "Cherico",
         "count": 1,
         "mean_score": 9,
@@ -6962,7 +7364,7 @@
         "hi_count": 0
       },
       {
-        "name": "Kiko Morifuji",
+        "name": "Mariko Moritou",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -6986,12 +7388,6 @@
         "hi_count": 0
       },
       {
-        "name": "Fumio Iida",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
         "name": "Hanyuu",
         "count": 1,
         "mean_score": 8,
@@ -6999,6 +7395,12 @@
       },
       {
         "name": "Marin Inai",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Fumio Iida",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -7778,6 +8180,18 @@
         "hi_count": 0
       },
       {
+        "name": "Nama",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Yuki Ikeda",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Sakura Miwabe",
         "count": 1,
         "mean_score": 8,
@@ -7863,6 +8277,18 @@
       },
       {
         "name": "Noriko Itou ",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Tea",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Mari Eguchi",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -8330,18 +8756,6 @@
         "hi_count": 0
       },
       {
-        "name": "Nama",
-        "count": 1,
-        "mean_score": 7,
-        "hi_count": 0
-      },
-      {
-        "name": "Yuki Ikeda",
-        "count": 1,
-        "mean_score": 7,
-        "hi_count": 0
-      },
-      {
         "name": "Eriko Yanagimoto",
         "count": 1,
         "mean_score": 7,
@@ -8443,6 +8857,12 @@
         "name": "Hajime Kamoshida",
         "count": 7,
         "mean_score": 8.86,
+        "hi_count": 6
+      },
+      {
+        "name": "Afro",
+        "count": 6,
+        "mean_score": 10,
         "hi_count": 6
       },
       {
@@ -8645,6 +9065,12 @@
       },
       {
         "name": "Amyuu Sakura",
+        "count": 2,
+        "mean_score": 9,
+        "hi_count": 2
+      },
+      {
+        "name": "Kumanano",
         "count": 2,
         "mean_score": 9,
         "hi_count": 2
@@ -9022,6 +9448,12 @@
         "hi_count": 1
       },
       {
+        "name": "Akira Ozaki",
+        "count": 1,
+        "mean_score": 10,
+        "hi_count": 1
+      },
+      {
         "name": "Sai Naekawa",
         "count": 1,
         "mean_score": 10,
@@ -9292,6 +9724,12 @@
         "hi_count": 1
       },
       {
+        "name": "Shotan",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Mitsuru Hattori",
         "count": 1,
         "mean_score": 9,
@@ -9299,6 +9737,12 @@
       },
       {
         "name": "Chikyuno Osakana Ponchan",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
+        "name": "Jun Mayuzuki",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -9322,6 +9766,12 @@
         "hi_count": 1
       },
       {
+        "name": "Enokids",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Nene Yukimori",
         "count": 1,
         "mean_score": 9,
@@ -9329,12 +9779,6 @@
       },
       {
         "name": "Akira Konno",
-        "count": 1,
-        "mean_score": 9,
-        "hi_count": 1
-      },
-      {
-        "name": "Kumanano",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -9478,6 +9922,12 @@
         "hi_count": 1
       },
       {
+        "name": "Misaki Takamatsu",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Maiko Uchino",
         "count": 1,
         "mean_score": 9,
@@ -9539,12 +9989,6 @@
       },
       {
         "name": "Neko Iwatobi",
-        "count": 1,
-        "mean_score": 9,
-        "hi_count": 1
-      },
-      {
-        "name": "Akira Ozaki",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -9658,6 +10102,12 @@
         "hi_count": 0
       },
       {
+        "name": "Garnt Maneetapho",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Tatsurou Suga",
         "count": 1,
         "mean_score": 8,
@@ -9665,12 +10115,6 @@
       },
       {
         "name": "Satsuki Yoshino",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
-        "name": "Garnt Maneetapho",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -10132,6 +10576,12 @@
         "hi_count": 0
       },
       {
+        "name": "Honobonoru500",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Yuusaku Sakaishi",
         "count": 1,
         "mean_score": 8,
@@ -10205,6 +10655,12 @@
       },
       {
         "name": "Isle Osaki",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Kiraku Kishima",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -10384,6 +10840,12 @@
         "hi_count": 0
       },
       {
+        "name": "Yuuhachi",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Suisei",
         "count": 1,
         "mean_score": 8,
@@ -10492,12 +10954,6 @@
         "hi_count": 0
       },
       {
-        "name": "Honobonoru500",
-        "count": 1,
-        "mean_score": 7,
-        "hi_count": 0
-      },
-      {
         "name": "Toowa Akatsuki",
         "count": 1,
         "mean_score": 7,
@@ -10560,16 +11016,16 @@
     ],
     "series_composition_freq": [
       {
+        "name": "Hitomi Mieno",
+        "count": 18,
+        "mean_score": 8.17,
+        "hi_count": 8
+      },
+      {
         "name": "Kazuyuki Fudeyasu",
         "count": 17,
         "mean_score": 8.18,
         "hi_count": 2
-      },
-      {
-        "name": "Hitomi Mieno",
-        "count": 16,
-        "mean_score": 8.06,
-        "hi_count": 6
       },
       {
         "name": "Touko Machida",
@@ -10614,6 +11070,12 @@
         "hi_count": 6
       },
       {
+        "name": "Takashi Aoshima",
+        "count": 10,
+        "mean_score": 8.6,
+        "hi_count": 6
+      },
+      {
         "name": "Jukki Hanada",
         "count": 10,
         "mean_score": 8.5,
@@ -10638,12 +11100,6 @@
         "hi_count": 5
       },
       {
-        "name": "Takashi Aoshima",
-        "count": 8,
-        "mean_score": 8.5,
-        "hi_count": 4
-      },
-      {
         "name": "Tatsuya Takahashi",
         "count": 8,
         "mean_score": 7.88,
@@ -10658,7 +11114,7 @@
       {
         "name": "Megumi Shimizu",
         "count": 7,
-        "mean_score": 8.57,
+        "mean_score": 8.71,
         "hi_count": 3
       },
       {
@@ -10776,6 +11232,12 @@
         "hi_count": 1
       },
       {
+        "name": "Jin Tanaka",
+        "count": 3,
+        "mean_score": 9.33,
+        "hi_count": 2
+      },
+      {
         "name": "Seishi Minakami",
         "count": 3,
         "mean_score": 9.33,
@@ -10842,15 +11304,15 @@
         "hi_count": 0
       },
       {
-        "name": "Aya Yoshinaga",
+        "name": "Katsuhiko Takayama",
         "count": 3,
         "mean_score": 8,
         "hi_count": 0
       },
       {
-        "name": "Katsuhiko Takayama",
+        "name": "Aya Yoshinaga",
         "count": 3,
-        "mean_score": 7.67,
+        "mean_score": 8,
         "hi_count": 0
       },
       {
@@ -11064,6 +11526,12 @@
         "hi_count": 1
       },
       {
+        "name": "Mutsumi Itou",
+        "count": 1,
+        "mean_score": 10,
+        "hi_count": 1
+      },
+      {
         "name": "Yoshihiro Hiki",
         "count": 1,
         "mean_score": 10,
@@ -11191,6 +11659,12 @@
       },
       {
         "name": "Hiroki Uchida",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
+        "name": "Kotomi Deai",
         "count": 1,
         "mean_score": 9,
         "hi_count": 1
@@ -11340,12 +11814,6 @@
         "hi_count": 0
       },
       {
-        "name": "Jin Tanaka",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
         "name": "Masahiro Takata",
         "count": 1,
         "mean_score": 8,
@@ -11448,6 +11916,12 @@
         "hi_count": 0
       },
       {
+        "name": "Kasumi Tsuchida",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Fumiaki Maruto",
         "count": 1,
         "mean_score": 8,
@@ -11514,6 +11988,18 @@
         "hi_count": 0
       },
       {
+        "name": "Rarecho",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
+        "name": "Gaku Kinoshita",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Akihiko Inari",
         "count": 1,
         "mean_score": 8,
@@ -11564,16 +12050,16 @@
         "hi_count": 20
       },
       {
+        "name": "EMT Squared",
+        "count": 15,
+        "mean_score": 8.2,
+        "hi_count": 4
+      },
+      {
         "name": "CloverWorks",
         "count": 14,
         "mean_score": 9,
         "hi_count": 12
-      },
-      {
-        "name": "EMT Squared",
-        "count": 14,
-        "mean_score": 8.14,
-        "hi_count": 3
       },
       {
         "name": "Studio DEEN",
@@ -11642,6 +12128,18 @@
         "hi_count": 5
       },
       {
+        "name": "P.A.WORKS",
+        "count": 7,
+        "mean_score": 9,
+        "hi_count": 5
+      },
+      {
+        "name": "Felix Film",
+        "count": 7,
+        "mean_score": 8.57,
+        "hi_count": 4
+      },
+      {
         "name": "C2C",
         "count": 7,
         "mean_score": 8.57,
@@ -11678,6 +12176,12 @@
         "hi_count": 0
       },
       {
+        "name": "C-Station",
+        "count": 6,
+        "mean_score": 10,
+        "hi_count": 6
+      },
+      {
         "name": "feel.",
         "count": 6,
         "mean_score": 9.33,
@@ -11696,22 +12200,10 @@
         "hi_count": 6
       },
       {
-        "name": "P.A.WORKS",
-        "count": 6,
-        "mean_score": 9,
-        "hi_count": 4
-      },
-      {
         "name": "Studio KAI",
         "count": 6,
         "mean_score": 8.67,
         "hi_count": 4
-      },
-      {
-        "name": "Felix Film",
-        "count": 6,
-        "mean_score": 8.5,
-        "hi_count": 3
       },
       {
         "name": "TMS Entertainment",
@@ -11745,6 +12237,12 @@
       },
       {
         "name": "Tezuka Productions",
+        "count": 5,
+        "mean_score": 8.6,
+        "hi_count": 3
+      },
+      {
+        "name": "WIT STUDIO",
         "count": 5,
         "mean_score": 8.6,
         "hi_count": 3
@@ -11798,16 +12296,16 @@
         "hi_count": 0
       },
       {
+        "name": "Lay-duce",
+        "count": 4,
+        "mean_score": 9.25,
+        "hi_count": 3
+      },
+      {
         "name": "CygamesPictures",
         "count": 4,
         "mean_score": 9,
         "hi_count": 2
-      },
-      {
-        "name": "Lay-duce",
-        "count": 4,
-        "mean_score": 9,
-        "hi_count": 3
       },
       {
         "name": "NUT",
@@ -11829,12 +12327,6 @@
       },
       {
         "name": "Jumondou",
-        "count": 4,
-        "mean_score": 8.5,
-        "hi_count": 2
-      },
-      {
-        "name": "WIT STUDIO",
         "count": 4,
         "mean_score": 8.5,
         "hi_count": 2
@@ -12080,6 +12572,12 @@
         "hi_count": 0
       },
       {
+        "name": "Yumeta Company",
+        "count": 2,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "STUDIO POLON",
         "count": 2,
         "mean_score": 8,
@@ -12254,6 +12752,12 @@
         "hi_count": 1
       },
       {
+        "name": "AIC",
+        "count": 1,
+        "mean_score": 9,
+        "hi_count": 1
+      },
+      {
         "name": "Studio Hibari",
         "count": 1,
         "mean_score": 9,
@@ -12333,12 +12837,6 @@
       },
       {
         "name": "Graphinica",
-        "count": 1,
-        "mean_score": 8,
-        "hi_count": 0
-      },
-      {
-        "name": "Yumeta Company",
         "count": 1,
         "mean_score": 8,
         "hi_count": 0
@@ -12428,6 +12926,12 @@
         "hi_count": 0
       },
       {
+        "name": "Studio Massket",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "GA-CREW",
         "count": 1,
         "mean_score": 8,
@@ -12488,6 +12992,12 @@
         "hi_count": 0
       },
       {
+        "name": "Fanworks",
+        "count": 1,
+        "mean_score": 8,
+        "hi_count": 0
+      },
+      {
         "name": "Helo",
         "count": 1,
         "mean_score": 7,
@@ -12501,12 +13011,6 @@
       },
       {
         "name": "Saber Works",
-        "count": 1,
-        "mean_score": 7,
-        "hi_count": 0
-      },
-      {
-        "name": "Studio Massket",
         "count": 1,
         "mean_score": 7,
         "hi_count": 0
@@ -12538,6 +13042,26 @@
     ]
   },
   "manga": [
+    {
+      "id": 198165,
+      "title": "\"Furerareru to Shinu\" to Iwareta Watashi, Ouji ni Furetara Saikyou no Daiseijo ni Narimashita. Tokoro de, Denka no Ai ga Omoi",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "“Furerareru to Shinu” to Iwareta Watashi, Ouji ni Furetara Saikyou no Dai Seijo ni Narimashita. Tokorode Denka no Ai ga Omoi",
+      "mangaka": [
+        {
+          "name": "Ryou Tajima",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Miyako Miyano",
+          "role": "Original Story"
+        }
+      ]
+    },
     {
       "id": 188141,
       "title": "\"Kimi wo Aisuru Koto wa Nai\" to Itta Koori no Majutsushi-sama no Kataomoi Aite ga, Hensou shita Watashi Datta",
@@ -12618,7 +13142,7 @@
       "title": "2.5-jigen no Ririsa",
       "score": 8,
       "status": "reading",
-      "volumes_read": 19,
+      "volumes_read": 20,
       "anilist_title": "2.5 Jigen no Ririsa",
       "mangaka": [
         {
@@ -12669,6 +13193,26 @@
       ]
     },
     {
+      "id": 120071,
+      "title": "Adachi to Shimamura",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 3,
+      "anilist_title": "Adachi to Shimamura",
+      "mangaka": [
+        {
+          "name": "Moke Yuzuhara",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Hitoma Iruma",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 177214,
       "title": "Agereco!",
       "score": 9,
@@ -12703,7 +13247,7 @@
       "title": "Akane-banashi",
       "score": 10,
       "status": "reading",
-      "volumes_read": 11,
+      "volumes_read": 12,
       "anilist_title": "Akane-banashi",
       "mangaka": [
         {
@@ -12722,7 +13266,7 @@
       "title": "Akujiki Reijou to Kyouketsu Koushaku: Sono Mamono, Watashi ga Oishiku Itadakimasu!",
       "score": 9,
       "status": "reading",
-      "volumes_read": 10,
+      "volumes_read": 11,
       "anilist_title": "Akujiki Reijou to Kyouketsu Koushaku: Sono Mamono, Watashi ga Oishiku Itadakimasu!",
       "mangaka": [
         {
@@ -13053,6 +13597,21 @@
       ]
     },
     {
+      "id": 143969,
+      "title": "Bless",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Bless",
+      "mangaka": [
+        {
+          "name": "Yukino Sonoyama",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 21491,
       "title": "Blue Friend",
       "score": 9,
@@ -13166,8 +13725,8 @@
       "id": 184716,
       "title": "Charlotte: Toaru Jijo no Shirozukae Monogatari",
       "score": 8,
-      "status": "reading",
-      "volumes_read": 0,
+      "status": "completed",
+      "volumes_read": 4,
       "anilist_title": "Charlotte: Toaru Jijo no Shiro-zukae Monogatari",
       "mangaka": [
         {
@@ -13631,26 +14190,6 @@
       ]
     },
     {
-      "id": 166487,
-      "title": "E, Shanai System Subete One Operation shiteiru Watashi wo Kaiko desu ka?",
-      "score": 9,
-      "status": "reading",
-      "volumes_read": 3,
-      "anilist_title": "E, Shanai System Subete One Ope Shiteiru Watashi wo Kaiko desu ka?",
-      "mangaka": [
-        {
-          "name": "Io",
-          "role": "Story & Art"
-        }
-      ],
-      "original_story": [
-        {
-          "name": "Yuki Kashirome",
-          "role": "Original Story"
-        }
-      ]
-    },
-    {
       "id": 121454,
       "title": "E-Rank no Kusushi",
       "score": 8,
@@ -13666,6 +14205,26 @@
       "original_story": [
         {
           "name": "Zakku Yukito",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
+      "id": 166487,
+      "title": "E, Shanai System Subete One Operation shiteiru Watashi wo Kaiko desu ka?",
+      "score": 9,
+      "status": "reading",
+      "volumes_read": 3,
+      "anilist_title": "E, Shanai System Subete One Ope Shiteiru Watashi wo Kaiko desu ka?",
+      "mangaka": [
+        {
+          "name": "Io",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Yuki Kashirome",
           "role": "Original Story"
         }
       ]
@@ -13834,7 +14393,7 @@
       "title": "Gal ni Yasashii Otaku-kun",
       "score": 8,
       "status": "reading",
-      "volumes_read": 3,
+      "volumes_read": 4,
       "anilist_title": "Gal ni Yasashii Otaku-kun",
       "mangaka": [
         {
@@ -13985,6 +14544,21 @@
       "original_story": []
     },
     {
+      "id": 165663,
+      "title": "Gokugoku Futsuu no Fuufu no Hanashi: Matome",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 4,
+      "anilist_title": "Gokugoku Futsuu no Fuufu no Hanashi",
+      "mangaka": [
+        {
+          "name": "Tokiwa",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 188409,
       "title": "Haimiya-senpai wa Kowakute Kawaii",
       "score": 9,
@@ -14019,7 +14593,7 @@
       "title": "Haite Kudasai, Takamine-san",
       "score": 8,
       "status": "reading",
-      "volumes_read": 3,
+      "volumes_read": 4,
       "anilist_title": "Haite Kudasai, Takamine-san",
       "mangaka": [
         {
@@ -14028,6 +14602,26 @@
         }
       ],
       "original_story": []
+    },
+    {
+      "id": 176508,
+      "title": "Hakoiri Ojousama to Shomin na Ore no Yaritai 100 no Koto",
+      "score": 8,
+      "status": "completed",
+      "volumes_read": 2,
+      "anilist_title": "Hakoiri Ojousama to Shomin na Ore no Yaritai 100 no koto",
+      "mangaka": [
+        {
+          "name": "Monika Kaname",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Hikaru Taiyou",
+          "role": "Original Story"
+        }
+      ]
     },
     {
       "id": 80841,
@@ -14093,6 +14687,26 @@
         }
       ],
       "original_story": []
+    },
+    {
+      "id": 133639,
+      "title": "Hazure Potion ga Shouyu Datta node Ryouri Suru Koto ni Shimashita",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Hazure Potion ga Shouyu datta no de Ryouri suru Koto ni Shimashita",
+      "mangaka": [
+        {
+          "name": "Risuno",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Tomato Fuji",
+          "role": "Original Creator"
+        }
+      ]
     },
     {
       "id": 122777,
@@ -14175,7 +14789,7 @@
       "score": 7,
       "status": "completed",
       "volumes_read": 3,
-      "anilist_title": "Hikyousha dato Yuusha Party wo Tsuihou Saretanode Hataraku koto wo Yamemashita",
+      "anilist_title": "Hikyoumono da to Yuusha Party wo Tsuihou Sareta node Hataraku koto wo Yamemashita",
       "mangaka": [
         {
           "name": "Shii Umeno",
@@ -14194,7 +14808,7 @@
       "title": "Himaten!",
       "score": 8,
       "status": "reading",
-      "volumes_read": 2,
+      "volumes_read": 3,
       "anilist_title": "Himaten!",
       "mangaka": [
         {
@@ -14220,6 +14834,26 @@
       "original_story": []
     },
     {
+      "id": 154031,
+      "title": "Himekishi-sama no Himo",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Himekishi-sama no Himo",
+      "mangaka": [
+        {
+          "name": "Keyyan",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Tooru Shirogane",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 165364,
       "title": "Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi",
       "score": 9,
@@ -14229,6 +14863,21 @@
       "mangaka": [
         {
           "name": "Umetarou Aoi",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
+      "id": 137303,
+      "title": "Hirayasumi",
+      "score": 10,
+      "status": "reading",
+      "volumes_read": 2,
+      "anilist_title": "Hirayasumi",
+      "mangaka": [
+        {
+          "name": "Keigo Shinzo",
           "role": "Story & Art"
         }
       ],
@@ -14400,7 +15049,7 @@
       "score": 8,
       "status": "reading",
       "volumes_read": 6,
-      "anilist_title": "Imaizumin-chi wa Douyara Gal no Tamariba ni Natteru rashii: DEEP",
+      "anilist_title": "Imaizumi-nchi wa Douyara Gal no Tamariba ni Natteru rashii: DEEP",
       "mangaka": [
         {
           "name": "Gorou Nori",
@@ -14470,6 +15119,26 @@
       "original_story": [
         {
           "name": "Miya Fujima",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
+      "id": 83147,
+      "title": "Isekai de Café wo Kaiten shimashita.",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 3,
+      "anilist_title": "Isekai de Cafe wo Kaiten Shimashita.",
+      "mangaka": [
+        {
+          "name": "Mei Noguchi",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Ringo Amasawa",
           "role": "Original Story"
         }
       ]
@@ -14550,6 +15219,26 @@
       "original_story": [
         {
           "name": "Fehu Kazuno",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
+      "id": 181468,
+      "title": "Isekai Nidome no Ossan, Dou Kangaetemo Koukousei Yuusha yori Tsuyoi",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Isekai Nidome no Ossan, Dou Kangaete mo Koukousei Yuusha yori Tsuyoi",
+      "mangaka": [
+        {
+          "name": "Hizumi Itou",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Nagi Yagami",
           "role": "Original Story"
         }
       ]
@@ -14730,6 +15419,26 @@
       "original_story": []
     },
     {
+      "id": 167358,
+      "title": "Kaifukushoku no Akuyaku Reijou",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 5,
+      "anilist_title": "Kaifukushoku no Akuyaku Reijou",
+      "mangaka": [
+        {
+          "name": "Namura Katamura",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Puni-chan",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 131763,
       "title": "Kajiya de Hajimeru Isekai Slow Life",
       "score": 8,
@@ -14808,6 +15517,21 @@
       "mangaka": [
         {
           "name": "Kyouko Hikawa",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
+      "id": 188407,
+      "title": "Kane no Naru Mori",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Kane no Naru Mori",
+      "mangaka": [
+        {
+          "name": "Kyouhei Tawara",
           "role": "Story & Art"
         }
       ],
@@ -15044,6 +15768,21 @@
       "original_story": []
     },
     {
+      "id": 153691,
+      "title": "Kishi Danchou no Elf-san datte Otome ga Shitai.",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Kishidanchou no Elf-san Datte Otome ga Shitai.",
+      "mangaka": [
+        {
+          "name": "Tsutomu Oono",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 155137,
       "title": "Kizoku kara Shomin ni Natta node, Konyaku wo Kaishou saremashita!",
       "score": 8,
@@ -15233,6 +15972,26 @@
       "original_story": []
     },
     {
+      "id": 173122,
+      "title": "Konyaku Haki sareta Koushaku Reijou wa Reijou no Kamen wo Nugisuteru",
+      "score": 8,
+      "status": "completed",
+      "volumes_read": 5,
+      "anilist_title": "Konyaku Haki Sareta Koushaku Reijou wa Reijou no Kamen wo Nugisuteru",
+      "mangaka": [
+        {
+          "name": "Ryou Miyama",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Neko Suzumori",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 190710,
       "title": "Konyaku Haki wo Manugareta Koushaku Reijou wa, Otto no Ai wo Shinjirarenai",
       "score": 8,
@@ -15311,8 +16070,8 @@
       "id": 197279,
       "title": "Koukyuu no Hana Yuishi",
       "score": 8,
-      "status": "reading",
-      "volumes_read": 0,
+      "status": "completed",
+      "volumes_read": 3,
       "anilist_title": "Koukyuu no Hanayuishi",
       "mangaka": [
         {
@@ -15346,6 +16105,21 @@
           "role": "Original Story"
         }
       ]
+    },
+    {
+      "id": 136979,
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+      "mangaka": [
+        {
+          "name": "Ran Kuze",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
     },
     {
       "id": 144829,
@@ -15523,6 +16297,25 @@
       ]
     },
     {
+      "id": 189410,
+      "title": "Majo no Ending Note",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Majo no Ending Note",
+      "mangaka": [
+        {
+          "name": "Sola Ishihara",
+          "role": "Story"
+        },
+        {
+          "name": "Shoubu",
+          "role": "Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 166626,
       "title": "Majo to Youhei",
       "score": 9,
@@ -15578,6 +16371,26 @@
       "original_story": [
         {
           "name": "Umikaze Minamino",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
+      "id": 177700,
+      "title": "Mamahaha no Kokoroe",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 3,
+      "anilist_title": "Mamahaha no Kokoroe",
+      "mangaka": [
+        {
+          "name": "Sora Hoonoki",
+          "role": "Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Thor",
           "role": "Original Story"
         }
       ]
@@ -15696,6 +16509,30 @@
       ]
     },
     {
+      "id": 148365,
+      "title": "Marriage of Convenience",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 3,
+      "anilist_title": "Gyeolhon Jangsa",
+      "mangaka": [
+        {
+          "name": "Ant Studio",
+          "role": "Story & Art"
+        },
+        {
+          "name": "Hanheun",
+          "role": "Story"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "KEN",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 189507,
       "title": "Maryoku Kare no Dark Elf",
       "score": 9,
@@ -15761,11 +16598,31 @@
       ]
     },
     {
+      "id": 136309,
+      "title": "Mezase Gouka Kyakusen!! Fune Shoukan Skill de Isekai Rich Life wo Te ni Irero",
+      "score": 9,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Mezase Gouka Kyakusen!!: Fune Shoukan Skill de Isekai Rich Life wo Te ni Irero",
+      "mangaka": [
+        {
+          "name": "Anan Zazalon",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Tamutamu",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 180369,
       "title": "Migawari de Totsuida Reikoku Kokuou wa Hatsukoi Aite deshita",
       "score": 8,
-      "status": "reading",
-      "volumes_read": 0,
+      "status": "completed",
+      "volumes_read": 4,
       "anilist_title": "Migawari de Totsuida Reikoku Kokuou wa Hatsukoi Aite deshita",
       "mangaka": [
         {
@@ -15881,6 +16738,21 @@
       "original_story": []
     },
     {
+      "id": 178802,
+      "title": "Momogusa-san ga Monogusasugiru!!",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Momogusa-san ga Monogusasugiru!!",
+      "mangaka": [
+        {
+          "name": "Tsuki Anmi",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 111798,
       "title": "Mono",
       "score": 8,
@@ -15971,6 +16843,30 @@
       ]
     },
     {
+      "id": 147659,
+      "title": "My Secretly Hot Husband",
+      "score": 9,
+      "status": "reading",
+      "volumes_read": 3,
+      "anilist_title": "Nampyeoni Mimoreul Sumgim",
+      "mangaka": [
+        {
+          "name": "Bi-Nam Ga",
+          "role": "Story"
+        },
+        {
+          "name": "Harara",
+          "role": "Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Jeong-Yeon",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 189385,
       "title": "Nannimo Umaku Ikanakattara Dou deshou",
       "score": 7,
@@ -16015,6 +16911,21 @@
       "mangaka": [
         {
           "name": "Haru Hisakawa",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
+      "id": 15484,
+      "title": "Nemuru Baka",
+      "score": 8,
+      "status": "completed",
+      "volumes_read": 1,
+      "anilist_title": "Nemurubaka",
+      "mangaka": [
+        {
+          "name": "Masakazu Ishiguro",
           "role": "Story & Art"
         }
       ],
@@ -16160,6 +17071,26 @@
       "original_story": []
     },
     {
+      "id": 149135,
+      "title": "Not-Sew-Wicked Stepmom",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 3,
+      "anilist_title": "Gyemoinde, Ttari Neomu Gwiyeowo",
+      "mangaka": [
+        {
+          "name": "Gu-Raeng Mo",
+          "role": "Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "ILU",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 130417,
       "title": "Odoriba ni Skirt ga Naru",
       "score": 9,
@@ -16230,6 +17161,26 @@
       "original_story": [
         {
           "name": "Toudou Daiki",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
+      "id": 198341,
+      "title": "Okazari no Kouhi? Nani Sore Tenshoku desu!",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Okazari no Kouhi? Nani Sore Tenshoku desu!",
+      "mangaka": [
+        {
+          "name": "Sayu Yudono",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Yukino Yukino",
           "role": "Original Story"
         }
       ]
@@ -16360,6 +17311,21 @@
       "original_story": []
     },
     {
+      "id": 46722,
+      "title": "Ore no Kanojo ni Nanika Youkai",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Ore no Kanojo ni Nanika Youkai",
+      "mangaka": [
+        {
+          "name": "Karino Takatsu",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 145320,
       "title": "Osananajimi to wa Love Comedy ni Naranai",
       "score": 8,
@@ -16409,7 +17375,7 @@
       "title": "Otaku ni Yasashii Gal wa Inai!?",
       "score": 9,
       "status": "reading",
-      "volumes_read": 2,
+      "volumes_read": 3,
       "anilist_title": "Otaku ni Yasashii Gal wa Inai!?",
       "mangaka": [
         {
@@ -16484,6 +17450,25 @@
         {
           "name": "Naoko Kodama",
           "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
+      "id": 191071,
+      "title": "Pechi Pan Pochin",
+      "score": 8,
+      "status": "completed",
+      "volumes_read": 0,
+      "anilist_title": "Pechi Pan Pachin",
+      "mangaka": [
+        {
+          "name": "Takuzou Kome",
+          "role": "Story"
+        },
+        {
+          "name": "Katami Shoulder",
+          "role": "Art"
         }
       ],
       "original_story": []
@@ -16729,6 +17714,25 @@
       ]
     },
     {
+      "id": 121285,
+      "title": "Saikyou no Ossan Hunter Isekai e: Kondo koso Yukkuri Shizuka ni Kurashitai",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Saikyou no Ossan Hunter Isekai e: Kondo koso Yukkuri Shizuka ni Kurashitai",
+      "mangaka": [
+        {
+          "name": "Shuuichi Tsukishima",
+          "role": "Story"
+        },
+        {
+          "name": "Nagi Isawa",
+          "role": "Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 109045,
       "title": "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi (Kari) Rashii desu yo?",
       "score": 8,
@@ -16787,6 +17791,21 @@
           "role": "Original Story"
         }
       ]
+    },
+    {
+      "id": 183859,
+      "title": "Saiyou no Kamen: Kokoro ga Yomeru Gekokujou Naitei",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Saiyou no Kamen: Kokoro ga Yomeru Gekokujou Naitei",
+      "mangaka": [
+        {
+          "name": "Shisomaru",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
     },
     {
       "id": 6310,
@@ -16893,6 +17912,21 @@
       "original_story": []
     },
     {
+      "id": 181801,
+      "title": "Shachou to Sake to Hoshi",
+      "score": 9,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Shachou to Sake to Hoshi",
+      "mangaka": [
+        {
+          "name": "Zurikishi",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 159062,
       "title": "Shikkaku kara Hajimeru Nariagari Madoushidou! The Comic",
       "score": 7,
@@ -16935,6 +17969,25 @@
           "role": "Original Story"
         }
       ]
+    },
+    {
+      "id": 189860,
+      "title": "Shima Rock",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Shima Rock",
+      "mangaka": [
+        {
+          "name": "Manose",
+          "role": "Story"
+        },
+        {
+          "name": "Miharu",
+          "role": "Art"
+        }
+      ],
+      "original_story": []
     },
     {
       "id": 114175,
@@ -16992,6 +18045,26 @@
       "original_story": []
     },
     {
+      "id": 131176,
+      "title": "Shokei Shoujo no Virgin Road",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Shokei Shoujo no Virgin Road",
+      "mangaka": [
+        {
+          "name": "Ryou Mitsuya",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Mato Satou",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 155274,
       "title": "Shoudoubutsu-kei Reijou wa Koori no Ouji ni Dekiai sareru",
       "score": 8,
@@ -17045,6 +18118,21 @@
           "role": "Original Story"
         }
       ]
+    },
+    {
+      "id": 196788,
+      "title": "Slap Shot Girls",
+      "score": 9,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Slap Shot Girls",
+      "mangaka": [
+        {
+          "name": "Arupa",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
     },
     {
       "id": 187001,
@@ -17404,6 +18492,26 @@
       "original_story": []
     },
     {
+      "id": 115917,
+      "title": "Tensei Kenja no Isekai Life: Dai-2 no Shokugyou wo Ete, Sekai Saikyou ni Narimashita",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 6,
+      "anilist_title": "Tensei Kenja no Isekai Life: Daini no Shokugyo wo Ete, Sekai Saikyou ni Narimashita",
+      "mangaka": [
+        {
+          "name": "Jie Peng",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Shotou Shinkou",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 114843,
       "title": "Tensei Kizoku no Isekai Boukenroku: Jichou wo Shiranai Kamigami no Shito",
       "score": 8,
@@ -17499,6 +18607,26 @@
       "original_story": [
         {
           "name": "Renkinou",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
+      "id": 147551,
+      "title": "Tensei Youjo wa Owabi Cheat de Isekai Going My Way",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Tensei Youjo wa Owabi Cheat de Isekai Going My Way",
+      "mangaka": [
+        {
+          "name": "Kuro Mizutani",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Kon Takagi",
           "role": "Original Story"
         }
       ]
@@ -17704,6 +18832,26 @@
       "original_story": []
     },
     {
+      "id": 173119,
+      "title": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+      "score": 10,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+      "mangaka": [
+        {
+          "name": "hat.",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Nanigashi Shima",
+          "role": "Original Story"
+        }
+      ]
+    },
+    {
       "id": 162740,
       "title": "TS Eiseihei-san no Senjou Nikki",
       "score": 8,
@@ -17836,9 +18984,9 @@
     {
       "id": 126871,
       "title": "Uchi no Otouto-domo ga Sumimasen",
-      "score": 9,
+      "score": 10,
       "status": "reading",
-      "volumes_read": 5,
+      "volumes_read": 6,
       "anilist_title": "Uchi no Otoutodomo ga Sumimasen",
       "mangaka": [
         {
@@ -17914,6 +19062,21 @@
       "original_story": []
     },
     {
+      "id": 161184,
+      "title": "Utsushicha Dame na Kao",
+      "score": 9,
+      "status": "reading",
+      "volumes_read": 1,
+      "anilist_title": "Utsushicha Dame na Kao",
+      "mangaka": [
+        {
+          "name": "FLOWERCHILD",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 114417,
       "title": "Uzaki-chan wa Asobitai!",
       "score": 9,
@@ -17942,6 +19105,26 @@
         }
       ],
       "original_story": []
+    },
+    {
+      "id": 198271,
+      "title": "Wagamama na Futago no Imouto ni Subete wo Ubawareta Ane desu ga, Mushiro Honmou desu! Daini no Jinsei wa Aisuru Gourmet to Mofumofu ni Kakomarete Tanoshiku Kurashimasu",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Wagamama na Futago no Imouto ni Subete wo Ubawareta Ane desu ga, Mushiro Honmou desu!: Daini no Jinsei wa Aisuru Gourmet to Mofumofu ni Kakomarete Tanoshiku Kurashimasu",
+      "mangaka": [
+        {
+          "name": "Miki Kamitani",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Jyogesayuu",
+          "role": "Original Story"
+        }
+      ]
     },
     {
       "id": 156622,
@@ -18354,6 +19537,21 @@
       ]
     },
     {
+      "id": 76015,
+      "title": "Yuube wa Otanoshimi Deshita ne",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 0,
+      "anilist_title": "Yuube wa Otanoshimi Deshita ne",
+      "mangaka": [
+        {
+          "name": "Renjuurou Kindaichi",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": []
+    },
+    {
       "id": 154528,
       "title": "Yuusha ni Zenbu Ubawareta Ore wa Yuusha no Hahaoya to Party wo Kumimashita!",
       "score": 7,
@@ -18481,6 +19679,26 @@
         }
       ],
       "original_story": []
+    },
+    {
+      "id": 153949,
+      "title": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "score": 8,
+      "status": "reading",
+      "volumes_read": 7,
+      "anilist_title": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "mangaka": [
+        {
+          "name": "Shin Arakawa",
+          "role": "Story & Art"
+        }
+      ],
+      "original_story": [
+        {
+          "name": "Haka Tokura",
+          "role": "Original Story"
+        }
+      ]
     },
     {
       "id": 148227,
@@ -19103,7 +20321,7 @@
           "role": "Sub Character Design"
         },
         {
-          "name": "Tomoka Ootaki",
+          "name": "Yasuka Ootaki",
           "role": "Sub Character Design"
         }
       ],
@@ -19404,7 +20622,7 @@
           "role": "Sub Character Design"
         },
         {
-          "name": "Kiko Morifuji",
+          "name": "Mariko Moritou",
           "role": "Sub Character Design"
         },
         {
@@ -19776,6 +20994,40 @@
       "series_composition": []
     },
     {
+      "id": 61984,
+      "title": "Bâan: Otona no Kyoukai",
+      "score": 8,
+      "status": "completed",
+      "episodes_watched": 1,
+      "anilist_title": "bâan: Otona no Kyoukai",
+      "studios": [
+        "studio daisy"
+      ],
+      "directors": [
+        {
+          "name": "Yoshimitsu Oohashi",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Hanyuu",
+          "role": "Character Design"
+        },
+        {
+          "name": "Marin Inai",
+          "role": "Sub Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Garnt Maneetapho",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": []
+    },
+    {
       "id": 60293,
       "title": "Ballpark de Tsukamaete!",
       "score": 8,
@@ -19844,40 +21096,6 @@
           "role": "Series Composition"
         }
       ]
-    },
-    {
-      "id": 61984,
-      "title": "Bâan: Otona no Kyoukai",
-      "score": 8,
-      "status": "completed",
-      "episodes_watched": 1,
-      "anilist_title": "bâan: Otona no Kyoukai",
-      "studios": [
-        "studio daisy"
-      ],
-      "directors": [
-        {
-          "name": "Yoshimitsu Oohashi",
-          "role": "Director"
-        }
-      ],
-      "chara_design": [
-        {
-          "name": "Hanyuu",
-          "role": "Character Design"
-        },
-        {
-          "name": "Marin Inai",
-          "role": "Sub Character Design"
-        }
-      ],
-      "original_creator": [
-        {
-          "name": "Garnt Maneetapho",
-          "role": "Original Creator"
-        }
-      ],
-      "series_composition": []
     },
     {
       "id": 50854,
@@ -20782,7 +22000,7 @@
       ],
       "chara_design": [
         {
-          "name": "Raemz",
+          "name": "raemz",
           "role": "Original Character Design"
         },
         {
@@ -20808,7 +22026,7 @@
       "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
       "score": 9,
       "status": "watching",
-      "episodes_watched": 3,
+      "episodes_watched": 7,
       "anilist_title": "Chitose-kun wa Ramune Bin no Naka Part 2",
       "studios": [
         "feel."
@@ -20816,7 +22034,7 @@
       "directors": [],
       "chara_design": [
         {
-          "name": "Raemz",
+          "name": "raemz",
           "role": "Original Character Design"
         },
         {
@@ -21338,7 +22556,7 @@
       "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
       "score": 9,
       "status": "watching",
-      "episodes_watched": 5,
+      "episodes_watched": 8,
       "anilist_title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "studios": [
         "diomedéa"
@@ -22954,7 +24172,7 @@
           "role": "Original Character Design"
         },
         {
-          "name": "Tomoka Ootaki",
+          "name": "Yasuka Ootaki",
           "role": "Character Design"
         },
         {
@@ -23060,6 +24278,66 @@
           "role": "Series Composition"
         }
       ]
+    },
+    {
+      "id": 38476,
+      "title": "Heya Camp△",
+      "score": 10,
+      "status": "completed",
+      "episodes_watched": 12,
+      "anilist_title": "Heya Camp△",
+      "studios": [
+        "C-Station"
+      ],
+      "directors": [
+        {
+          "name": "Masato Jinbou",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Mutsumi Sasaki",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Afro",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Mutsumi Itou",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
+      "id": 41061,
+      "title": "Heya Camp△: Sauna to Gohan to Sanrin Bike",
+      "score": 10,
+      "status": "completed",
+      "episodes_watched": 1,
+      "anilist_title": "Heya Camp△: Sauna to Gohan to Sanrin Bike",
+      "studios": [
+        "C-Station"
+      ],
+      "directors": [],
+      "chara_design": [
+        {
+          "name": "Mutsumi Sasaki",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Afro",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": []
     },
     {
       "id": 60658,
@@ -25646,7 +26924,7 @@
       "title": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 5,
+      "episodes_watched": 9,
       "anilist_title": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
       "studios": [
         "SynergySP"
@@ -26145,6 +27423,41 @@
       ]
     },
     {
+      "id": 57611,
+      "title": "Kimi wa Meido-sama.",
+      "score": 9,
+      "status": "completed",
+      "episodes_watched": 12,
+      "anilist_title": "Kimi wa Meido-sama.",
+      "studios": [
+        "Felix Film"
+      ],
+      "directors": [
+        {
+          "name": "Ayumu Watanabe",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Tomoyasu Kurashima",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Shotan",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Hitomi Mieno",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
       "id": 61782,
       "title": "Kirei ni Shitemoraemasu ka.",
       "score": 9,
@@ -26516,6 +27829,41 @@
       "series_composition": [
         {
           "name": "Yuka Yamada",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
+      "id": 34984,
+      "title": "Koi wa Ameagari no You ni",
+      "score": 9,
+      "status": "watching",
+      "episodes_watched": 7,
+      "anilist_title": "Koi wa Ameagari no You ni",
+      "studios": [
+        "WIT STUDIO"
+      ],
+      "directors": [
+        {
+          "name": "Ayumu Watanabe",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Yuka Shibata",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Jun Mayuzuki",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Hitomi Mieno",
           "role": "Series Composition"
         }
       ]
@@ -27046,6 +28394,41 @@
       ]
     },
     {
+      "id": 15379,
+      "title": "Kotoura-san",
+      "score": 9,
+      "status": "completed",
+      "episodes_watched": 12,
+      "anilist_title": "Kotoura-san",
+      "studios": [
+        "AIC"
+      ],
+      "directors": [
+        {
+          "name": "Masahiko Oota",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Takaharu Ookuma",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Enokids",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Takashi Aoshima",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
       "id": 56907,
       "title": "Koujo Denka no Kateikyoushi",
       "score": 8,
@@ -27169,6 +28552,49 @@
       "status": "completed",
       "episodes_watched": 12,
       "anilist_title": "Kuma Kuma Kuma Bear",
+      "studios": [
+        "EMT Squared"
+      ],
+      "directors": [
+        {
+          "name": "Hisashi Ishii",
+          "role": "Chief Director"
+        },
+        {
+          "name": "Yuu Nobuta",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "029",
+          "role": "Original Character Design"
+        },
+        {
+          "name": "Yuki Nakano",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Kumanano",
+          "role": "Original Story"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Takashi Aoshima",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
+      "id": 45486,
+      "title": "Kuma Kuma Kuma Bear Punch!",
+      "score": 9,
+      "status": "completed",
+      "episodes_watched": 12,
+      "anilist_title": "Kuma Kuma Kuma Bear Punch!",
       "studios": [
         "EMT Squared"
       ],
@@ -27352,7 +28778,7 @@
       "title": "Kusuriya no Hitorigoto 3rd Season",
       "score": 10,
       "status": "watching",
-      "episodes_watched": 5,
+      "episodes_watched": 9,
       "anilist_title": "Kusuriya no Hitorigoto 3rd Season",
       "studios": [
         "OLM"
@@ -28362,7 +29788,7 @@
       "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
       "score": 9,
       "status": "watching",
-      "episodes_watched": 5,
+      "episodes_watched": 8,
       "anilist_title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
       "studios": [
         "studio A-CAT"
@@ -29568,7 +30994,7 @@
       "title": "Ojisan wa Kawaii Mono ga Osuki.",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 3,
+      "episodes_watched": 6,
       "anilist_title": "Oji-san wa Kawaii Mono ga Osuki.",
       "studios": [
         "LIDENFILMS"
@@ -30209,37 +31635,6 @@
       ]
     },
     {
-      "id": 62144,
-      "title": "Potion, Wagami wo Tasukeru",
-      "score": 7,
-      "status": "completed",
-      "episodes_watched": 12,
-      "anilist_title": "Potion, Wagami wo Tasukeru",
-      "studios": [
-        "Imagica Infos",
-        "Imageworks Studio"
-      ],
-      "directors": [
-        {
-          "name": "Mikiko Furukawa",
-          "role": "Director"
-        }
-      ],
-      "chara_design": [
-        {
-          "name": "Sunaho Tobe",
-          "role": "Original Character Design"
-        }
-      ],
-      "original_creator": [
-        {
-          "name": "Akira Iwafune",
-          "role": "Original Creator"
-        }
-      ],
-      "series_composition": []
-    },
-    {
       "id": 54616,
       "title": "Potion-danomi de Ikinobimasu!",
       "score": 8,
@@ -30281,6 +31676,37 @@
           "role": "Series Composition"
         }
       ]
+    },
+    {
+      "id": 62144,
+      "title": "Potion, Wagami wo Tasukeru",
+      "score": 7,
+      "status": "completed",
+      "episodes_watched": 12,
+      "anilist_title": "Potion, Wagami wo Tasukeru",
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
+      ],
+      "directors": [
+        {
+          "name": "Mikiko Furukawa",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Sunaho Tobe",
+          "role": "Original Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Akira Iwafune",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": []
     },
     {
       "id": 39292,
@@ -30485,7 +31911,7 @@
       "title": "Romelia Senki",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 5,
+      "episodes_watched": 9,
       "anilist_title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
       "studios": [
         "Atra"
@@ -30713,7 +32139,7 @@
     {
       "id": 53590,
       "title": "Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.",
-      "score": 7,
+      "score": 8,
       "status": "completed",
       "episodes_watched": 12,
       "anilist_title": "Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.",
@@ -31747,7 +33173,7 @@
       "title": "Sekai Saikyou no Majo, Hajimemashita",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 4,
+      "episodes_watched": 8,
       "anilist_title": "Sekai Saikyou no Majo, Hajimemashita",
       "studios": [
         "Bridge",
@@ -32258,7 +33684,7 @@
       "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 3,
+      "episodes_watched": 7,
       "anilist_title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "studios": [
         "HORNETS"
@@ -32326,6 +33752,45 @@
       "series_composition": [
         {
           "name": "Hiroshi Oonogi",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
+      "id": 54913,
+      "title": "Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",
+      "score": 8,
+      "status": "completed",
+      "episodes_watched": 12,
+      "anilist_title": "Shinmai Ossan Bouken-sha, Saikyou Party ni Shinu Hodo Kitaerarete Muteki ni Naru.",
+      "studios": [
+        "Yumeta Company"
+      ],
+      "directors": [
+        {
+          "name": "Shin Katagai",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Tea",
+          "role": "Original Character Design"
+        },
+        {
+          "name": "Mari Eguchi",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Kiraku Kishima",
+          "role": "Original Story"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Kasumi Tsuchida",
           "role": "Series Composition"
         }
       ]
@@ -32448,7 +33913,7 @@
       "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
       "score": 9,
       "status": "watching",
-      "episodes_watched": 4,
+      "episodes_watched": 8,
       "anilist_title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
       "studios": [
         "Tezuka Productions"
@@ -32701,6 +34166,41 @@
       "series_composition": [
         {
           "name": "Takaomi Kanasaki",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
+      "id": 50416,
+      "title": "Skip to Loafer",
+      "score": 9,
+      "status": "completed",
+      "episodes_watched": 12,
+      "anilist_title": "Skip to Loafer",
+      "studios": [
+        "P.A.WORKS"
+      ],
+      "directors": [
+        {
+          "name": "Kotomi Deai",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Manami Umeshita",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Misaki Takamatsu",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Kotomi Deai",
           "role": "Series Composition"
         }
       ]
@@ -33286,7 +34786,7 @@
       "directors": [],
       "chara_design": [
         {
-          "name": "Tomoka Ootaki",
+          "name": "Yasuka Ootaki",
           "role": "Character Design"
         }
       ],
@@ -33724,7 +35224,7 @@
       "title": "Tempal: Item no Chikara",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 5,
+      "episodes_watched": 9,
       "anilist_title": "Tempal: Item no Chikara",
       "studios": [
         "J.C.STAFF"
@@ -33948,7 +35448,7 @@
       "title": "Tensei Goblin dakedo Shitsumon Aru?",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 6,
+      "episodes_watched": 8,
       "anilist_title": "Tensei Goblin Dakedo Shitsumon Aru?",
       "studios": [
         "BAKKKA"
@@ -34102,7 +35602,7 @@
       "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 6,
+      "episodes_watched": 9,
       "anilist_title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
       "studios": [
         "GeyeG Pictures"
@@ -34141,7 +35641,7 @@
       "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 6,
+      "episodes_watched": 10,
       "anilist_title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
       "studios": [
         "Felix Film"
@@ -34292,7 +35792,7 @@
       "title": "Tensei shitara Ken deshita II",
       "score": 9,
       "status": "watching",
-      "episodes_watched": 5,
+      "episodes_watched": 8,
       "anilist_title": "Tensei Shitara Ken Deshita 2nd Season",
       "studios": [
         "C2C"
@@ -35092,7 +36592,7 @@
       ],
       "chara_design": [
         {
-          "name": "Raemz",
+          "name": "raemz",
           "role": "Original Character Design"
         },
         {
@@ -35274,7 +36774,7 @@
       "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 4,
+      "episodes_watched": 8,
       "anilist_title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "studios": [
         "P.A.WORKS"
@@ -35313,7 +36813,7 @@
       "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 18,
+      "episodes_watched": 22,
       "anilist_title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
       "studios": [
         "GoHands"
@@ -35503,9 +37003,9 @@
     {
       "id": 63061,
       "title": "Uchi no Otouto-domo ga Sumimasen",
-      "score": 9,
+      "score": 10,
       "status": "watching",
-      "episodes_watched": 17,
+      "episodes_watched": 21,
       "anilist_title": "Uchi no Otouto-domo ga Sumimasen",
       "studios": [
         "Lay-duce"
@@ -36755,7 +38255,7 @@
       "title": "Yasei no Last Boss ga Arawareta! 2nd Season",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 6,
+      "episodes_watched": 10,
       "anilist_title": "Yasei no Last Boss ga Arawareta! 2nd Season",
       "studios": [
         "WAO World"
@@ -37098,7 +38598,7 @@
       "title": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
       "score": 8,
       "status": "watching",
-      "episodes_watched": 5,
+      "episodes_watched": 8,
       "anilist_title": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
       "studios": [
         "Jumondou"
@@ -37203,6 +38703,136 @@
       ]
     },
     {
+      "id": 34798,
+      "title": "Yuru Camp△",
+      "score": 10,
+      "status": "completed",
+      "episodes_watched": 12,
+      "anilist_title": "Yuru Camp△",
+      "studios": [
+        "C-Station"
+      ],
+      "directors": [
+        {
+          "name": "Yoshiaki Kyougoku",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Mutsumi Sasaki",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Afro",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Jin Tanaka",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
+      "id": 38475,
+      "title": "Yuru Camp△ Movie",
+      "score": 10,
+      "status": "completed",
+      "episodes_watched": 1,
+      "anilist_title": "Yuru Camp△ Movie",
+      "studios": [
+        "C-Station"
+      ],
+      "directors": [
+        {
+          "name": "Yoshiaki Kyougoku",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Mutsumi Sasaki",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Afro",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": []
+    },
+    {
+      "id": 38474,
+      "title": "Yuru Camp△ Season 2",
+      "score": 10,
+      "status": "completed",
+      "episodes_watched": 13,
+      "anilist_title": "Yuru Camp△ SEASON 2",
+      "studios": [
+        "C-Station"
+      ],
+      "directors": [
+        {
+          "name": "Yoshiaki Kyougoku",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Mutsumi Sasaki",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Afro",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Jin Tanaka",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
+      "id": 37341,
+      "title": "Yuru Camp△ Specials",
+      "score": 10,
+      "status": "completed",
+      "episodes_watched": 3,
+      "anilist_title": "Yuru Camp△ OVA",
+      "studios": [
+        "C-Station"
+      ],
+      "directors": [
+        {
+          "name": "Yoshiaki Kyougoku",
+          "role": "Director"
+        }
+      ],
+      "chara_design": [
+        {
+          "name": "Mutsumi Sasaki",
+          "role": "Character Design"
+        }
+      ],
+      "original_creator": [
+        {
+          "name": "Afro",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": []
+    },
+    {
       "id": 10495,
       "title": "Yuru Yuri",
       "score": 8,
@@ -37233,6 +38863,35 @@
       "series_composition": [
         {
           "name": "Takashi Aoshima",
+          "role": "Series Composition"
+        }
+      ]
+    },
+    {
+      "id": 64717,
+      "title": "Yuusanchi! from Yuu-hachi",
+      "score": 8,
+      "status": "watching",
+      "episodes_watched": 6,
+      "anilist_title": "Yuusanchi! from Yuuhachi",
+      "studios": [
+        "Fanworks"
+      ],
+      "directors": [],
+      "chara_design": [],
+      "original_creator": [
+        {
+          "name": "Yuuhachi",
+          "role": "Original Creator"
+        }
+      ],
+      "series_composition": [
+        {
+          "name": "Rarecho",
+          "role": "Series Composition"
+        },
+        {
+          "name": "Gaku Kinoshita",
           "role": "Series Composition"
         }
       ]
