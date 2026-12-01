@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:42:08.268547+00:00",
+  "generated_at": "2026-12-01T02:37:12.968210+00:00",
   "ok": false,
   "grace_hours": 4,
   "late_alarm_hours": 8,
@@ -7,26 +7,26 @@
     {
       "name": "MAL Sync",
       "status": "late",
-      "detail": "Erfolg 2026-11-23T14:48:55Z (Run 45198241172), aber 10.5h nach Termin 2026-11-23T04:17:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-23T04:17:00+00:00"
+      "detail": "Erfolg 2026-11-30T15:38:24Z (Run 46452638914), aber 11.4h nach Termin 2026-11-30T04:17:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T04:17:00+00:00"
     },
     {
       "name": "MAL Friends Candidates",
       "status": "late",
-      "detail": "Erfolg 2026-11-23T15:09:51Z (Run 45202101694), aber 10.6h nach Termin 2026-11-23T04:35:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-23T04:35:00+00:00"
+      "detail": "Erfolg 2026-11-30T15:58:19Z (Run 46456421609), aber 11.4h nach Termin 2026-11-30T04:35:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T04:35:00+00:00"
     },
     {
       "name": "AniList Export",
       "status": "late",
-      "detail": "Erfolg 2026-11-23T15:24:49Z (Run 45204934607), aber 10.6h nach Termin 2026-11-23T04:47:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-23T04:47:00+00:00"
+      "detail": "Erfolg 2026-11-30T16:14:29Z (Run 46459572039), aber 11.5h nach Termin 2026-11-30T04:47:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T04:47:00+00:00"
     },
     {
       "name": "Abo-Katalog-Check",
       "status": "late",
-      "detail": "Erfolg 2026-11-23T15:59:00Z (Run 45211288301), aber 10.7h nach Termin 2026-11-23T05:17:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-23T05:17:00+00:00"
+      "detail": "Erfolg 2026-11-30T16:56:00Z (Run 46467534884), aber 11.7h nach Termin 2026-11-30T05:17:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T05:17:00+00:00"
     },
     {
       "name": "Verlags-Announcements",
@@ -43,8 +43,8 @@
     {
       "name": "Streaming Rollcheck",
       "status": "late",
-      "detail": "Erfolg 2026-11-29T11:56:00Z (Run 46259658772), aber 8.7h nach Termin 2026-11-29T03:17:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-29T03:17:00+00:00"
+      "detail": "Erfolg 2026-11-30T13:39:55Z (Run 46430683414), aber 10.4h nach Termin 2026-11-30T03:17:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T03:17:00+00:00"
     },
     {
       "name": "Theme & Seiyuu Harvest",
@@ -55,20 +55,20 @@
     {
       "name": "ADN Katalog Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-11-23T16:24:17Z (Run 45216107261), aber 10.7h nach Termin 2026-11-23T05:40:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-23T05:40:00+00:00"
+      "detail": "Erfolg 2026-11-30T17:21:05Z (Run 46472324350), aber 11.7h nach Termin 2026-11-30T05:40:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T05:40:00+00:00"
     },
     {
       "name": "Anime2You Feed Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-11-29T15:46:19Z (Run 46280272789), aber 9.3h nach Termin 2026-11-29T06:30:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-29T06:30:00+00:00"
+      "detail": "Erfolg 2026-11-30T19:36:50Z (Run 46497148190), aber 13.1h nach Termin 2026-11-30T06:30:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T06:30:00+00:00"
     },
     {
       "name": "DE-License-Check",
-      "status": "late",
-      "detail": "Erfolg 2026-11-23T18:53:13Z (Run 45243087891), aber 11.9h nach Termin 2026-11-23T07:00:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-23T07:00:00+00:00"
+      "status": "failed",
+      "detail": "letzter Run 2026-11-30T19:51:10Z: failure (Run 46499742142)",
+      "expected": "2026-11-30T07:00:00+00:00"
     },
     {
       "name": "Staff Harvest",
@@ -85,14 +85,14 @@
     {
       "name": "Manga Million Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-11-23T15:21:44Z (Run 45204358200), aber 10.7h nach Termin 2026-11-23T04:40:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-23T04:40:00+00:00"
+      "detail": "Erfolg 2026-11-30T16:10:37Z (Run 46458820603), aber 11.5h nach Termin 2026-11-30T04:40:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T04:40:00+00:00"
     },
     {
       "name": "Titel-Index",
       "status": "late",
-      "detail": "Erfolg 2026-11-23T15:26:27Z (Run 45205252149), aber 10.6h nach Termin 2026-11-23T04:50:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-23T04:50:00+00:00"
+      "detail": "Erfolg 2026-11-30T16:16:03Z (Run 46459890768), aber 11.4h nach Termin 2026-11-30T04:50:00+00:00 (Schwelle 8h)",
+      "expected": "2026-11-30T04:50:00+00:00"
     }
   ]
 }
