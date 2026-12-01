@@ -44,5 +44,9 @@ jobs:
             echo "Keine Index-Aenderungen - kein Commit"
           else
             git commit -m "title_index: Snapshot $(date -u +%F)"
-            git push
+            git push || (sleep 20 && git pull --rebase origin main && git push) || {
+              git rebase --abort 2>/dev/null || true
+              echo "::warning::Push nach Retry fehlgeschlagen (Remote-Kollision) - Snapshot nur im Runner, naechster Lauf wiederholt."
+            }
           fi
+

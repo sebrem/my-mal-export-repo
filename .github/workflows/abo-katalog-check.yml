@@ -174,11 +174,34 @@ jobs:
         env:
           REPO_ROOT: ${{ github.workspace }}
 
-      - name: Änderungen committen
+      - name: Änderungen committen (konfliktfest, Regeneration statt rebase)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add abo_snapshots abo_changes.json jnc_watchlist.json index_manifest.json
-          git diff --cached --quiet || git commit -m "Abo-Katalog-Check: Snapshot + Changes $(date -u +%F)"
-          git pull --rebase origin main
-          git push || (sleep 20 && git pull --rebase origin main && git push)
+          if git diff --cached --quiet; then
+            echo "Keine Aenderungen - kein Commit noetig"
+            exit 0
+          fi
+          git commit -m "Abo-Katalog-Check: Snapshot + Changes $(date -u +%F)"
+          for i in 1 2 3; do
+            if git push; then echo "Push OK (Versuch $i)"; exit 0; fi
+            echo "Push kollidiert (Versuch $i) - Remote-Stand holen, Indexe/Manifest regenerieren"
+            git rebase --abort 2>/dev/null || true
+            mkdir -p /tmp/snap
+            cp -a --parents abo_snapshots abo_changes.json jnc_watchlist.json /tmp/snap/
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            cp -a /tmp/snap/. .
+            python3 scripts/make_indexes.py --aboindex
+            git add abo_snapshots abo_changes.json jnc_watchlist.json index_manifest.json
+            if git diff --cached --quiet; then
+              echo "Nach Remote-Update keine Aenderung mehr - kein Push noetig"
+              exit 0
+            fi
+            git commit -m "Abo-Katalog-Check: Snapshot + Changes $(date -u +%F)"
+            sleep $((i * 20))
+          done
+          echo "::warning::Abo-Katalog-Push nach 3 Versuchen fehlgeschlagen - Snapshot nur im Runner, naechster Lauf wiederholt."
+          exit 0
+

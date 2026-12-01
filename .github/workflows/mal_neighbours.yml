@@ -128,5 +128,8 @@ jobs:
             MSG="${MSG} [fehlend: ${FRIENDS_FAILED}]"
           fi
           git commit -m "$MSG" || true
-          git pull --rebase origin main
-          git push || (sleep 20 && git pull --rebase origin main && git push)
+          git push || (sleep 20 && git pull --rebase origin main && git push) || {
+            git rebase --abort 2>/dev/null || true
+            echo "::warning::Push nach Retry fehlgeschlagen (Remote-Kollision) - Snapshot nur im Runner, naechster Lauf wiederholt."
+          }
+
