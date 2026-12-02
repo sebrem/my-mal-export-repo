@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:37:12.968210+00:00",
+  "generated_at": "2026-12-02T10:59:19.263687+00:00",
   "ok": false,
   "grace_hours": 4,
   "late_alarm_hours": 8,
@@ -30,9 +30,9 @@
     },
     {
       "name": "Verlags-Announcements",
-      "status": "late",
-      "detail": "Erfolg 2026-11-25T16:09:10Z (Run 45651396421), aber 10.4h nach Termin 2026-11-25T05:47:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-25T05:47:00+00:00"
+      "status": "waiting",
+      "detail": "kein Run seit erwartetem Termin, Jitter-Fenster offen bis 2026-12-02T13:47:00+00:00",
+      "expected": "2026-12-02T05:47:00+00:00"
     },
     {
       "name": "Release-Kalender",
@@ -42,15 +42,15 @@
     },
     {
       "name": "Streaming Rollcheck",
-      "status": "late",
-      "detail": "Erfolg 2026-11-30T13:39:55Z (Run 46430683414), aber 10.4h nach Termin 2026-11-30T03:17:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-30T03:17:00+00:00"
+      "status": "waiting",
+      "detail": "kein Run seit erwartetem Termin, Jitter-Fenster offen bis 2026-12-02T11:17:00+00:00",
+      "expected": "2026-12-02T03:17:00+00:00"
     },
     {
       "name": "Theme & Seiyuu Harvest",
-      "status": "ok",
-      "detail": "Erfolg 2026-11-01T11:47:16Z (Run 41303427554), +6.7h",
-      "expected": "2026-11-01T05:03:00+00:00"
+      "status": "late",
+      "detail": "Erfolg 2026-12-01T23:41:46Z (Run 46772198446), aber 18.6h nach Termin 2026-12-01T05:03:00+00:00 (Schwelle 8h)",
+      "expected": "2026-12-01T05:03:00+00:00"
     },
     {
       "name": "ADN Katalog Harvest",
@@ -60,27 +60,27 @@
     },
     {
       "name": "Anime2You Feed Harvest",
-      "status": "late",
-      "detail": "Erfolg 2026-11-30T19:36:50Z (Run 46497148190), aber 13.1h nach Termin 2026-11-30T06:30:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-30T06:30:00+00:00"
+      "status": "ok",
+      "detail": "Erfolg 2026-12-02T03:18:38Z (Run 46801612523), +-3.2h",
+      "expected": "2026-12-02T06:30:00+00:00"
     },
     {
       "name": "DE-License-Check",
-      "status": "failed",
-      "detail": "letzter Run 2026-11-30T19:51:10Z: failure (Run 46499742142)",
+      "status": "ok",
+      "detail": "Erfolg (manuell, event=workflow_dispatch) 2026-12-01T06:49:52Z (Run 46593487271) - geplanter Run davor rot",
       "expected": "2026-11-30T07:00:00+00:00"
     },
     {
       "name": "Staff Harvest",
-      "status": "pending",
-      "detail": "live seit 2026-11-02T21:00Z; erwarteter Termin 2026-11-01T05:07:00+00:00 davor - erster Cron steht noch aus",
-      "expected": "2026-11-01T05:07:00+00:00"
+      "status": "late",
+      "detail": "Erfolg 2026-12-01T23:39:28Z (Run 46771839825), aber 18.5h nach Termin 2026-12-01T05:07:00+00:00 (Schwelle 8h)",
+      "expected": "2026-12-01T05:07:00+00:00"
     },
     {
       "name": "Interest-Stacks Harvest",
-      "status": "pending",
-      "detail": "live seit 2026-11-03T11:00Z; erwarteter Termin 2026-11-01T05:13:00+00:00 davor - erster Cron steht noch aus",
-      "expected": "2026-11-01T05:13:00+00:00"
+      "status": "late",
+      "detail": "Erfolg 2026-12-01T23:43:45Z (Run 46772504994), aber 18.5h nach Termin 2026-12-01T05:13:00+00:00 (Schwelle 8h)",
+      "expected": "2026-12-01T05:13:00+00:00"
     },
     {
       "name": "Manga Million Harvest",
