@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:59:19.263687+00:00",
+  "generated_at": "2026-12-03T15:08:17.863673+00:00",
   "ok": false,
   "grace_hours": 4,
   "late_alarm_hours": 8,
@@ -30,21 +30,21 @@
     },
     {
       "name": "Verlags-Announcements",
-      "status": "waiting",
-      "detail": "kein Run seit erwartetem Termin, Jitter-Fenster offen bis 2026-12-02T13:47:00+00:00",
+      "status": "late",
+      "detail": "Erfolg 2026-12-03T05:39:10Z (Run 47044133056), aber 23.9h nach Termin 2026-12-02T05:47:00+00:00 (Schwelle 8h)",
       "expected": "2026-12-02T05:47:00+00:00"
     },
     {
       "name": "Release-Kalender",
-      "status": "late",
-      "detail": "Erfolg 2026-11-26T14:10:22Z (Run 45836305154), aber 9.7h nach Termin 2026-11-26T04:30:00+00:00 (Schwelle 8h)",
-      "expected": "2026-11-26T04:30:00+00:00"
+      "status": "missing",
+      "detail": "kein scheduled Run seit erwartetem Termin (Jitter-Fenster abgelaufen)",
+      "expected": "2026-12-03T04:30:00+00:00"
     },
     {
       "name": "Streaming Rollcheck",
-      "status": "waiting",
-      "detail": "kein Run seit erwartetem Termin, Jitter-Fenster offen bis 2026-12-02T11:17:00+00:00",
-      "expected": "2026-12-02T03:17:00+00:00"
+      "status": "ok",
+      "detail": "Erfolg 2026-12-03T02:16:05Z (Run 47018320160), +-1.0h",
+      "expected": "2026-12-03T03:17:00+00:00"
     },
     {
       "name": "Theme & Seiyuu Harvest",
@@ -61,8 +61,8 @@
     {
       "name": "Anime2You Feed Harvest",
       "status": "ok",
-      "detail": "Erfolg 2026-12-02T03:18:38Z (Run 46801612523), +-3.2h",
-      "expected": "2026-12-02T06:30:00+00:00"
+      "detail": "Erfolg 2026-12-03T07:59:52Z (Run 47062582389), +1.5h",
+      "expected": "2026-12-03T06:30:00+00:00"
     },
     {
       "name": "DE-License-Check",
