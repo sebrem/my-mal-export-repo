@@ -1,10 +1,11 @@
 {
-  "run": "2026-12-03T02:16:23.563Z",
+  "run": "2026-12-04T04:16:54.946Z",
   "source": "apis.justwatch.com/graphql (DE, Katalogstufe)",
   "chunk_size": 30,
   "disclaimer": "Fund != Empfehlung; Katalogstufe, keine Video-Ebenen-Verifikation. Treffer-Tiers: hit_direct (Abo-Dienst direkt) > hit_channel (aniverse-Prime-Channel) > hit_channel_candidate (Prime-Channel-Verdacht) > hit_cr_channel_caveat / hit_adn_channel_caveat (Channel-Katalog weicht ab – nicht CR-/ADN-direct!) ; de_legal_only = legal in DE verfügbar, aber nicht auf eigenen Diensten (Re-Lizenz-Monitoring-Signal). buy_physical = Disc/Kauf, kein Streaming-Signal. werstreamt.es verworfen: 301-Selbstloop (Anti-Bot), für Automation unbrauchbar. V8.5: adn_video-Feld = ADN-Video-Ebenen-Check (available/languages/episode_count aus ADN-Show-Seite); Geo-Caveat – s. adn_check.geo_suspect.",
   "unmapped_providers": [
-    "plx"
+    "jwt",
+    "jut"
   ],
   "adn_check": {
     "enabled": true,
@@ -16,24 +17,24 @@
   },
   "universe": {
     "status_filter": "alles außer dropped/completed",
-    "count": 958
+    "count": 959
   },
   "cycle": {
     "number": 2,
     "started": "2026-11-08T10:22:39.737Z",
-    "processed_before": 720,
-    "universe": 958,
+    "processed_before": 750,
+    "universe": 959,
     "cycle_completed_last_run": false
   },
   "chunk": {
     "count": 30,
-    "first_mal_id": 63045,
-    "last_mal_id": 29786
+    "first_mal_id": 63016,
+    "last_mal_id": 40664
   },
   "chunk_results": [
     {
-      "mal_id": 63045,
-      "title": "Demons' Crest",
+      "mal_id": 63016,
+      "title": "Girl Crush",
       "status": "plan_to_watch",
       "result": {
         "verdict": "no_match"
@@ -41,8 +42,8 @@
       "errors": []
     },
     {
-      "mal_id": 65600,
-      "title": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru",
+      "mal_id": 65608,
+      "title": "Kuru Hi mo Neko Me~waku",
       "status": "plan_to_watch",
       "result": {
         "verdict": "no_match"
@@ -50,13 +51,13 @@
       "errors": []
     },
     {
-      "mal_id": 14817,
-      "title": "Mouretsu Pirates: Abyss of Hyperspace",
+      "mal_id": 64665,
+      "title": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Bodacious Space Pirates: Abyss of Hyperspace",
-        "jw_id": "ts22151",
-        "jw_title": "Bodacious Space Pirates",
+        "searched_as": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
+        "jw_id": "ts543437",
+        "jw_title": "Shin no Seijo de Aru Watashi wa Tsuihō Saremashita. Dakara Kono Kuni wa Mō Owari Desu",
         "jw_path": null,
         "match_confidence": null,
         "verdict": "no_hit",
@@ -72,99 +73,14 @@
       "errors": []
     },
     {
-      "mal_id": 61282,
-      "title": "Ore to Yuu-nii!",
+      "mal_id": 100,
+      "title": "Shin Shirayuki-hime Densetsu Prétear",
       "status": "plan_to_watch",
       "result": {
-        "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 35240,
-      "title": "Princess Principal",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Princess Principal",
-        "jw_id": "ts58281",
-        "jw_title": "Princess Principal",
-        "jw_path": "/de/Serie/purinsesupurinshiparu",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/G2XU04GP9"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.023b19ec-ebb5-4397-aaba-9ee9937415fa"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B0H7HSZS75?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B0H7HMHK3V?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1063447309"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1063447310"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 23987,
-      "title": "Sarusuberi: Miss Hokusai",
-      "status": "plan_to_watch",
-      "result": {
-        "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 2605,
-      "title": "Sayonara Zetsubou Sensei",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Sayonara Zetsubou Sensei",
-        "jw_id": "ts485469",
-        "jw_title": "Goodbye, Lara",
-        "jw_path": "/de/Serie/goodbye-lara",
+        "searched_as": "Shin Shirayuki-hime Densetsu Prétear",
+        "jw_id": "ts38179",
+        "jw_title": "Pretear",
+        "jw_path": "/de/Serie/pretear",
         "match_confidence": "token",
         "verdict": "hit_direct",
         "my_direct_hits": [
@@ -173,7 +89,7 @@
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00378240ENUS"
+            "url": "https://www.crunchyroll.com/watch/GX9UQ5X28"
           }
         ],
         "my_channel_hits": [],
@@ -184,7 +100,7 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b53fc88a-1b23-419e-808d-b52816b2d9f7"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.ba7e6db7-1542-430a-a3b9-724d13ed7757"
           }
         ],
         "adn_channel_caveat": [],
@@ -195,23 +111,14 @@
       "errors": []
     },
     {
-      "mal_id": 2476,
-      "title": "School Days",
+      "mal_id": 38659,
+      "title": "Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru",
       "status": "plan_to_watch",
       "result": {
-        "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 53263,
-      "title": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
-        "jw_id": "ts385485",
-        "jw_title": "The Great Cleric",
-        "jw_path": "/de/Serie/the-great-cleric",
+        "searched_as": "Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru",
+        "jw_id": "ts220224",
+        "jw_title": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
+        "jw_path": "/de/Serie/Shen-Zhong-Yong-Zhe-konoYong-Zhe-gaAn-TUEEEkuseniShen-Zhong-sugiru",
         "match_confidence": "exact",
         "verdict": "hit_direct",
         "my_direct_hits": [
@@ -220,67 +127,7 @@
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/G50UZV2EJ"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 21033,
-      "title": "Seikoku no Dragonar",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Seikoku no Dragonar",
-        "jw_id": "ts20761",
-        "jw_title": "Dragonar Academy",
-        "jw_path": "/de/Serie/dragonar-academy",
-        "match_confidence": "exact",
-        "verdict": "no_stream_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B014662KHO?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          }
-        ],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 65087,
-      "title": "Seirei Gensouki 3",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Seirei Gensouki 3",
-        "jw_id": "ts269030",
-        "jw_title": "Seirei Gensouki: Spirit Chronicles",
-        "jw_path": "/de/Serie/Seirei-Gensouki-Spirit-Chronicles",
-        "match_confidence": "token",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/G4VUQX451"
+            "url": "https://www.crunchyroll.com/watch/G0DUN55JZ"
           }
         ],
         "my_channel_hits": [],
@@ -291,7 +138,7 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.249e5028-5438-4e88-a611-e928ecb3e78a"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.f95890b6-492d-4b5d-a31f-0a13c14f3b34"
           }
         ],
         "adn_channel_caveat": [],
@@ -302,383 +149,14 @@
             "name": "Amazon (Kauf)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://www.amazon.de/dp/B0DQ1HNP4T?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+            "url": "https://www.amazon.de/dp/B08FP459SW?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
           },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1073259132"
-          },
-          {
-            "provider": "hgl",
-            "name": "Hugendubel (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-49605634)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fblu_ray%2Fseirei_gensouki_spirit_chronicles_staffel_1_gesamtausgabe_blu_ray-49605634-produkt-details.html)"
-          },
-          {
-            "provider": "bue",
-            "name": "Bücher.de (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.awin1.com/pclick.php?p=43811273514&a=400165&m=14584"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 1827,
-      "title": "Seirei no Moribito",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Seirei no Moribito",
-        "jw_id": "ts32442",
-        "jw_title": "Guardian of the Spirit",
-        "jw_path": "/de/Serie/Guardian-of-the-Spirit",
-        "match_confidence": "low",
-        "verdict": "no_stream_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "vdb",
-            "name": "Videobuster (Kauf/Leihe)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.videobuster.de/dvd-bluray-verleih/93130/guardian-of-the-spirit?campaign=vb50feed#rental&rental-dvd"
-          }
-        ],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 61578,
-      "title": "Seitokai ni mo Ana wa Aru!",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Seitokai ni mo Ana wa Aru!",
-        "jw_id": "ts471256",
-        "jw_title": "Even the Student Council Has Its Holes!",
-        "jw_path": "/de/Serie/even-the-student-council-has-its-holes",
-        "match_confidence": "exact",
-        "verdict": "hit_channel",
-        "my_direct_hits": [],
-        "my_channel_hits": [
-          {
-            "provider": "ava",
-            "name": "aniverse (Prime Channel)",
-            "tier": "channel",
-            "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.82564788-0466-47e4-806c-be5ecbcf5e9e"
-          }
-        ],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [
-          {
-            "provider": "ada",
-            "name": "ADN (Amazon-Channel)",
-            "tier": "adn_channel_caveat",
-            "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.82564788-0466-47e4-806c-be5ecbcf5e9e"
-          }
-        ],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 53912,
-      "title": "Seiyuu Radio no Uraomote",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Seiyuu Radio no Uraomote",
-        "jw_id": "ts375504",
-        "jw_title": "The Many Sides of Voice Actor Radio",
-        "jw_path": "/de/Serie/the-two-sides-of-voice-actor-radio",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GVWU0M81G"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e670c126-a8e7-496f-9ce3-13a984974842"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 47790,
-      "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
-        "jw_id": "ts272932",
-        "jw_title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
-        "jw_path": "/de/Serie/The-Worlds-Finest-Assassin-Gets-Reincarnated-in-Another-World-as-an-Aristocrat",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GN7UD7DEG"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.2fa931c4-0806-4024-b7e0-1c6a3d163449"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1075997887"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1075997882"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 64084,
-      "title": "Sekai Saikyou no Majo, Hajimemashita",
-      "status": "watching",
-      "result": {
-        "searched_as": "Sekai Saikyou no Majo, Hajimemashita",
-        "jw_id": "ts529488",
-        "jw_title": "The World's Strongest Witch",
-        "jw_path": "/de/Serie/the-worlds-strongest-witch",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00385842ENUS"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.148ba47b-9b79-4352-96e5-9f204abee607"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 42351,
-      "title": "Senpai ga Uzai Kouhai no Hanashi",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Senpai ga Uzai Kouhai no Hanashi",
-        "jw_id": "ts250982",
-        "jw_title": "My Senpai is Annoying",
-        "jw_path": "/de/Serie/My-Senpai-is-Annoying",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GVWU09GJV"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b377f011-cf5e-43f1-b7ec-80dbdc979e56"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 38787,
-      "title": "Senryuu Shoujo",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Senryuu Shoujo",
-        "jw_id": "ts396065",
-        "jw_title": "Senryuu Girl",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 339,
-      "title": "Serial Experiments Lain",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Serial Experiments Lain",
-        "jw_id": "ts25674",
-        "jw_title": "Serial Experiments Lain",
-        "jw_path": "/de/Serie/Serial-Experiments-Lain",
-        "match_confidence": "exact",
-        "verdict": "no_stream_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "vdb",
-            "name": "Videobuster (Kauf/Leihe)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.videobuster.de/dvd-bluray-verleih/72397/lain?campaign=vb50feed#rental&rental-dvd"
-          }
-        ],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 18119,
-      "title": "Servant x Service",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Servant x Service",
-        "jw_id": "ts77637",
-        "jw_title": "Servant x Service",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 2104,
-      "title": "Seto no Hanayome",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Seto no Hanayome",
-        "jw_id": "ts34326",
-        "jw_title": "My Bride is a Mermaid",
-        "jw_path": "/de/Serie/Seto-no-hanayome",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GR9PX7086"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.68b36a71-cecf-335d-3fa4-f5ed72c4a1bf"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
           {
             "provider": "adb",
             "name": "Amazon (Kauf)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://www.amazon.de/dp/B003H6KRMK?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+            "url": "https://www.amazon.de/dp/B08FV34FYD?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
           }
         ],
         "de_legal_availability": true
@@ -686,121 +164,32 @@
       "errors": []
     },
     {
-      "mal_id": 38759,
-      "title": "Sewayaki Kitsune no Senko-san",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Sewayaki Kitsune no Senko-san",
-        "jw_id": "ts88982",
-        "jw_title": "The Helpful Fox Senko-san",
-        "jw_path": "/de/Serie/the-helpful-fox-senko-san",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GYW4JJGK6"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0a4eb57c-ea15-44cb-bd21-32ce82cef3c5"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B083XWM9CW?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 42395,
-      "title": "Shakunetsu Kabaddi",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Shakunetsu Kabaddi",
-        "jw_id": "ts251111",
-        "jw_title": "Burning Kabaddi",
-        "jw_path": "/de/Serie/Zhuo-Re-kabadei",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/G2XU050X2"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d6b8e298-82b0-44e5-907f-55ec0c4a4417"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 52347,
-      "title": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
+      "mal_id": 56738,
+      "title": "Shinigami Bocchan to Kuro Maid 3rd Season",
       "status": "on_hold",
       "result": {
-        "searched_as": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
-        "jw_id": "ts357640",
-        "jw_title": "Shangri-La Frontier",
-        "jw_path": "/de/Serie/shangri-la-frontier",
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 63292,
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "status": "watching",
+      "result": {
+        "searched_as": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+        "jw_id": "ts476816",
+        "jw_title": "Full Clearing Another World under a Goddess with Zero Believers",
+        "jw_path": "/de/Serie/full-clearing-another-world-under-a-goddess-with-zero-believers",
         "match_confidence": "exact",
         "verdict": "hit_direct",
         "my_direct_hits": [
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/81727242"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/81727242"
-          },
           {
             "provider": "cru",
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/G8WU7VQ10"
+            "url": "https://www.crunchyroll.com/watch/GE00384191FRFR"
           }
         ],
         "my_channel_hits": [],
@@ -811,39 +200,143 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.2253df47-afe5-471a-a853-74e0b6136acd"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.7f9c5b80-d6d5-4553-8502-e97faa02a5cf"
           }
         ],
         "adn_channel_caveat": [],
         "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 8557,
+      "title": "Shinryaku! Ika Musume",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shinryaku! Ika Musume",
+        "jw_id": "ts30502",
+        "jw_title": "Squid Girl",
+        "jw_path": "/de/Serie/Qin-Lue-ikaNiang",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GYDQKMP46"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.ff4be9f6-ee2e-40b3-a103-13782828a1a3"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 63534,
+      "title": "Shinseiki Evangelion (Shinsaku Series)",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shinseiki Evangelion (Shinsaku Series)",
+        "jw_id": "ts20983",
+        "jw_title": "Neon Genesis Evangelion",
+        "jw_path": "/de/Serie/Neon-Genesis-Evangelion",
+        "match_confidence": "low",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "nfx",
+            "name": "Netflix",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.netflix.com/title/81033445"
+          },
+          {
+            "provider": "nfa",
+            "name": "Netflix (Standard with Ads)",
+            "tier": "direct",
+            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+            "url": "https://www.netflix.com/title/81033445"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "jwt",
+            "name": null,
+            "tier": "other",
+            "note": "unmapped shortName – Map verfeinern",
+            "url": "https://www.justwatch.com/de/Serie/Neon-Genesis-Evangelion?package=jwt"
+          },
+          {
+            "provider": "jut",
+            "name": null,
+            "tier": "other",
+            "note": "unmapped shortName – Map verfeinern",
+            "url": "https://www.justwatch.com/de/Serie/Neon-Genesis-Evangelion?package=jut"
+          },
+          {
+            "provider": "amz",
+            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+            "tier": "other",
+            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a99489a9-34e7-493c-9e5b-c17a60fe9695"
+          },
+          {
+            "provider": "etv",
+            "name": "MagentaTV (nicht abonniert)",
+            "tier": "other",
+            "note": null,
+            "url": "https://www.magenta.tv/serie/neon-genesis-evangelion/staffel-1/GN_SEASON_451029_DE_1"
+          }
+        ],
         "buy_physical_offers": [
           {
+            "provider": "vdb",
+            "name": "Videobuster (Kauf/Leihe)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.videobuster.de/dvd-bluray-verleih/142504/evangelion-2-22?campaign=vb50feed#rental&rental-bluray"
+          },
+          {
+            "provider": "vdb",
+            "name": "Videobuster (Kauf/Leihe)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.videobuster.de/dvd-bluray-verleih/142504/evangelion-2-22?campaign=vb50feed#rental&rental-dvd"
+          },
+          {
+            "provider": "itu",
+            "name": "Apple TV Store (Kauf/Leihe)",
+            "tier": "buy_physical",
+            "note": "itu = iTunes-Store, transaktional – NICHT Apple TV+ (atp).",
+            "url": "https://tv.apple.com/de/show/neon-genesis-evangelion-serie/umc.cmc.1n6zcjgaq5uqg6vff21l0hvno?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv"
+          },
+          {
             "provider": "adb",
             "name": "Amazon (Kauf)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://www.amazon.de/dp/B0DWNWNCP4?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1073702831"
-          },
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B0DXTZ43PV?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1073702832"
+            "url": "https://www.amazon.de/dp/B07GQ8VXZ5?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
           }
         ],
         "de_legal_availability": true
@@ -851,13 +344,13 @@
       "errors": []
     },
     {
-      "mal_id": 65300,
-      "title": "Shibatsuki Bukken",
+      "mal_id": 2562,
+      "title": "Shion no Ou",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Shibatsuki Bukken",
-        "jw_id": "ts562986",
-        "jw_title": "Shiba Inu Rooms",
+        "searched_as": "Shion no Ou",
+        "jw_id": "ts34406",
+        "jw_title": "Shion no Ou",
         "jw_path": null,
         "match_confidence": null,
         "verdict": "no_hit",
@@ -873,37 +366,23 @@
       "errors": []
     },
     {
-      "mal_id": 65513,
-      "title": "Shibou Yuugi de Meshi wo Kuu. (Zoku-hen)",
-      "status": "plan_to_watch",
+      "mal_id": 63754,
+      "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "status": "watching",
       "result": {
-        "searched_as": "Shibou Yuugi de Meshi wo Kuu. (Zoku-hen)",
-        "jw_id": "ts446028",
-        "jw_title": "SHIBOYUGI: Das Phantom-Mädchen im Spiel des Todes",
-        "jw_path": "/de/Serie/shiboyugi-das-phantom-maedchen-im-spiel-des-todes",
-        "match_confidence": "token",
+        "searched_as": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+        "jw_id": "ts525137",
+        "jw_title": "The Cold Sato-san is Only Sweet to Me",
+        "jw_path": "/de/Serie/the-cold-sato-san-is-only-sweet-to-me",
+        "match_confidence": "exact",
         "verdict": "hit_direct",
         "my_direct_hits": [
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/82047155"
-          },
           {
             "provider": "cru",
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00367376ESES"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/82047155"
+            "url": "https://www.crunchyroll.com/watch/GE00389847JAJP"
           }
         ],
         "my_channel_hits": [],
@@ -914,7 +393,7 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.6a60ae30-47f6-40cd-98da-11d946729464"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.cfc37635-b22f-4bb8-8777-c181e96790c2"
           }
         ],
         "adn_channel_caveat": [],
@@ -925,75 +404,14 @@
       "errors": []
     },
     {
-      "mal_id": 63819,
-      "title": "Shibou Yuugi de Meshi wo Kuu. 44: Cloudy Beach",
+      "mal_id": 25835,
+      "title": "Shirobako",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Shibou Yuugi de Meshi wo Kuu. 44: Cloudy Beach",
-        "jw_id": "ts446028",
-        "jw_title": "SHIBOYUGI: Das Phantom-Mädchen im Spiel des Todes",
-        "jw_path": "/de/Serie/shiboyugi-das-phantom-maedchen-im-spiel-des-todes",
-        "match_confidence": "token",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/82047155"
-          },
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00367376ESES"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/82047155"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.6a60ae30-47f6-40cd-98da-11d946729464"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 28069,
-      "title": "Shigatsu wa Kimi no Uso: Moments",
-      "status": "plan_to_watch",
-      "result": {
-        "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 58426,
-      "title": "Shikanoko Nokonoko Koshitantan",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Shikanoko Nokonoko Koshitantan",
-        "jw_id": "ts432424",
-        "jw_title": "My Deer Friend Nokotan",
-        "jw_path": "/de/Serie/my-deer-friend-nokotan",
+        "searched_as": "Shirobako",
+        "jw_id": "ts38329",
+        "jw_title": "Shirobako",
+        "jw_path": "/de/Serie/shirobako",
         "match_confidence": "exact",
         "verdict": "hit_direct",
         "my_direct_hits": [
@@ -1002,57 +420,28 @@
             "name": "Amazon Prime Video",
             "tier": "direct",
             "note": null,
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.21f86435-abfa-4cfd-bc9d-834b99460838"
-          },
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GD9UE9P9N"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.64b4f56e-2866-43aa-35e4-40fe1f7230b6"
           }
         ],
-        "my_channel_hits": [],
+        "my_channel_hits": [
+          {
+            "provider": "ava",
+            "name": "aniverse (Prime Channel)",
+            "tier": "channel",
+            "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.64b4f56e-2866-43aa-35e4-40fe1f7230b6"
+          }
+        ],
         "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.21f86435-abfa-4cfd-bc9d-834b99460838"
-          }
-        ],
-        "adn_channel_caveat": [
-          {
-            "provider": "ada",
-            "name": "ADN (Amazon-Channel)",
-            "tier": "adn_channel_caveat",
-            "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.21f86435-abfa-4cfd-bc9d-834b99460838"
-          }
-        ],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
         "legal_de_other_providers": [
-          {
-            "provider": "plx",
-            "name": null,
-            "tier": "other",
-            "note": "unmapped shortName – Map verfeinern",
-            "url": "https://watch.plex.tv/show/my-deer-friend-nokotan/season/1/episode/1?autoplay=1&utm_content=65f1e6d8477fead3139ec548&utm_medium=deeplink&utm_source=justWatch-v2-catalog"
-          },
-          {
-            "provider": "akp",
-            "name": "Akibapass (nicht abonniert)",
-            "tier": "other",
-            "note": null,
-            "url": "https://www.akibapass.tv/products/my-deer-friend-nokotan-omu-season-1"
-          },
           {
             "provider": "amz",
             "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
             "tier": "other",
             "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.922bf719-e049-4670-a18e-80fc50c67d20"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.7a47a395-cebb-4752-b5ff-624a36823eac"
           }
         ],
         "buy_physical_offers": [
@@ -1061,7 +450,21 @@
             "name": "Prime Video (Kauf/Leihe, pva)",
             "tier": "buy_physical",
             "note": "Transaktional, kein Abo-Signal (Nutzer-Check Yona 23.10.2026).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.21f86435-abfa-4cfd-bc9d-834b99460838"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.64b4f56e-2866-43aa-35e4-40fe1f7230b6"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B073Y45MCN?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B075P549T2?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
           }
         ],
         "de_legal_availability": true
@@ -1069,14 +472,14 @@
       "errors": []
     },
     {
-      "mal_id": 29786,
-      "title": "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai",
+      "mal_id": 59322,
+      "title": "Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otouto Sodatemasu",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai",
-        "jw_id": "ts36567",
-        "jw_title": "Shimoneta: A Boring World Where the Concept of 'Dirty Jokes' Doesn't Exist",
-        "jw_path": "/de/Serie/Shimoneta",
+        "searched_as": "Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otouto Sodatemasu",
+        "jw_id": "ts466301",
+        "jw_title": "SHIROHIYO - Reincarnated as a Neglected Noble: Raising My Baby Brother With Memories From My Past Life",
+        "jw_path": "/de/Serie/reincarnated-as-a-neglected-noble-raising-my-baby-brother-with-memories-from-my-past-life",
         "match_confidence": "exact",
         "verdict": "hit_direct",
         "my_direct_hits": [
@@ -1085,7 +488,7 @@
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/GN7UD1X52"
+            "url": "https://www.crunchyroll.com/watch/GN7UNKMMK"
           }
         ],
         "my_channel_hits": [],
@@ -1096,53 +499,674 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a5fb39cf-0a49-460f-9758-47cde518ee43"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.fdd190a1-ec7b-4021-bb44-db04d0004103"
           }
         ],
         "adn_channel_caveat": [],
-        "legal_de_other_providers": [
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 12815,
+      "title": "Shirokuma Cafe",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shirokuma Cafe",
+        "jw_id": "ts26925",
+        "jw_title": "Polar Bear Cafe",
+        "jw_path": "/de/Serie/polar-bear-cafe",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
           {
-            "provider": "amz",
-            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
-            "tier": "other",
-            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.04130c66-ff0a-4003-97e0-ca6bba23f40c"
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GYGG53XPY"
           }
         ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9013f059-f0b9-4186-b6ec-3f2769dc093f"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 64950,
+      "title": "Shishite Ikiru SSS-kyuu Hunter",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shishite Ikiru SSS-kyuu Hunter",
+        "jw_id": "ts553654",
+        "jw_title": "SSS-Class Revival Hunter",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 58131,
+      "title": "Shiunji-ke no Kodomotachi",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shiunji-ke no Kodomotachi",
+        "jw_id": "ts458271",
+        "jw_title": "The Shiunji Family Children",
+        "jw_path": "/de/Serie/the-shiunji-family-children",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GK9UGN2JD"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.bf749233-8aa2-4865-baaf-51980122ce61"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 47162,
+      "title": "Shokei Shoujo no Virgin Road",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 28171,
+      "title": "Shokugeki no Souma",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shokugeki no Souma",
+        "jw_id": "ts35201",
+        "jw_title": "Food Wars!",
+        "jw_path": "/de/Serie/Food-Wars-Shokugeki-no-Soma",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
         "buy_physical_offers": [
           {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1058386343"
+            "url": "https://www.amazon.de/dp/B0D275YP3F?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0B56L44SC?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334188&a=400165&m=14584"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334274&a=400165&m=14584"
           },
           {
             "provider": "thl",
             "name": "Thalia (Disc)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1060442820"
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037634"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037428"
           }
         ],
         "de_legal_availability": true
       },
       "errors": []
+    },
+    {
+      "mal_id": 31327,
+      "title": "Shokugeki no Souma OVA",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 40902,
+      "title": "Shokugeki no Souma: Gou no Sara",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shokugeki no Souma: Gou no Sara",
+        "jw_id": "ts35201",
+        "jw_title": "Food Wars!",
+        "jw_path": "/de/Serie/Food-Wars-Shokugeki-no-Soma",
+        "match_confidence": "low",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0D275YP3F?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0B56L44SC?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334188&a=400165&m=14584"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334274&a=400165&m=14584"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037634"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037428"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 32282,
+      "title": "Shokugeki no Souma: Ni no Sara",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 34480,
+      "title": "Shokugeki no Souma: Ni no Sara OVA",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 35788,
+      "title": "Shokugeki no Souma: San no Sara",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shokugeki no Souma: San no Sara",
+        "jw_id": "ts35201",
+        "jw_title": "Food Wars!",
+        "jw_path": "/de/Serie/Food-Wars-Shokugeki-no-Soma",
+        "match_confidence": "low",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0D275YP3F?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0B56L44SC?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334188&a=400165&m=14584"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334274&a=400165&m=14584"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037634"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037428"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 36949,
+      "title": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen",
+        "jw_id": "ts35201",
+        "jw_title": "Food Wars!",
+        "jw_path": "/de/Serie/Food-Wars-Shokugeki-no-Soma",
+        "match_confidence": "low",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0D275YP3F?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0B56L44SC?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334188&a=400165&m=14584"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334274&a=400165&m=14584"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037634"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037428"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 39940,
+      "title": "Shokugeki no Souma: Shin no Sara",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shokugeki no Souma: Shin no Sara",
+        "jw_id": "ts35201",
+        "jw_title": "Food Wars!",
+        "jw_path": "/de/Serie/Food-Wars-Shokugeki-no-Soma",
+        "match_confidence": "low",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0D275YP3F?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0B56L44SC?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334188&a=400165&m=14584"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811334274&a=400165&m=14584"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037634"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037428"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 440,
+      "title": "Shoujo Kakumei Utena",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shoujo Kakumei Utena",
+        "jw_id": "ts21278",
+        "jw_title": "Utena: La fillette révolutionnaire",
+        "jw_path": "/de/Serie/utena-la-fillette-revolutionnaire",
+        "match_confidence": "exact",
+        "verdict": "hit_adn_channel_caveat",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [
+          {
+            "provider": "ada",
+            "name": "ADN (Amazon-Channel)",
+            "tier": "adn_channel_caveat",
+            "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a5610a11-aeae-48dd-b203-8fd619a7283d"
+          }
+        ],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 36468,
+      "title": "Shoujo Shuumatsu Jugyou",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 35838,
+      "title": "Shoujo Shuumatsu Ryokou",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shoujo Shuumatsu Ryokou",
+        "jw_id": "ts75860",
+        "jw_title": "Girls' Last Tour",
+        "jw_path": "/de/Serie/Girls-Last-Tour",
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 35503,
+      "title": "Shoujo☆Kageki Revue Starlight",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shoujo☆Kageki Revue Starlight",
+        "jw_id": "ts82395",
+        "jw_title": "Revue Starlight",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 40664,
+      "title": "Shoujo☆Kageki Revue Starlight Movie",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Shoujo☆Kageki Revue Starlight Movie",
+        "jw_id": "ts82395",
+        "jw_title": "Revue Starlight",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
     }
   ],
   "cycle_hits_summary": {
-    "hit_direct": 375,
+    "hit_direct": 390,
     "hit_channel": 30,
+    "hit_adn_channel_caveat": 9,
     "de_legal_only": 8,
-    "hit_adn_channel_caveat": 8,
     "hit_cr_channel_caveat": 4,
     "hit_channel_candidate": 2
   },
   "cycle_progress": {
-    "processed": 750,
-    "of": 958,
-    "remaining": 208,
-    "eta_runs": 7
+    "processed": 780,
+    "of": 959,
+    "remaining": 179,
+    "eta_runs": 6
   },
   "cycle_hits": {
     "1": {
@@ -1220,6 +1244,37 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.f6bae55b-8e5b-483d-8e6f-a8bc6d8508ee"
         }
       ]
+    },
+    "100": {
+      "title": "Shin Shirayuki-hime Densetsu Prétear",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Pretear",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GX9UQ5X28"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.ba7e6db7-1542-430a-a3b9-724d13ed7757"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
     },
     "147": {
       "title": "Kimi ga Nozomu Eien",
@@ -1471,6 +1526,29 @@
         }
       ],
       "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "440": {
+      "title": "Shoujo Kakumei Utena",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_adn_channel_caveat",
+      "match_confidence": "exact",
+      "jw_title": "Utena: La fillette révolutionnaire",
+      "my_direct_hits": [],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [
+        {
+          "provider": "ada",
+          "name": "ADN (Amazon-Channel)",
+          "tier": "adn_channel_caveat",
+          "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a5610a11-aeae-48dd-b203-8fd619a7283d"
+        }
+      ],
       "legal_de_other_providers": []
     },
     "452": {
@@ -2879,6 +2957,37 @@
         }
       ]
     },
+    "8557": {
+      "title": "Shinryaku! Ika Musume",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Squid Girl",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GYDQKMP46"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.ff4be9f6-ee2e-40b3-a103-13782828a1a3"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "8676": {
       "title": "Amagami SS",
       "mal_status": "plan_to_watch",
@@ -3379,6 +3488,37 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.6f748e8a-7e9d-426c-8c95-107af78eb293"
         }
       ],
+      "legal_de_other_providers": []
+    },
+    "12815": {
+      "title": "Shirokuma Cafe",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Polar Bear Cafe",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GYGG53XPY"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9013f059-f0b9-4186-b6ec-3f2769dc093f"
+        }
+      ],
+      "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
     "14397": {
@@ -4799,6 +4939,45 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "25835": {
+      "title": "Shirobako",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Shirobako",
+      "my_direct_hits": [
+        {
+          "provider": "amp",
+          "name": "Amazon Prime Video",
+          "tier": "direct",
+          "note": null,
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.64b4f56e-2866-43aa-35e4-40fe1f7230b6"
+        }
+      ],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.64b4f56e-2866-43aa-35e4-40fe1f7230b6"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.7a47a395-cebb-4752-b5ff-624a36823eac"
+        }
+      ]
+    },
     "26349": {
       "title": "Danna ga Nani wo Itteiru ka Wakaranai Ken",
       "mal_status": "plan_to_watch",
@@ -4922,6 +5101,37 @@
           "url": "https://www.akibapass.tv/products/plastic-memories-de-season-1-1"
         }
       ]
+    },
+    "28171": {
+      "title": "Shokugeki no Souma",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Food Wars!",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
     },
     "28819": {
       "title": "Okusama ga Seitokaichou!",
@@ -6227,6 +6437,37 @@
         }
       ]
     },
+    "35788": {
+      "title": "Shokugeki no Souma: San no Sara",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "low",
+      "jw_title": "Food Wars!",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "35860": {
       "title": "Karakai Jouzu no Takagi-san",
       "mal_status": "plan_to_watch",
@@ -6447,6 +6688,37 @@
           "tier": "cr_channel_caveat",
           "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0d9c1a08-03a2-485d-9d2e-ff237fbb60dc"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "36949": {
+      "title": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "low",
+      "jw_title": "Food Wars!",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
         }
       ],
       "adn_channel_caveat": [],
@@ -7016,6 +7288,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "38659": {
+      "title": "Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G0DUN55JZ"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.f95890b6-492d-4b5d-a31f-0a13c14f3b34"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "38668": {
       "title": "Dorohedoro",
       "mal_status": "plan_to_watch",
@@ -7482,6 +7785,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "39940": {
+      "title": "Shokugeki no Souma: Shin no Sara",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "low",
+      "jw_title": "Food Wars!",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "40134": {
       "title": "Mahoutsukai no Yome: Gakuin-hen",
       "mal_status": "plan_to_watch",
@@ -7783,6 +8117,37 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.98ec89f8-e0e0-4512-8fcf-1ec08f315e25"
         }
       ]
+    },
+    "40902": {
+      "title": "Shokugeki no Souma: Gou no Sara",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "low",
+      "jw_title": "Food Wars!",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1U2800J"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
     },
     "40904": {
       "title": "Bokutachi no Remake",
@@ -11759,6 +12124,37 @@
       ],
       "legal_de_other_providers": []
     },
+    "58131": {
+      "title": "Shiunji-ke no Kodomotachi",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "The Shiunji Family Children",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GK9UGN2JD"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.bf749233-8aa2-4865-baaf-51980122ce61"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "58197": {
       "title": "Nyaight of the Living Cat",
       "mal_status": "plan_to_watch",
@@ -12292,6 +12688,37 @@
       "my_channel_hits": [],
       "channel_candidates": [],
       "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "59322": {
+      "title": "Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otouto Sodatemasu",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "SHIROHIYO - Reincarnated as a Neglected Noble: Raising My Baby Brother With Memories From My Past Life",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GN7UNKMMK"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.fdd190a1-ec7b-4021-bb44-db04d0004103"
+        }
+      ],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
@@ -14775,6 +15202,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "63292": {
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "mal_status": "watching",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GE00384191FRFR"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.7f9c5b80-d6d5-4553-8502-e97faa02a5cf"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "63293": {
       "title": "Hotaru no Yomeiri",
       "mal_status": "plan_to_watch",
@@ -14949,6 +15407,65 @@
         }
       ]
     },
+    "63534": {
+      "title": "Shinseiki Evangelion (Shinsaku Series)",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "low",
+      "jw_title": "Neon Genesis Evangelion",
+      "my_direct_hits": [
+        {
+          "provider": "nfx",
+          "name": "Netflix",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.netflix.com/title/81033445"
+        },
+        {
+          "provider": "nfa",
+          "name": "Netflix (Standard with Ads)",
+          "tier": "direct",
+          "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+          "url": "https://www.netflix.com/title/81033445"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "jwt",
+          "name": null,
+          "tier": "other",
+          "note": "unmapped shortName – Map verfeinern",
+          "url": "https://www.justwatch.com/de/Serie/Neon-Genesis-Evangelion?package=jwt"
+        },
+        {
+          "provider": "jut",
+          "name": null,
+          "tier": "other",
+          "note": "unmapped shortName – Map verfeinern",
+          "url": "https://www.justwatch.com/de/Serie/Neon-Genesis-Evangelion?package=jut"
+        },
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a99489a9-34e7-493c-9e5b-c17a60fe9695"
+        },
+        {
+          "provider": "etv",
+          "name": "MagentaTV (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://www.magenta.tv/serie/neon-genesis-evangelion/staffel-1/GN_SEASON_451029_DE_1"
+        }
+      ]
+    },
     "63572": {
       "title": "Dandelion",
       "mal_status": "plan_to_watch",
@@ -15057,6 +15574,37 @@
           "tier": "cr_channel_caveat",
           "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.cddf97b9-bdde-4109-bc93-da7d4770d8d7"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "63754": {
+      "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "mal_status": "watching",
+      "checked_at": "2026-12-04T04:16:54.946Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "The Cold Sato-san is Only Sweet to Me",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GE00389847JAJP"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.cfc37635-b22f-4bb8-8777-c181e96790c2"
         }
       ],
       "adn_channel_caveat": [],
