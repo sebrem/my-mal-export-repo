@@ -1,9 +1,12 @@
 {
-  "run": "2026-12-05T11:57:06.786Z",
+  "run": "2026-12-06T11:53:46.107Z",
   "source": "apis.justwatch.com/graphql (DE, Katalogstufe)",
   "chunk_size": 30,
   "disclaimer": "Fund != Empfehlung; Katalogstufe, keine Video-Ebenen-Verifikation. Treffer-Tiers: hit_direct (Abo-Dienst direkt) > hit_channel (aniverse-Prime-Channel) > hit_channel_candidate (Prime-Channel-Verdacht) > hit_cr_channel_caveat / hit_adn_channel_caveat (Channel-Katalog weicht ab – nicht CR-/ADN-direct!) ; de_legal_only = legal in DE verfügbar, aber nicht auf eigenen Diensten (Re-Lizenz-Monitoring-Signal). buy_physical = Disc/Kauf, kein Streaming-Signal. werstreamt.es verworfen: 301-Selbstloop (Anti-Bot), für Automation unbrauchbar. V8.5: adn_video-Feld = ADN-Video-Ebenen-Check (available/languages/episode_count aus ADN-Show-Seite); Geo-Caveat – s. adn_check.geo_suspect.",
-  "unmapped_providers": [],
+  "unmapped_providers": [
+    "aim",
+    "mni"
+  ],
   "adn_check": {
     "enabled": true,
     "max_per_run": 12,
@@ -14,392 +17,24 @@
   },
   "universe": {
     "status_filter": "alles außer dropped/completed",
-    "count": 962
+    "count": 963
   },
   "cycle": {
     "number": 2,
     "started": "2026-11-08T10:22:39.737Z",
-    "processed_before": 780,
-    "universe": 962,
+    "processed_before": 810,
+    "universe": 963,
     "cycle_completed_last_run": false
   },
   "chunk": {
     "count": 30,
-    "first_mal_id": 62187,
-    "last_mal_id": 63295
+    "first_mal_id": 57099,
+    "last_mal_id": 62564
   },
   "chunk_results": [
     {
-      "mal_id": 62187,
-      "title": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi",
-        "jw_id": "ts567447",
-        "jw_title": "Akuyaku Reijo no Tsuihogo!",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 57810,
-      "title": "Shoushimin Series",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Shoushimin Series",
-        "jw_id": "ts420393",
-        "jw_title": "SHOSHIMIN: How to Become Ordinary",
-        "jw_path": "/de/Serie/how-to-become-ordinary",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GX9UQEX14"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.4139cbc9-999b-48e9-b8b5-cc1d129eab3f"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 59828,
-      "title": "Shoushimin Series 2nd Season",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "SHOSHIMIN: How to become Ordinary Season 2",
-        "jw_id": "ts420393",
-        "jw_title": "SHOSHIMIN: How to Become Ordinary",
-        "jw_path": "/de/Serie/how-to-become-ordinary",
-        "match_confidence": "token",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GX9UQEX14"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.4139cbc9-999b-48e9-b8b5-cc1d129eab3f"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 28735,
-      "title": "Shouwa Genroku Rakugo Shinjuu",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Shouwa Genroku Rakugo Shinjuu",
-        "jw_id": "ts43073",
-        "jw_title": "Shouwa Genroku Rakugo Shinjuu",
-        "jw_path": "/de/Serie/shouwa-genroku-rakugo-shinjuu",
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 2923,
-      "title": "Shugo Chara!",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Shugo Chara!",
-        "jw_id": "ts22020",
-        "jw_title": "Shugo Chara!",
-        "jw_path": "/de/Serie/shugo-chara",
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 33502,
-      "title": "Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?",
-        "jw_id": "ts55811",
-        "jw_title": "WorldEnd: What do you do at the end of the world? Are you busy? Will you save us?",
-        "jw_path": "/de/Serie/WorldEnd-What-do-you-do-at-the-end-of-the-world-Are-you-busy-Will-you-save-us",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GN7UD4Q5K"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.8fba70e0-ea4f-44fa-a1b5-6ecb599746c2"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1065901812"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1065901814"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 33433,
-      "title": "Shuumatsu no Izetta",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Shuumatsu no Izetta",
-        "jw_id": "ts52872",
-        "jw_title": "Izetta, die letzte Hexe",
-        "jw_path": "/de/Serie/Izetta-die-letzte-Hexe",
-        "match_confidence": "exact",
-        "verdict": "no_stream_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037855"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1064037638"
-          }
-        ],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 53356,
-      "title": "Shuumatsu Train Doko e Iku?",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Shuumatsu Train Doko e Iku?",
-        "jw_id": "ts368919",
-        "jw_title": "Train to the End of the World",
-        "jw_path": "/de/Serie/train-to-the-end-of-the-world",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GX9UQWW7D"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.ad4ed10e-6cc8-454d-a6c2-2643b9083f14"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 9863,
-      "title": "SKET Dance",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "SKET Dance",
-        "jw_id": "ts33973",
-        "jw_title": "Sket Dance",
-        "jw_path": "/de/Serie/sket-dance",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GRDQK2XKY"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a02a69e6-4fa4-4769-8b54-6b2b44c22564"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 2942,
-      "title": "Sketchbook: Full Color's",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Sketchbook: Full Color's",
-        "jw_id": "ts57758",
-        "jw_title": "Sketchbook: Full Color's",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 4722,
-      "title": "Skip Beat!",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Skip Beat!",
-        "jw_id": "ts44829",
-        "jw_title": "Skip Beat!",
-        "jw_path": "/de/Serie/skip-beat",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GY09XQ84Y/and-the-box-was-opened"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.6f2628b2-976f-401f-842f-30f86d94eb7f"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 60548,
-      "title": "Skip to Loafer 2nd Season",
+      "mal_id": 57099,
+      "title": "Na Nare Hana Nare",
       "status": "plan_to_watch",
       "result": {
         "verdict": "no_match"
@@ -407,36 +42,14 @@
       "errors": []
     },
     {
-      "mal_id": 35540,
-      "title": "Slow Start",
+      "mal_id": 3667,
+      "title": "Strike Witches",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Slow Start",
-        "jw_id": "ts77748",
-        "jw_title": "Slow Start",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 55636,
-      "title": "Snack Basue",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Snack Basue",
-        "jw_id": "ts407795",
-        "jw_title": "Snack Basue",
-        "jw_path": "/de/Serie/snack-basue",
+        "searched_as": "Strike Witches",
+        "jw_id": "ts41034",
+        "jw_title": "Strike Witches",
+        "jw_path": "/de/Serie/strike-witches",
         "match_confidence": "exact",
         "verdict": "hit_direct",
         "my_direct_hits": [
@@ -445,10 +58,25 @@
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/GZ7UVE52J"
+            "url": "https://www.crunchyroll.com/watch/G0DUN1024"
+          },
+          {
+            "provider": "amp",
+            "name": "Amazon Prime Video",
+            "tier": "direct",
+            "note": null,
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.5fc00301-532a-4ec8-a7c5-a822ea0cb2b3"
           }
         ],
-        "my_channel_hits": [],
+        "my_channel_hits": [
+          {
+            "provider": "ava",
+            "name": "aniverse (Prime Channel)",
+            "tier": "channel",
+            "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.5fc00301-532a-4ec8-a7c5-a822ea0cb2b3"
+          }
+        ],
         "channel_candidates": [],
         "crunchyroll_channel_caveat": [
           {
@@ -456,578 +84,68 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9e858b7b-7584-4a13-93a2-5c33b9cccca7"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 62068,
-      "title": "Snowball Earth",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Snowball Earth",
-        "jw_id": "ts489195",
-        "jw_title": "Snowball Earth",
-        "jw_path": "/de/Serie/snowball-earth",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/82746480"
-          },
-          {
-            "provider": "dnp",
-            "name": "Disney+",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.disneyplus.com/browse/entity-5ecc8b00-79fd-4c1a-81ed-f44260ef38d4"
-          },
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00375391FRFR"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/82746480"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a49dacf7-4ffb-4f41-803a-5b43ba841e13"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 64482,
-      "title": "Snowball Earth 2nd Season",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Snowball Earth 2nd Season",
-        "jw_id": "ts489195",
-        "jw_title": "Snowball Earth",
-        "jw_path": "/de/Serie/snowball-earth",
-        "match_confidence": "token",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/82746480"
-          },
-          {
-            "provider": "dnp",
-            "name": "Disney+",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.disneyplus.com/browse/entity-5ecc8b00-79fd-4c1a-81ed-f44260ef38d4"
-          },
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00375391FRFR"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/82746480"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a49dacf7-4ffb-4f41-803a-5b43ba841e13"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 6802,
-      "title": "So Ra No Wo To",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "So Ra No Wo To",
-        "jw_id": "ts29888",
-        "jw_title": "Sound of the Sky",
-        "jw_path": null,
-        "match_confidence": "exact",
-        "verdict": "no_stream_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "vdb",
-            "name": "Videobuster (Kauf/Leihe)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.videobuster.de/dvd-bluray-verleih/159081/sound-of-the-sky?campaign=vb50feed#rental&rental-dvd"
-          }
-        ],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 8197,
-      "title": "So Ra No Wo To Specials",
-      "status": "plan_to_watch",
-      "result": {
-        "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 64527,
-      "title": "Soara to Mamono no Ie",
-      "status": "plan_to_watch",
-      "result": {
-        "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 39575,
-      "title": "Somali to Mori no Kamisama",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Somali to Mori no Kamisama",
-        "jw_id": "ts218885",
-        "jw_title": "Somali and the Forest Spirit",
-        "jw_path": "/de/Serie/somaritoSen-noShen-Yang",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GY5PWJXKY"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.89e364e8-e7f4-4b61-8cbd-3a0fee0767f0"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 35839,
-      "title": "Sora yori mo Tooi Basho",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Sora yori mo Tooi Basho",
-        "jw_id": "ts77706",
-        "jw_title": "A Place Further Than The Universe",
-        "jw_path": "/de/Serie/A-Place-Further-Than-The-Universe",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/G6KE45J86"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.ae905c98-995d-43fb-839f-86d7aec3713d"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B086MMPKLP?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1057517663"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 29163,
-      "title": "Sore ga Seiyuu!",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Sore ga Seiyuu!",
-        "jw_id": "ts82439",
-        "jw_title": "Seiyu's Life!",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 65622,
-      "title": "Sotsugyou Album no Kanojo-tachi",
-      "status": "plan_to_watch",
-      "result": {
-        "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 2582,
-      "title": "Soukou Kihei Votoms",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Soukou Kihei Votoms",
-        "jw_id": "ts3782",
-        "jw_title": "Armored Trooper VOTOMS",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 63323,
-      "title": "Soukou Kihei Votoms: Haiiro no Hexe",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Soukou Kihei Votoms: Haiiro no Hexe",
-        "jw_id": "ts3782",
-        "jw_title": "Armored Trooper VOTOMS",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 63816,
-      "title": "Sousou no Frieren: Ougonkyou-hen",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Sousou no Frieren: Ougonkyou-hen",
-        "jw_id": "ts364792",
-        "jw_title": "Frieren - Nach dem Ende der Reise",
-        "jw_path": "/de/Serie/frieren-nach-dem-ende-der-reise",
-        "match_confidence": "token",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00324920PLPL"
-          },
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/81726714"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/81726714"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.268244a6-ec4b-4464-88b3-8ea8809871cc"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.67abc9aa-0d19-4c64-a743-1a7c507e5037"
           }
         ],
         "adn_channel_caveat": [],
         "legal_de_other_providers": [
           {
-            "provider": "jyn",
-            "name": "Joyn (nicht abonniert)",
+            "provider": "aim",
+            "name": null,
             "tier": "other",
-            "note": "Echter Streaming-Dienst ohne Sebastians Abo -> Re-Lizenz-Monitoring-Signal.",
-            "url": "https://www.joyn.de/serien/frieren-nach-dem-ende-der-reise"
-          }
-        ],
-        "buy_physical_offers": [
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B0F3YN5BLR?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+            "note": "unmapped shortName – Map verfeinern",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a9dba56f-3486-48eb-ac24-9a0d039a3117"
           },
           {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1074670021"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1072487061"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 65323,
-      "title": "Spirit Circle",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Spirit Circle",
-        "jw_id": "ts563054",
-        "jw_title": "Spirit Circle",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 50265,
-      "title": "Spy x Family",
-      "status": "on_hold",
-      "result": {
-        "searched_as": "Spy x Family",
-        "jw_id": "ts283022",
-        "jw_title": "SPY x FAMILY",
-        "jw_path": "/de/Serie/SPY-x-FAMILY",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/81511410"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/81511410"
-          },
-          {
-            "provider": "dnp",
-            "name": "Disney+",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.disneyplus.com/browse/entity-1ad522c4-bd79-464f-b483-c2fa01aaca2e"
-          },
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00166410PLPL"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [
-          {
-            "provider": "rlm",
-            "name": "RTL+ Max (Amazon Channel)",
-            "tier": "channel_candidate",
-            "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0234f449-2bad-4f47-b7dc-b7d816e6666a"
-          }
-        ],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0234f449-2bad-4f47-b7dc-b7d816e6666a"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [
-          {
-            "provider": "rps",
-            "name": "RTL+",
+            "provider": "mni",
+            "name": null,
             "tier": "other",
-            "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
-            "url": "https://plus.rtl.de/video-tv/serien/spy-x-family-1062156"
+            "note": "unmapped shortName – Map verfeinern",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a9dba56f-3486-48eb-ac24-9a0d039a3117"
           },
           {
             "provider": "amz",
             "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
             "tier": "other",
             "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.330d5f02-6003-431b-92a5-d4ed993cdb6e"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.8746bf9c-d7cd-40da-ad53-b64ef11a4e9a"
           }
         ],
         "buy_physical_offers": [
           {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
+            "provider": "pva",
+            "name": "Prime Video (Kauf/Leihe, pva)",
             "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1068591495"
-          },
-          {
-            "provider": "bue",
-            "name": "Bücher.de (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.awin1.com/pclick.php?p=43811264064&a=400165&m=14584"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1070733088"
+            "note": "Transaktional, kein Abo-Signal (Nutzer-Check Yona 23.10.2026).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.5fc00301-532a-4ec8-a7c5-a822ea0cb2b3"
           },
           {
             "provider": "adb",
             "name": "Amazon (Kauf)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://www.amazon.de/dp/B0FM7P5JCB?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+            "url": "https://www.amazon.de/dp/B0GNDVL6Z4?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
           },
           {
-            "provider": "bue",
-            "name": "Bücher.de (Disc)",
+            "provider": "thl",
+            "name": "Thalia (Disc)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://www.awin1.com/pclick.php?p=43811338709&a=400165&m=14584"
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1077659114"
           },
           {
             "provider": "adb",
             "name": "Amazon (Kauf)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://www.amazon.de/dp/B0GXFCQ2N6?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+            "url": "https://www.amazon.de/dp/B0GMT63C6D?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
           },
           {
-            "provider": "hgl",
-            "name": "Hugendubel (Disc)",
+            "provider": "thl",
+            "name": "Thalia (Disc)",
             "tier": "buy_physical",
             "note": null,
-            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-46428577)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fdvd%2Fkazuhiro_furuhashi-spy_x_family_staffel_1_31_dvd-46428577-produkt-details.html)"
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1061625988"
           }
         ],
         "de_legal_availability": true
@@ -1035,13 +153,43 @@
       "errors": []
     },
     {
-      "mal_id": 21469,
-      "title": "Stand By Me Doraemon",
+      "mal_id": 28621,
+      "title": "Subete ga F ni Naru",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Stand By Me Doraemon",
-        "jw_id": "ts77297",
-        "jw_title": "Stand by Me",
+        "searched_as": "Subete ga F ni Naru",
+        "jw_id": "ts55368",
+        "jw_title": "The Perfect Insider",
+        "jw_path": null,
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GYDQN7586"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 64467,
+      "title": "Sudachi no Maoujou",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Sudachi no Maoujou",
+        "jw_id": "ts558148",
+        "jw_title": "The Fledgling Demon Lord's Starter Shop",
         "jw_path": null,
         "match_confidence": null,
         "verdict": "no_hit",
@@ -1057,15 +205,77 @@
       "errors": []
     },
     {
-      "mal_id": 63295,
-      "title": "Starlight Project (Shinsaku Animation Zoku-hen)",
+      "mal_id": 1642,
+      "title": "Sugar Sugar Rune",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Starlight Project (Shinsaku Animation Zoku-hen)",
-        "jw_id": "ts373707",
-        "jw_title": "#COMPASS2.0 ANIMATION PROJECT",
-        "jw_path": "/de/Serie/compass-2-0-combat-providence-analysis-system",
-        "match_confidence": "token",
+        "searched_as": "Sugar Sugar Rune",
+        "jw_id": "ts39601",
+        "jw_title": "Sugar Sugar Rune",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 58449,
+      "title": "Suki demo Kirai na Amanojaku",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 33036,
+      "title": "Suki ni Naru Sono Shunkan wo. Kokuhaku Jikkou Iinkai",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 14289,
+      "title": "Suki tte Ii na yo.",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Suki tte Ii na yo.",
+        "jw_id": "ts27837",
+        "jw_title": "Say, “I Love You”",
+        "jw_path": "/de/Serie/say-i-love-you",
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 50694,
+      "title": "Summer Pockets",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Summer Pockets",
+        "jw_id": "ts325421",
+        "jw_title": "Summer Pockets",
+        "jw_path": "/de/Serie/summer-pockets",
+        "match_confidence": "exact",
         "verdict": "hit_direct",
         "my_direct_hits": [
           {
@@ -1073,7 +283,7 @@
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/GVWU8XW1Z"
+            "url": "https://www.crunchyroll.com/watch/G9DU9E332"
           }
         ],
         "my_channel_hits": [],
@@ -1084,7 +294,7 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.66be5147-e340-463b-be2b-f598b58434d8"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.334e5d45-0018-4295-ab5f-992e8f645e21"
           }
         ],
         "adn_channel_caveat": [],
@@ -1093,21 +303,690 @@
         "de_legal_availability": true
       },
       "errors": []
+    },
+    {
+      "mal_id": 61926,
+      "title": "Summer Pockets Movie",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Summer Pockets Movie",
+        "jw_id": "ts325421",
+        "jw_title": "Summer Pockets",
+        "jw_path": "/de/Serie/summer-pockets",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/G9DU9E332"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.334e5d45-0018-4295-ab5f-992e8f645e21"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 47194,
+      "title": "Summertime Render",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Summertime Render",
+        "jw_id": "ts272296",
+        "jw_title": "Bright Sun - Dark Shadows",
+        "jw_path": "/de/Serie/summer-time-rendering",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "dnp",
+            "name": "Disney+",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.disneyplus.com/browse/entity-5e235d03-75bc-4322-9c10-c2e49a1ca26d"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 36817,
+      "title": "Sunohara-sou no Kanrinin-san",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Sunohara-sou no Kanrinin-san",
+        "jw_id": "ts82215",
+        "jw_title": "Miss Caretaker of Sunohara-sou",
+        "jw_path": "/de/Serie/miss-caretaker-of-sunohara-sou",
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 50594,
+      "title": "Suzume no Tojimari",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 11757,
+      "title": "Sword Art Online",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Sword Art Online",
+        "jw_id": "ts89424",
+        "jw_title": "Sword Art Online",
+        "jw_path": "/de/Serie/sodoatoonrain",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/series/GR49G9VP6/sword-art-online"
+          },
+          {
+            "provider": "nfx",
+            "name": "Netflix",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.netflix.com/title/70302573"
+          },
+          {
+            "provider": "nfa",
+            "name": "Netflix (Standard with Ads)",
+            "tier": "direct",
+            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+            "url": "https://www.netflix.com/title/70302573"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.44b7337c-6767-3741-1b47-c4d1831d7d3e"
+          }
+        ],
+        "adn_channel_caveat": [
+          {
+            "provider": "ada",
+            "name": "ADN (Amazon-Channel)",
+            "tier": "adn_channel_caveat",
+            "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b4b25e4a-4fbc-476a-a523-e4ca9b9d42ea"
+          }
+        ],
+        "legal_de_other_providers": [
+          {
+            "provider": "akp",
+            "name": "Akibapass (nicht abonniert)",
+            "tier": "other",
+            "note": null,
+            "url": "https://www.akibapass.tv/products/sword-art-online-alternative-de-season-1"
+          }
+        ],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B071V85WKM?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0BL16TP81?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1055427350"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1055427047"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811398127&a=400165&m=14584"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811397507&a=400165&m=14584"
+          },
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-24425454)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fblu_ray%2Fsword_art_online_staffel_2_21_blu_ray-24425454-produkt-details.html)"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 53026,
+      "title": "Synduality: Noir",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Synduality: Noir",
+        "jw_id": "ts365000",
+        "jw_title": "Synduality Noir",
+        "jw_path": "/de/Serie/synduality-noir",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "dnp",
+            "name": "Disney+",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.disneyplus.com/browse/entity-e9f6aba2-325f-4cb6-a8b4-aa5fef1106dd"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 1577,
+      "title": "Taiho Shichau zo",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Taiho Shichau zo",
+        "jw_id": "ts27168",
+        "jw_title": "You're Under Arrest!",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 5141,
+      "title": "Taishou Yakyuu Musume.",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Taishou Yakyuu Musume.",
+        "jw_id": "ts24136",
+        "jw_title": "Taisho Baseball Girls",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 63121,
+      "title": "Taiyou yori mo Mabushii Hoshi 2nd Season",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 2486,
+      "title": "Takahashi Rumiko Gekijou",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Takahashi Rumiko Gekijou",
+        "jw_id": "ts58506",
+        "jw_title": "Rumiko Takahashi Anthology",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 60489,
+      "title": "Takopii no Genzai",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "タコピーの原罪",
+        "jw_id": "ts471712",
+        "jw_title": "Takopi und die Sache mit dem Glück",
+        "jw_path": "/de/Serie/takopi-und-die-sache-mit-dem-glueck",
+        "match_confidence": "low",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GE00349674ENUS"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.ade5eefa-1c6e-4dbf-94d8-2d69331bf3f5"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 64266,
+      "title": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Takopi’s Orignal Sin: Thank You, See You Tomorrow",
+        "jw_id": "ts464113",
+        "jw_title": "See You Tomorrow at the Food Court",
+        "jw_path": "/de/Serie/see-you-tomorrow-at-the-food-court",
+        "match_confidence": "token",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/G7PU3DXWX"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b7b71c63-22a5-4484-9965-8d401c038f21"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 36108,
+      "title": "Takunomi.",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Takunomi.",
+        "jw_id": "ts77725",
+        "jw_title": "Takunomi",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 21647,
+      "title": "Tamako Love Story",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 16417,
+      "title": "Tamako Market",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Tamako Market",
+        "jw_id": "ts34214",
+        "jw_title": "Tamako Market",
+        "jw_path": "/de/Serie/tamako-market",
+        "match_confidence": "exact",
+        "verdict": "hit_channel",
+        "my_direct_hits": [],
+        "my_channel_hits": [
+          {
+            "provider": "ava",
+            "name": "aniverse (Prime Channel)",
+            "tier": "channel",
+            "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a67830b7-0c79-48ee-949c-3cb10ee971e9"
+          }
+        ],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "amz",
+            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+            "tier": "other",
+            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0e1096a0-282e-43c4-b920-380990612510"
+          },
+          {
+            "provider": "fmd",
+            "name": "freenet video (nicht abonniert)",
+            "tier": "other",
+            "note": null,
+            "url": "https://freenet-video.meinvod.de/tamako-market-s01-se45219047"
+          }
+        ],
+        "buy_physical_offers": [
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1072870989"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0DDPCCYYN?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "mds",
+            "name": "Maxdome Store (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://store.maxdome.de/se45219053"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1072870991"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811286562&a=400165&m=14584"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 39966,
+      "title": "Tamayomi",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Tamayomi",
+        "jw_id": "ts221324",
+        "jw_title": "Tamayomi",
+        "jw_path": "/de/Serie/Qiu-Yong",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GN7UD959W"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e4adfdbb-d00f-4676-9848-8b937daac67c"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B099L2Z5Z9?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 9055,
+      "title": "Tamayura",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Tamayura",
+        "jw_id": "ts364455",
+        "jw_title": "Tamayura",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 10232,
+      "title": "Tamayura: Hitotose",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Tamayura: Hitotose",
+        "jw_id": "ts30007",
+        "jw_title": "Tamayura - Hitotose",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 65508,
+      "title": "Tamon-kun Ima Docchi!? 2nd Season",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "多聞くん今どっち！？  第2期",
+        "jw_id": "ts456795",
+        "jw_title": "Tamon's B-Side",
+        "jw_path": "/de/Serie/tamons-b-side",
+        "match_confidence": "low",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GE00366316DEDE"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.bad3ebdd-db9c-4e1b-8b68-8937781accff"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 32093,
+      "title": "Tanaka-kun wa Itsumo Kedaruge",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Tanaka-kun wa Itsumo Kedaruge",
+        "jw_id": "ts38721",
+        "jw_title": "Tanaka-kun is Always Listless",
+        "jw_path": "/de/Serie/tanaka-kun-is-always-listless",
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 62564,
+      "title": "Tate no Yuusha no Nariagari Season 5",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
     }
   ],
   "cycle_hits_summary": {
-    "hit_direct": 404,
-    "hit_channel": 30,
+    "hit_direct": 415,
+    "hit_channel": 31,
     "hit_adn_channel_caveat": 9,
     "de_legal_only": 8,
     "hit_cr_channel_caveat": 4,
     "hit_channel_candidate": 2
   },
   "cycle_progress": {
-    "processed": 810,
-    "of": 962,
-    "remaining": 152,
-    "eta_runs": 6
+    "processed": 840,
+    "of": 963,
+    "remaining": 123,
+    "eta_runs": 5
   },
   "cycle_hits": {
     "1": {
@@ -2270,6 +2149,74 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "3667": {
+      "title": "Strike Witches",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Strike Witches",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G0DUN1024"
+        },
+        {
+          "provider": "amp",
+          "name": "Amazon Prime Video",
+          "tier": "direct",
+          "note": null,
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.5fc00301-532a-4ec8-a7c5-a822ea0cb2b3"
+        }
+      ],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.5fc00301-532a-4ec8-a7c5-a822ea0cb2b3"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.67abc9aa-0d19-4c64-a743-1a7c507e5037"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "aim",
+          "name": null,
+          "tier": "other",
+          "note": "unmapped shortName – Map verfeinern",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a9dba56f-3486-48eb-ac24-9a0d039a3117"
+        },
+        {
+          "provider": "mni",
+          "name": null,
+          "tier": "other",
+          "note": "unmapped shortName – Map verfeinern",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a9dba56f-3486-48eb-ac24-9a0d039a3117"
+        },
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.8746bf9c-d7cd-40da-ad53-b64ef11a4e9a"
+        }
+      ]
+    },
     "3731": {
       "title": "Itazura na Kiss",
       "mal_status": "plan_to_watch",
@@ -3424,6 +3371,67 @@
       ],
       "legal_de_other_providers": []
     },
+    "11757": {
+      "title": "Sword Art Online",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Sword Art Online",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/series/GR49G9VP6/sword-art-online"
+        },
+        {
+          "provider": "nfx",
+          "name": "Netflix",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.netflix.com/title/70302573"
+        },
+        {
+          "provider": "nfa",
+          "name": "Netflix (Standard with Ads)",
+          "tier": "direct",
+          "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+          "url": "https://www.netflix.com/title/70302573"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.44b7337c-6767-3741-1b47-c4d1831d7d3e"
+        }
+      ],
+      "adn_channel_caveat": [
+        {
+          "provider": "ada",
+          "name": "ADN (Amazon-Channel)",
+          "tier": "adn_channel_caveat",
+          "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b4b25e4a-4fbc-476a-a523-e4ca9b9d42ea"
+        }
+      ],
+      "legal_de_other_providers": [
+        {
+          "provider": "akp",
+          "name": "Akibapass (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://www.akibapass.tv/products/sword-art-online-alternative-de-season-1"
+        }
+      ]
+    },
     "12189": {
       "title": "Hyouka",
       "mal_status": "plan_to_watch",
@@ -3845,6 +3853,44 @@
           "tier": "other",
           "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.3343acec-0529-42b5-b91a-2aaa677cbbd5"
+        }
+      ]
+    },
+    "16417": {
+      "title": "Tamako Market",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_channel",
+      "match_confidence": "exact",
+      "jw_title": "Tamako Market",
+      "my_direct_hits": [],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a67830b7-0c79-48ee-949c-3cb10ee971e9"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0e1096a0-282e-43c4-b920-380990612510"
+        },
+        {
+          "provider": "fmd",
+          "name": "freenet video (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://freenet-video.meinvod.de/tamako-market-s01-se45219047"
         }
       ]
     },
@@ -5133,6 +5179,29 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9dcc0e19-2b61-49bc-9855-4a0408edbfb5"
         }
       ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "28621": {
+      "title": "Subete ga F ni Naru",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "The Perfect Insider",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GYDQN7586"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
@@ -7912,6 +7981,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "39966": {
+      "title": "Tamayomi",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Tamayomi",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GN7UD959W"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e4adfdbb-d00f-4676-9848-8b937daac67c"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "40134": {
       "title": "Mahoutsukai no Yome: Gakuin-hen",
       "mal_status": "plan_to_watch",
@@ -8841,6 +8941,29 @@
         }
       ]
     },
+    "47194": {
+      "title": "Summertime Render",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Bright Sun - Dark Shadows",
+      "my_direct_hits": [
+        {
+          "provider": "dnp",
+          "name": "Disney+",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.disneyplus.com/browse/entity-5e235d03-75bc-4322-9c10-c2e49a1ca26d"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "47790": {
       "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
       "mal_status": "plan_to_watch",
@@ -9597,6 +9720,37 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.a12181f8-c02b-4b3f-a08c-6a6813e04f50"
         }
       ]
+    },
+    "50694": {
+      "title": "Summer Pockets",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Summer Pockets",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G9DU9E332"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.334e5d45-0018-4295-ab5f-992e8f645e21"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
     },
     "50709": {
       "title": "Lycoris Recoil",
@@ -10544,6 +10698,29 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.5366d09d-a1e7-4b99-9571-5135b562c6c3"
         }
       ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "53026": {
+      "title": "Synduality: Noir",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Synduality Noir",
+      "my_direct_hits": [
+        {
+          "provider": "dnp",
+          "name": "Disney+",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.disneyplus.com/browse/entity-e9f6aba2-325f-4cb6-a8b4-aa5fef1106dd"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
@@ -13606,6 +13783,37 @@
         "note": "ADN __NEXT_DATA__; available aus Sicht des Abruf-Standorts (Geo-Caveat)"
       }
     },
+    "60489": {
+      "title": "Takopii no Genzai",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "low",
+      "jw_title": "Takopi und die Sache mit dem Glück",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GE00349674ENUS"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.ade5eefa-1c6e-4dbf-94d8-2d69331bf3f5"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "60543": {
       "title": "Dandadan 2nd Season",
       "mal_status": "plan_to_watch",
@@ -14283,6 +14491,37 @@
         "season_video_count": 9,
         "note": "ADN __NEXT_DATA__; available aus Sicht des Abruf-Standorts (Geo-Caveat)"
       }
+    },
+    "61926": {
+      "title": "Summer Pockets Movie",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Summer Pockets",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G9DU9E332"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.334e5d45-0018-4295-ab5f-992e8f645e21"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
     },
     "61969": {
       "title": "Saioshi no Gikei wo Mederu Tame, Nagaiki shimasu!",
@@ -16412,6 +16651,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "64266": {
+      "title": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "See You Tomorrow at the Food Court",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G7PU3DXWX"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b7b71c63-22a5-4484-9965-8d401c038f21"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "64326": {
       "title": "Marronnier Oukoku no Shichinin no Kishi",
       "mal_status": "watching",
@@ -17141,6 +17411,37 @@
           "tier": "cr_channel_caveat",
           "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.2e2e5443-65b6-4905-bf8f-ca77ce168984"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "65508": {
+      "title": "Tamon-kun Ima Docchi!? 2nd Season",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-06T11:53:46.107Z",
+      "cycle": 2,
+      "verdict": "hit_direct",
+      "match_confidence": "low",
+      "jw_title": "Tamon's B-Side",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GE00366316DEDE"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.bad3ebdd-db9c-4e1b-8b68-8937781accff"
         }
       ],
       "adn_channel_caveat": [],
