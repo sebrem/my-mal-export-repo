@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-30T16:57:31.718389+00:00",
+ "generated_at": "2026-12-07T17:02:18.029627+00:00",
  "note": "Vorfilter fuer Abo-Discovery-Check (20./Monat). Fund != Empfehlung: Kandidaten vom Agenten verifizieren (Doppelkauf-Check-Sequenz + MAL-Lesestand nach Format-Lesarten). already_tracked nicht als Neufund melden (Status-Drift pruefen). mp_noise ignorieren.",
  "counts": {
-  "candidates": 116,
-  "already_tracked": 44,
-  "mp_noise": 7
+  "candidates": 114,
+  "already_tracked": 45,
+  "mp_noise": 3
  },
  "candidates": {
   "mangaup": [
@@ -205,6 +205,18 @@
     "mal_score": null
    },
    {
+    "title": "The Dark Tradition of the Boy Who’ll Destroy Every Village of Dark Traditions",
+    "title_id": "100880",
+    "title_url": "https://mangaplus.shueisha.co.jp/titles/100880",
+    "platform": "mangaplus",
+    "patterns": [
+     "Slow-Life/Iyashikei"
+    ],
+    "mal_id": null,
+    "mal_status": null,
+    "mal_score": null
+   },
+   {
     "title": "The High School Bento Blues",
     "title_id": "100412",
     "title_url": "https://mangaplus.shueisha.co.jp/titles/100412",
@@ -281,9 +293,9 @@
     "mal_score": null
    },
    {
-    "title": "A HUSBAND OF CONVENIENCE",
-    "title_id": "0303001335",
-    "title_url": "https://mangaplaza.com/title/0303001335/",
+    "title": "Claiming His Christmas Bride",
+    "title_id": "0303005655",
+    "title_url": "https://mangaplaza.com/title/0303005655/",
     "platform": "mangaplaza",
     "patterns": [
      "Ehe-Praemisse"
@@ -413,48 +425,36 @@
     "mal_score": null
    },
    {
-    "title": "SHE'S HAVING THE BOSS'S BABY",
-    "title_id": "0303003701",
-    "title_url": "https://mangaplaza.com/title/0303003701/",
+    "title": "SHAMEFUL SECRET, SHOTGUN WEDDING",
+    "title_id": "0303003509",
+    "title_url": "https://mangaplaza.com/title/0303003509/",
+    "platform": "mangaplaza",
+    "patterns": [
+     "Ehe-Praemisse"
+    ],
+    "mal_id": null,
+    "mal_status": null,
+    "mal_score": null
+   },
+   {
+    "title": "Sold into Marriage",
+    "title_id": "0303005597",
+    "title_url": "https://mangaplaza.com/title/0303005597/",
+    "platform": "mangaplaza",
+    "patterns": [
+     "Ehe-Praemisse"
+    ],
+    "mal_id": null,
+    "mal_status": null,
+    "mal_score": null
+   },
+   {
+    "title": "THE BOSS'S CHRISTMAS SEDUCTION",
+    "title_id": "0303003559",
+    "title_url": "https://mangaplaza.com/title/0303003559/",
     "platform": "mangaplaza",
     "patterns": [
      "Office/Workplace"
-    ],
-    "mal_id": null,
-    "mal_status": null,
-    "mal_score": null
-   },
-   {
-    "title": "SHOTGUN WEDDING",
-    "title_id": "0303001204",
-    "title_url": "https://mangaplaza.com/title/0303001204/",
-    "platform": "mangaplaza",
-    "patterns": [
-     "Ehe-Praemisse"
-    ],
-    "mal_id": null,
-    "mal_status": null,
-    "mal_score": null
-   },
-   {
-    "title": "THE MEDITERRANEAN'S WIFE BY CONTRACT",
-    "title_id": "0303000571",
-    "title_url": "https://mangaplaza.com/title/0303000571/",
-    "platform": "mangaplaza",
-    "patterns": [
-     "Ehe-Praemisse"
-    ],
-    "mal_id": null,
-    "mal_status": null,
-    "mal_score": null
-   },
-   {
-    "title": "THE SALVATORE MARRIAGE DEAL",
-    "title_id": "0303000497",
-    "title_url": "https://mangaplaza.com/title/0303000497/",
-    "platform": "mangaplaza",
-    "patterns": [
-     "Ehe-Praemisse"
     ],
     "mal_id": null,
     "mal_status": null,
@@ -476,30 +476,6 @@
     "title": "The Flawless Margrave's Sweet Marriage to His Substitute Bride",
     "title_id": "0303012500",
     "title_url": "https://mangaplaza.com/title/0303012500/",
-    "platform": "mangaplaza",
-    "patterns": [
-     "Ehe-Praemisse"
-    ],
-    "mal_id": null,
-    "mal_status": null,
-    "mal_score": null
-   },
-   {
-    "title": "The Husband Project",
-    "title_id": "0303005881",
-    "title_url": "https://mangaplaza.com/title/0303005881/",
-    "platform": "mangaplaza",
-    "patterns": [
-     "Ehe-Praemisse"
-    ],
-    "mal_id": null,
-    "mal_status": null,
-    "mal_score": null
-   },
-   {
-    "title": "The Prince's Secret Bride",
-    "title_id": "0303006057",
-    "title_url": "https://mangaplaza.com/title/0303006057/",
     "platform": "mangaplaza",
     "patterns": [
      "Ehe-Praemisse"
@@ -1459,6 +1435,18 @@
    "mal_score": 8
   },
   {
+   "title": "Kuroi-chan, The Untalkative But Upbeat Black Cat Girl",
+   "title_id": "1173",
+   "title_url": "https://global.manga-up.com/manga/1173",
+   "platform": "mangaup",
+   "patterns": [
+    "Katzen"
+   ],
+   "mal_id": 190050,
+   "mal_status": "reading",
+   "mal_score": 9
+  },
+  {
    "title": "Learning to Love My Cat-like Classmate",
    "title_id": "580",
    "title_url": "https://global.manga-up.com/manga/580",
@@ -1932,9 +1920,9 @@
     "Katzen",
     "Kreaturen/Fantasy"
    ],
-   "mal_id": 104117,
-   "mal_status": "plan_to_read",
-   "mal_score": 0
+   "mal_id": 109073,
+   "mal_status": "reading",
+   "mal_score": 8
   },
   {
    "title": "[jnc] This Alluring Dark Elf Has the Heart of a Middle-Aged Man! (Manga)",
@@ -1977,21 +1965,9 @@
  ],
  "mp_noise": [
   {
-   "title": "KEPT BY HER GREEK BOSS",
-   "title_id": "0303003523",
-   "title_url": "https://mangaplaza.com/title/0303003523/",
-   "platform": "mangaplaza",
-   "patterns": [
-    "Office/Workplace"
-   ],
-   "mal_id": null,
-   "mal_status": null,
-   "mal_score": null
-  },
-  {
-   "title": "Reluctant Mistress, Blackmailed Wife",
-   "title_id": "0303005406",
-   "title_url": "https://mangaplaza.com/title/0303005406/",
+   "title": "THE ITALIAN BILLIONAIRE'S NEW YEAR BRIDE",
+   "title_id": "0303005175",
+   "title_url": "https://mangaplaza.com/title/0303005175/",
    "platform": "mangaplaza",
    "patterns": [
     "Ehe-Praemisse"
@@ -2001,45 +1977,9 @@
    "mal_score": null
   },
   {
-   "title": "THE GREEK PRINCE'S CHOSEN WIFE",
-   "title_id": "0303000488",
-   "title_url": "https://mangaplaza.com/title/0303000488/",
-   "platform": "mangaplaza",
-   "patterns": [
-    "Ehe-Praemisse"
-   ],
-   "mal_id": null,
-   "mal_status": null,
-   "mal_score": null
-  },
-  {
-   "title": "THE RUTHLESS ITALIAN'S INEXPERIENCED WIFE",
-   "title_id": "0303000833",
-   "title_url": "https://mangaplaza.com/title/0303000833/",
-   "platform": "mangaplaza",
-   "patterns": [
-    "Ehe-Praemisse"
-   ],
-   "mal_id": null,
-   "mal_status": null,
-   "mal_score": null
-  },
-  {
-   "title": "THE SPANISH DOCTOR'S CONVENIENT BRIDE",
-   "title_id": "0303001108",
-   "title_url": "https://mangaplaza.com/title/0303001108/",
-   "platform": "mangaplaza",
-   "patterns": [
-    "Ehe-Praemisse"
-   ],
-   "mal_id": null,
-   "mal_status": null,
-   "mal_score": null
-  },
-  {
-   "title": "The Spaniard's Marriage Bargain",
-   "title_id": "0303006280",
-   "title_url": "https://mangaplaza.com/title/0303006280/",
+   "title": "THE SPANISH BILLIONAIRE'S CHRISTMAS BRIDE",
+   "title_id": "0303003771",
+   "title_url": "https://mangaplaza.com/title/0303003771/",
    "platform": "mangaplaza",
    "patterns": [
     "Ehe-Praemisse"
