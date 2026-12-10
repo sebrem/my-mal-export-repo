@@ -1,17 +1,21 @@
 {
-  "updated": "2026-12-09T21:30:14.235Z",
+  "updated": "2026-12-10T23:18:29.439Z",
   "feeds": {
     "anime2you": {
-      "ok": true,
-      "http": 200,
-      "itemsFound": 25,
-      "blocked": false
+      "ok": false,
+      "blocked": true,
+      "http": 403,
+      "contentType": "text/html",
+      "reason": "cloudflare-challenge",
+      "bodySnippet": "<!DOCTYPE html> <html> <head> <title>Establishing a secure connection ...</title> <meta name=\"viewport\" content=\"width=device-width, initial-scale=0.8\"> <link href=\"/.bunny-shield/assets/challenge-sty"
     },
     "manga2you": {
-      "ok": true,
-      "http": 200,
-      "itemsFound": 10,
-      "blocked": false
+      "ok": false,
+      "blocked": true,
+      "http": 403,
+      "contentType": "text/html",
+      "reason": "cloudflare-challenge",
+      "bodySnippet": "<!DOCTYPE html> <html> <head> <title>Establishing a secure connection ...</title> <meta name=\"viewport\" content=\"width=device-width, initial-scale=0.8\"> <link href=\"/.bunny-shield/assets/challenge-sty"
     },
     "adn-news": {
       "ok": true,
@@ -22,7 +26,7 @@
     "anisearch-news": {
       "ok": true,
       "http": 200,
-      "itemsFound": 27,
+      "itemsFound": 28,
       "blocked": false
     },
     "crunchyroll-news": {
@@ -32,5 +36,5 @@
       "blocked": false
     }
   },
-  "anyBlocked": false
+  "anyBlocked": true
 }
