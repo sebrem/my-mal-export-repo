@@ -27,8 +27,8 @@ Genres (Key -> SEO-Slug, lt. data-genre der Genre-Seite):
   HORROR, MYSTERY, ROMANCE, SF, SLICE_OF_LIFE, SPORTS, SUPER_HERO,
   SUPERNATURAL, THILLER, TIPTOON
 
-Snapshots: abo_snapshots/webtoon_catalog.json
-Diff (new/removed/changed): Merge nach abo_changes.json["webtoon"].
+Snapshots: abo_snapshots/webtoon_catalog_{language}.json (de, en; API auch es/fr)
+Diff (new/removed/changed): Merge nach abo_changes.json["webtoon_<language>"].
 Robustheit: Fehler pro Genre werden geloggt (Snapshot-Feld "errors"),
 Brechen den Lauf nicht ab. Bewusst reine stdlib (urllib).
 CLI: --language de|en (Default de), --sort MANA|UPDATE|LIKEIT,
@@ -49,8 +49,12 @@ from pathlib import Path
 REPO = Path(os.environ.get("REPO_ROOT", str(Path.cwd())))
 SNAP_DIR = REPO / "abo_snapshots"
 SNAP_DIR.mkdir(exist_ok=True)
-SNAP_PATH = SNAP_DIR / "webtoon_catalog.json"
 CHANGES_PATH = REPO / "abo_changes.json"
+
+
+def snap_path(lang):
+    """Snapshot-Datei je Sprache: webtoon_catalog_de.json / _en.json ..."""
+    return SNAP_DIR / f"webtoon_catalog_{lang}.json"
 
 HOST = "m.webtoons.com"
 PAGE_SIZE = 12
@@ -184,12 +188,12 @@ def build_entries(raw_by_genre, lang):
     return entries
 
 
-def diff(entries, meta):
+def diff(entries, meta, sp):
     """Snapshot schreiben + Delta gegen Vor-Snapshot (wie akibapass)."""
     old_entries = {}
-    if SNAP_PATH.exists():
+    if sp.exists():
         try:
-            old = json.loads(SNAP_PATH.read_text(encoding="utf-8"))
+            old = json.loads(sp.read_text(encoding="utf-8"))
             old_entries = old.get("entries", {})
         except Exception:
             old_entries = {}
@@ -200,7 +204,7 @@ def diff(entries, meta):
     snapshot = dict(meta)
     snapshot["count"] = len(entries)
     snapshot["entries"] = entries
-    SNAP_PATH.write_text(
+    sp.write_text(
         json.dumps(snapshot, ensure_ascii=False, indent=1, sort_keys=True),
         encoding="utf-8")
     return {
@@ -264,7 +268,8 @@ def main():
         "genres": counts,
         "errors": errors,
     }
-    delta = diff(entries, meta)
+    sp = snap_path(lang)
+    delta = diff(entries, meta, sp)
 
     changes = {}
     if CHANGES_PATH.exists():
@@ -272,7 +277,7 @@ def main():
             changes = json.loads(CHANGES_PATH.read_text(encoding="utf-8"))
         except Exception:
             changes = {}
-    changes["webtoon"] = delta
+    changes[f"webtoon_{lang}"] = delta
     CHANGES_PATH.write_text(
         json.dumps(changes, ensure_ascii=False, indent=1),
         encoding="utf-8")

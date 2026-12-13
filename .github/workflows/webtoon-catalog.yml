@@ -16,8 +16,8 @@ permissions:
 #   -> JSON-Array, 12 Titel/Seite, leere Liste = Ende.
 # Nur m.webtoons.com liefert den Endpunkt als JSON (www -> 404).
 # Ausgabe:
-#   abo_snapshots/webtoon_catalog.json  - Snapshot je Sprache (Default de)
-#   abo_changes.json["webtoon"]         - new/removed/changed seit letztem Lauf
+#   abo_snapshots/webtoon_catalog_de.json / _en.json  - Snapshot je Sprache
+#   abo_changes.json["webtoon_de"] / ["webtoon_en"]   - new/removed/changed
 # Fehler pro Genre landen im Snapshot-Feld "errors", brechen den Lauf nicht ab.
 
 jobs:
@@ -36,11 +36,16 @@ jobs:
         env:
           REPO_ROOT: ${{ github.workspace }}
 
+      - name: WEBTOON-Katalog harvesten (en)
+        run: python scripts/webtoon_catalog.py --language en
+        env:
+          REPO_ROOT: ${{ github.workspace }}
+
       - name: Änderungen committen (konfliktfest, Regeneration statt rebase)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add abo_snapshots/webtoon_catalog.json abo_changes.json
+          git add abo_snapshots/webtoon_catalog_*.json abo_changes.json
           if git diff --cached --quiet; then
             echo "Keine Aenderungen - kein Commit noetig"
             exit 0
@@ -53,7 +58,8 @@ jobs:
             git fetch origin main
             git reset --hard FETCH_HEAD
             REPO_ROOT="${{ github.workspace }}" python scripts/webtoon_catalog.py --language de
-            git add abo_snapshots/webtoon_catalog.json abo_changes.json
+            REPO_ROOT="${{ github.workspace }}" python scripts/webtoon_catalog.py --language en
+            git add abo_snapshots/webtoon_catalog_*.json abo_changes.json
             if git diff --cached --quiet; then
               echo "Nach Remote-Update keine Aenderung mehr - kein Push noetig"
               exit 0
