@@ -307,8 +307,8 @@ def enrich_other_language(entries, lang):
 
 def load_alias_indexes():
     """Baut norm(titel) -> {mal_id/anilist_id/original_title} aus den im Repo
-    vorhandenen Indizes (mal_alias_index.json = eigene MAL-Liste, anilist_dump.json =
-    eigene AniList-Liste). Komplett OFFLINE, keine Web-Lookups."""
+    vorhandenen Indizes (mal_alias_index.json, mal_manga_index.json Titelliste,
+    anilist_dump.json). Komplett OFFLINE, keine Web-Lookups."""
     idx = {}
     p = REPO / "mal_alias_index.json"
     if p.exists():
@@ -319,6 +319,16 @@ def load_alias_indexes():
                     if n:
                         idx.setdefault(n, {"mal_id": str(mid),
                                              "original_title": e.get("main")})
+        except Exception:
+            pass
+    p = REPO / "mal_manga_index.json"   # v4: Titelliste der eigenen MAL-Liste
+    if p.exists():
+        try:
+            for e in json.loads(p.read_text(encoding="utf-8")).get("list", []):
+                n = norm_title(e.get("title"))
+                if n and e.get("id") is not None:
+                    idx.setdefault(n, {"mal_id": str(e["id"]),
+                                        "original_title": e.get("title")})
         except Exception:
             pass
     p = REPO / "anilist_dump.json"
@@ -348,7 +358,9 @@ def load_alias_indexes():
 def resolve_aliases(entries, alias_idx):
     """Annotiert Entries offline mit mal_id/anilist_id/original_title.
     Kandidaten in Reihenfolge: eigener Titel, Titel der anderen Sprache,
-    URL-Slug (minus -> Leerzeichen). Liefert Match-Anzahl."""
+    URL-Slug. v4-Härtung: schwache Treffer (Alias normiert auf <=1 kurzes Wort,
+    z. B. 'deep') nur als match_quality="unsafe" ohne mal_id/anilist_id —
+    keine blinde Uebernahme (Kollision DEEP 364 -> MAL 145375)."""
     n = 0
     for e in entries.values():
         cands = [e.get("title"),
@@ -356,11 +368,46 @@ def resolve_aliases(entries, alias_idx):
                  (e.get("slug") or "").replace("-", " ") or None]
         for c in cands:
             nrm = norm_title(c)
-            if nrm and nrm in alias_idx:
-                for k, v in alias_idx[nrm].items():
+            if not nrm or nrm not in alias_idx:
+                continue
+            hit = alias_idx[nrm]
+            words = nrm.split()
+            if len(words) <= 1 and len(nrm) <= 8:
+                e["match_quality"] = "unsafe"   # schwacher Treffer, keine IDs
+                e.pop("mal_id", None)            # v4: falsche Alt-Verknuepfung verwerfen
+                e.pop("anilist_id", None)
+            else:
+                for k, v in hit.items():
                     e.setdefault(k, v)
+                e["match_quality"] = "exact"
                 n += 1
-                break
+            break
+    return n
+
+
+def carry_over_aliases(entries, sp):
+    """v4: persistente Anreicherung — mal_id/anilist_id/original_title/
+    match_quality aus dem Vor-Snapshot uebernehmen (Key: title_no), wenn im
+    aktuellen Lauf keiner gesetzt wurde. Einmal ermittelt bleibt erhalten."""
+    if not sp.exists():
+        return 0
+    try:
+        old = json.loads(sp.read_text(encoding="utf-8")).get("entries", {})
+    except Exception:
+        return 0
+    old_by_no = {e.get("title_no"): e for e in old.values()}
+    n = 0
+    for e in entries.values():
+        o = old_by_no.get(e.get("title_no"))
+        if not o:
+            continue
+        unsafe = e.get("match_quality") == "unsafe"
+        for k in ("mal_id", "anilist_id", "original_title", "match_quality"):
+            if unsafe and k in ("mal_id", "anilist_id", "original_title"):
+                continue   # v4: unsafe-Treffer ueberschreibt keine alte (ggf. falsche) ID
+            if k not in e and k in o:
+                e[k] = o[k]
+                n += 1
     return n
 
 
@@ -530,6 +577,8 @@ def main():
     n_alias = resolve_aliases(entries, alias_idx) if alias_idx else 0
     print(f"webtoon[{lang}]: {n_alias}/{len(entries)} Titel offline gegen "
           f"MAL/AniList-Indizes aufgeloest (mal_id/anilist_id/original_title)")
+    n_carry = carry_over_aliases(entries, snap_path(lang))
+    print(f"webtoon[{lang}]: {n_carry} Alias-Felder aus Vor-Snapshot uebernommen")
 
     # v2: Detail-Abruf (Titel-Seite) auf rotierendem Subset
     week = datetime.now(timezone.utc).isocalendar().week
@@ -587,6 +636,19 @@ def main():
     changes[f"webtoon_{lang}"] = delta
     CHANGES_PATH.write_text(
         json.dumps(changes, ensure_ascii=False, indent=1),
+        encoding="utf-8")
+
+    # v4: schlankes Webtoon-Delta separat (abo_changes.json wird zu gross)
+    slim_changes_path = SNAP_DIR / "webtoon_changes.json"
+    slim_changes = {"generated_at": meta["generated_at"], "source": "webtoons"}
+    if slim_changes_path.exists():
+        try:
+            slim_changes.update(json.loads(slim_changes_path.read_text(encoding="utf-8")))
+        except Exception:
+            pass
+    slim_changes[f"webtoon_{lang}"] = delta
+    slim_changes_path.write_text(
+        json.dumps(slim_changes, ensure_ascii=False, indent=1),
         encoding="utf-8")
 
     print(f"WEBTOON-Katalog ({lang}, sort={args.sort}): {len(entries)} Titel "
