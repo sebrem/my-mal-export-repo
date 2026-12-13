@@ -47,7 +47,14 @@ v2 (01.12.2026):
   in webtoon_details_{lang}.json, Haupt-Snapshot traegt nur has_details.
 - Slim-Index: abo_snapshots/webtoon_index_{language}.json
   (norm_title -> title, title_no, genre, status, mal_id, anilist_id,
-  episodes, access, origin, completed).
+  episodes, free_episodes, access, origin, completed).
+- v3: free_episodes (numerisch, aus previewProductEpisodeCount) in Entry +
+  Slim-Index; access = "free" wenn free_episodes == episodes, sonst
+  "partial (N/M)" ("unknown" ohne Detail-DTO). free_episodes ist
+  strukturell -> landet automatisch im changed-Delta (Access-Rollcheck).
+- v3: webtoon_reading.json - WEBTOON-Titel mit MAL-Status "reading"
+  (mal_manga_index.json) aus beiden Sprach-Snapshots, kompaktes Format
+  fuer den Release-Radar im MAL-Abgleich.
 Robustheit: Fehler pro Genre werden geloggt (Snapshot-Feld "errors"),
 Brechen den Lauf nicht ab. Bewusst reine stdlib (urllib).
 CLI: --language de|en (Default de), --sort MANA|UPDATE|LIKEIT,
@@ -167,21 +174,21 @@ def fetch_title_dto(lang, genre_seo, group, title_no, delay):
         completed = False
     else:
         completed = None
-    if total and preview is not None and preview >= total:
-        access = "free"
+    if total and preview is not None:
+        access = "free" if preview >= total else f"partial ({preview}/{total})"
     else:
         # Pass-vs-Coins ist im oeffentlichen Titel-Payload nicht enthalten
         # (kommt erst im Viewer/Login) -> nicht raten, siehe Doku.
         access = "unknown"
     return {
         "episodes": total,
+        "free_episodes": preview,   # v3: numerisch fuer Access-Rollcheck
         "tags": (dto.get("tag") or {}).get("tagList") or [],
         "synopsis": t.get("synopsis"),
         "completed": completed,
-        "access": access,
+        "access": access,            # "free" | "partial (N/M)" | "unknown"
         "origin": "original",   # Genre-Listen = Originals; Canvas separat
         "title_status": status_str or None,
-        "free_preview": preview,
     }
 
 
@@ -364,6 +371,47 @@ def structural(e):
     return {k: v for k, v in e.items() if k not in STRUCTURAL_EXCLUDE}
 
 
+def write_reading_watch():
+    """abo_snapshots/webtoon_reading.json: norm_title -> {title, title_no,
+    language, episodes, free_episodes, updated, url} fuer alle WEBTOON-Titel,
+    deren mal_id in mal_manga_index.json den Status "reading" hat.
+    Liest beide Sprach-Snapshots von Disk (de zuletzt -> gewinnt bei norm-Kollision)."""
+    reading_ids = set()
+    p = REPO / "mal_manga_index.json"
+    if p.exists():
+        try:
+            for e in json.loads(p.read_text(encoding="utf-8")).get("list", []):
+                if e.get("status") == "reading" and e.get("id") is not None:
+                    reading_ids.add(str(e["id"]))
+        except Exception:
+            pass
+    out = {}
+    for l in ("en", "de"):
+        sp = snap_path(l)
+        if not sp.exists():
+            continue
+        try:
+            for nk, e in json.loads(sp.read_text(encoding="utf-8")).get("entries", {}).items():
+                if e.get("mal_id") and str(e["mal_id"]) in reading_ids:
+                    out[nk] = {k: e[k] for k in
+                               ("title", "title_no", "episodes", "free_episodes",
+                                "updated", "url") if k in e}
+                    out[nk]["language"] = l
+        except Exception:
+            pass
+    doc = {
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "source": "webtoons",
+        "note": "WEBTOON-Titel mit MAL-Status reading (mal_manga_index.json)",
+        "count": len(out),
+        "entries": out,
+    }
+    (SNAP_DIR / "webtoon_reading.json").write_text(
+        json.dumps(doc, ensure_ascii=False, indent=1, sort_keys=True),
+        encoding="utf-8")
+    return len(out)
+
+
 def diff(entries, meta, sp):
     """Snapshot schreiben + Delta gegen Vor-Snapshot (wie akibapass).
     "changed" vergleicht nur strukturelle Felder (ohne likes/sections)."""
@@ -431,7 +479,11 @@ def main():
     ap.add_argument("--details-every", type=int, default=4,
                     help="Detail-Abruf (Titel-Seite) nur fuer title_no %% N == KW %% N; "
                          "1 = alle Titel, 0 = aus (Default 4, rotierendes Subset)")
+    ap.add_argument("--details-titles", default="",
+                    help="Komma-Liste title_nos, die ZUSATZLICH zum Subset Details "
+                         "bekommen (z. B. '9673,3537' fuer Gegenproben)")
     args = ap.parse_args()
+    forced = {int(x) for x in args.details_titles.split(",") if x.strip().isdigit()}
 
     lang = args.language
     genres = ([g for g in GENRES if g[0] == args.genre.upper()]
@@ -482,10 +534,12 @@ def main():
     # v2: Detail-Abruf (Titel-Seite) auf rotierendem Subset
     week = datetime.now(timezone.utc).isocalendar().week
     n_det = n_det_err = 0
-    if args.details_every > 0:
+    if args.details_every > 0 or forced:
         for e in entries.values():
             tno = e.get("title_no")
-            if not isinstance(tno, int) or not details_due(tno, args.details_every, week):
+            if not isinstance(tno, int):
+                continue
+            if tno not in forced and not details_due(tno, args.details_every, week):
                 continue
             m = re.search(r"webtoons\.com/\w+/([^/]+)/([^/]+)/list", e.get("url") or "")
             if not m:
@@ -503,7 +557,8 @@ def main():
 
     # v2: Slim-Index webtoon_index_{lang}.json
     slim_fields = ("title", "title_no", "genre", "status", "mal_id",
-                   "anilist_id", "episodes", "access", "origin", "completed")
+                   "anilist_id", "episodes", "free_episodes", "access",
+                   "origin", "completed")
     index = {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "webtoons",
@@ -517,6 +572,11 @@ def main():
         encoding="utf-8")
     sp = snap_path(lang)
     delta = diff(entries, meta, sp)
+
+    # v3: Reading-Watch - WEBTOON-Titel mit MAL-Status "reading" aus BEIDEN
+    # Snapshots (de+en auf Disk) -> kompakte Datei fuer den Release-Radar.
+    n_reading = write_reading_watch()
+    print(f"webtoon: reading-watch {n_reading} Titel -> webtoon_reading.json")
 
     changes = {}
     if CHANGES_PATH.exists():
