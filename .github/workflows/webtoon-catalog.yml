@@ -23,7 +23,7 @@ permissions:
 jobs:
   webtoon-katalog:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45   # v2: de+en Listen (~10 min) + Detail-Subset 1/4 (~7 min) ueberschreitet 20 min
     steps:
       - uses: actions/checkout@v5
 
