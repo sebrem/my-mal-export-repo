@@ -174,15 +174,21 @@ def fetch_title_dto(lang, genre_seo, group, title_no, delay):
         completed = False
     else:
         completed = None
-    if total and preview is not None:
-        access = "free" if preview >= total else f"partial ({preview}/{total})"
+    # v4-Korrektur: previewProductEpisodeCount ist NICHT die Gratis-Zahl, sondern
+    # die Marketing-Preview. App-Stichprobe (CFC 9673: 50/50 frei, erst Folge 51
+    # per Coins): bei Originals ohne completeSaleTitle sind ALLE veroeffentlichten
+    # Folgen gratis; nur completeSaleTitle=True (Komplettkauf) ist bezahlt.
+    if total is not None:
+        free = (preview or 0) if t.get("completeSaleTitle") else total
+        access = "free" if free >= total else f"partial ({free}/{total})"
     else:
+        free = None
         # Pass-vs-Coins ist im oeffentlichen Titel-Payload nicht enthalten
         # (kommt erst im Viewer/Login) -> nicht raten, siehe Doku.
         access = "unknown"
     return {
         "episodes": total,
-        "free_episodes": preview,   # v3: numerisch fuer Access-Rollcheck
+        "free_episodes": free,   # v4: alle released Folgen gratis, ausser completeSaleTitle
         "tags": (dto.get("tag") or {}).get("tagList") or [],
         "synopsis": t.get("synopsis"),
         "completed": completed,
