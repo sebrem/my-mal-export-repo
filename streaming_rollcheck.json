@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-12T18:12:43.320Z",
+  "run": "2026-12-13T17:41:57.603Z",
   "source": "apis.justwatch.com/graphql (DE, Katalogstufe)",
   "chunk_size": 30,
   "disclaimer": "Fund != Empfehlung; Katalogstufe, keine Video-Ebenen-Verifikation. Treffer-Tiers: hit_direct (Abo-Dienst direkt) > hit_channel (aniverse-Prime-Channel) > hit_channel_candidate (Prime-Channel-Verdacht) > hit_cr_channel_caveat / hit_adn_channel_caveat (Channel-Katalog weicht ab – nicht CR-/ADN-direct!) ; de_legal_only = legal in DE verfügbar, aber nicht auf eigenen Diensten (Re-Lizenz-Monitoring-Signal). buy_physical = Disc/Kauf, kein Streaming-Signal. werstreamt.es verworfen: 301-Selbstloop (Anti-Bot), für Automation unbrauchbar. V8.5: adn_video-Feld = ADN-Video-Ebenen-Check (available/languages/episode_count aus ADN-Show-Seite); Geo-Caveat – s. adn_check.geo_suspect.",
@@ -19,44 +19,22 @@
   "cycle": {
     "number": 2,
     "started": "2026-11-08T10:22:39.737Z",
-    "processed_before": 986,
+    "processed_before": 988,
     "universe": 985,
     "cycle_completed_last_run": false
   },
   "chunk": {
-    "count": 2,
-    "first_mal_id": 8426,
-    "last_mal_id": 10935
+    "count": 1,
+    "first_mal_id": 65712,
+    "last_mal_id": 65712
   },
   "chunk_results": [
     {
-      "mal_id": 8426,
-      "title": "Hourou Musuko",
+      "mal_id": 65712,
+      "title": "Futsuu no Keion-bu",
       "status": "plan_to_watch",
       "result": {
         "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 10935,
-      "title": "Hourou Musuko Specials",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hourou Musuko Specials",
-        "jw_id": "ts51584",
-        "jw_title": "Motorvision Specials",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
       },
       "errors": []
     }
@@ -70,9 +48,9 @@
     "hit_channel_candidate": 2
   },
   "cycle_progress": {
-    "processed": 988,
+    "processed": 989,
     "of": 985,
-    "remaining": -3,
+    "remaining": -4,
     "eta_runs": 0
   },
   "cycle_hits": {
