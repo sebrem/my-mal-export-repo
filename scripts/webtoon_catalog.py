@@ -188,6 +188,100 @@ def build_entries(raw_by_genre, lang):
     return entries
 
 
+def slug_of(url):
+    """Sprach-unabhaengiger Titel-Slug aus der WEBTOON-URL
+    (…/{lang}/{genre}/{slug}/list?title_no=N) — identisch ueber alle Sprachen."""
+    m = re.search(r"webtoons\.com/\w+/[^/]+/([^/]+)/list", url or "")
+    return m.group(1) if m else None
+
+
+def enrich_other_language(entries, lang):
+    """Reichert Entries um Titel/title_no der anderen Sprache an, gejoint ueber
+    den URL-Slug (sprach-unabhaengig, kein Web-Lookup). Liefert Anzahl Matches."""
+    other = "en" if lang == "de" else "de"
+    sp_other = snap_path(other)
+    if not sp_other.exists():
+        return 0
+    try:
+        od = json.loads(sp_other.read_text(encoding="utf-8")).get("entries", {})
+    except Exception:
+        return 0
+    other_by_slug = {}
+    for e in od.values():
+        s = slug_of(e.get("url"))
+        if s:
+            other_by_slug[s] = e
+    n = 0
+    for e in entries.values():
+        s = slug_of(e.get("url"))
+        e["slug"] = s
+        m = other_by_slug.get(s) if s else None
+        if m:
+            e[f"title_{other}"] = m.get("title")
+            e[f"title_no_{other}"] = m.get("title_no")
+            n += 1
+    return n
+
+
+def load_alias_indexes():
+    """Baut norm(titel) -> {mal_id/anilist_id/original_title} aus den im Repo
+    vorhandenen Indizes (mal_alias_index.json = eigene MAL-Liste, anilist_dump.json =
+    eigene AniList-Liste). Komplett OFFLINE, keine Web-Lookups."""
+    idx = {}
+    p = REPO / "mal_alias_index.json"
+    if p.exists():
+        try:
+            for mid, e in json.loads(p.read_text(encoding="utf-8")).get("entries", {}).items():
+                for t in [e.get("main")] + list(e.get("variants") or []):
+                    n = norm_title(t)
+                    if n:
+                        idx.setdefault(n, {"mal_id": str(mid),
+                                             "original_title": e.get("main")})
+        except Exception:
+            pass
+    p = REPO / "anilist_dump.json"
+    if p.exists():
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+            for kind in ("manga", "anime"):
+                for e in d.get(kind, []):
+                    t = e.get("title") or {}
+                    orig = t.get("romaji") or t.get("english") or t.get("native")
+                    for c in [t.get("romaji"), t.get("english"), t.get("native")] \
+                            + list(e.get("synonyms") or []):
+                        n = norm_title(c)
+                        if n:
+                            cur = idx.setdefault(n, {})
+                            if e.get("id"):
+                                cur.setdefault("anilist_id", e["id"])
+                            if e.get("idMal"):
+                                cur.setdefault("mal_id", e["idMal"])
+                            if orig:
+                                cur.setdefault("original_title", orig)
+        except Exception:
+            pass
+    return idx
+
+
+def resolve_aliases(entries, alias_idx):
+    """Annotiert Entries offline mit mal_id/anilist_id/original_title.
+    Kandidaten in Reihenfolge: eigener Titel, Titel der anderen Sprache,
+    URL-Slug (minus -> Leerzeichen). Liefert Match-Anzahl."""
+    n = 0
+    for e in entries.values():
+        cands = [e.get("title"),
+                 e.get("title_en") or e.get("title_de"),
+                 (e.get("slug") or "").replace("-", " ") or None]
+        for c in cands:
+            nrm = norm_title(c)
+            if nrm and nrm in alias_idx:
+                for k, v in alias_idx[nrm].items():
+                    e.setdefault(k, v)
+                n += 1
+                break
+    return n
+
+
 def diff(entries, meta, sp):
     """Snapshot schreiben + Delta gegen Vor-Snapshot (wie akibapass)."""
     old_entries = {}
@@ -268,6 +362,13 @@ def main():
         "genres": counts,
         "errors": errors,
     }
+    n_joined = enrich_other_language(entries, lang)
+    print(f"webtoon[{lang}]: {n_joined}/{len(entries)} Titel per Slug-Join "
+          f"mit {'en' if lang == 'de' else 'de'}-Snapshot verknuepft")
+    alias_idx = load_alias_indexes()
+    n_alias = resolve_aliases(entries, alias_idx) if alias_idx else 0
+    print(f"webtoon[{lang}]: {n_alias}/{len(entries)} Titel offline gegen "
+          f"MAL/AniList-Indizes aufgeloest (mal_id/anilist_id/original_title)")
     sp = snap_path(lang)
     delta = diff(entries, meta, sp)
 
