@@ -29,6 +29,25 @@ Genres (Key -> SEO-Slug, lt. data-genre der Genre-Seite):
 
 Snapshots: abo_snapshots/webtoon_catalog_{language}.json (de, en; API auch es/fr)
 Diff (new/removed/changed): Merge nach abo_changes.json["webtoon_<language>"].
+
+v2 (01.12.2026):
+- Delta-Entlastung: "changed" vergleicht nur strukturelle Felder
+  (alles ausser likes/sections) - Likes erzeugen kein Delta-Rauschen mehr.
+- Pro Titel (Detail-Abruf der Titel-Seite, 1 Request/Titel, rotierendes Subset
+  --details-every N, Default 4 = KW%N; 1 = alle, 0 = aus):
+  episodes (episodeMeta.totalEpisodeCount), tags (tag.tagList), synopsis,
+  completed (aus titleStatusString), access ("free" wenn preview==total,
+  sonst "unknown" - Pass/Coinunterscheidung steckt nicht im oeffentlichen
+  Payload, siehe Doku), origin ("original" - Genre-Listen = Originals;
+  Canvas wird separat geharvestet und ist hier nicht enthalten),
+  title_status (Roh-String), free_preview (previewProductEpisodeCount).
+  Detail-Endpunkt: m.webtoons.com/{lang}/{genre}/{group}/list?title_no=N
+  -> window.__titleHomeState__.dto (servergerendert, kein Login).
+- Snapshot-Grenze ~2 MB je Sprache: ab Ueberschreitung landen synopsis/tags
+  in webtoon_details_{lang}.json, Haupt-Snapshot traegt nur has_details.
+- Slim-Index: abo_snapshots/webtoon_index_{language}.json
+  (norm_title -> title, title_no, genre, status, mal_id, anilist_id,
+  episodes, access, origin, completed).
 Robustheit: Fehler pro Genre werden geloggt (Snapshot-Feld "errors"),
 Brechen den Lauf nicht ab. Bewusst reine stdlib (urllib).
 CLI: --language de|en (Default de), --sort MANA|UPDATE|LIKEIT,
@@ -118,6 +137,61 @@ def fetch_json(url, referer, retries=1):
     raise last
 
 
+def fetch_title_dto(lang, genre_seo, group, title_no, delay):
+    """Titel-Detail (servergerendertes HTML der m-Site) -> dto-Felder.
+    1 Request pro Titel. Liefert None bei Fehler (wird gezaehlt, nicht geworfen)."""
+    url = f"https://{HOST}/{lang}/{genre_seo}/{group}/list?title_no={title_no}"
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA,
+        "Accept": "text/html,application/xhtml+xml",
+        "Accept-Language": "de-DE,de;q=0.9,en;q=0.8",
+        "Referer": f"https://{HOST}/{lang}/genres/{genre_seo}",
+    })
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        html_text = resp.read().decode("utf-8", errors="replace")
+    i = html_text.find("window.__titleHomeState__")
+    if i < 0:
+        raise ValueError("kein __titleHomeState__ auf der Titel-Seite")
+    raw = html_text[i:]
+    di = raw.find("dto:") + 4
+    dto, _ = json.JSONDecoder().raw_decode(raw[di:].lstrip())
+    t = dto.get("title") or {}
+    em = dto.get("episodeMeta") or {}
+    total = em.get("totalEpisodeCount")
+    preview = t.get("previewProductEpisodeCount")
+    status_str = t.get("titleStatusString") or ""
+    low = status_str.casefold()
+    if any(x in low for x in ("completed", "abgeschlossen", "완결", "完結")):
+        completed = True
+    elif status_str:
+        completed = False
+    else:
+        completed = None
+    if total and preview is not None and preview >= total:
+        access = "free"
+    else:
+        # Pass-vs-Coins ist im oeffentlichen Titel-Payload nicht enthalten
+        # (kommt erst im Viewer/Login) -> nicht raten, siehe Doku.
+        access = "unknown"
+    return {
+        "episodes": total,
+        "tags": (dto.get("tag") or {}).get("tagList") or [],
+        "synopsis": t.get("synopsis"),
+        "completed": completed,
+        "access": access,
+        "origin": "original",   # Genre-Listen = Originals; Canvas separat
+        "title_status": status_str or None,
+        "free_preview": preview,
+    }
+
+
+def details_due(title_no, every, week):
+    """Rotierendes Subset: title_no % every == week % every."""
+    if every <= 1:
+        return every == 1
+    return title_no % every == week % every
+
+
 def fetch_genre(lang, genre_key, slug, sort, max_pages, delay):
     """Liefert die Titelliste eines Genres (alle Seiten)."""
     titles = []
@@ -178,6 +252,7 @@ def build_entries(raw_by_genre, lang):
                     "updated": iso_from_epoch_ms(t.get("lastEpisodeRegisterYmdt")),
                     "authors": t.get("twoAuthorNames"),
                     "likes": t.get("likeitCount"),
+                    "synopsis": t.get("synopsis"),   # Listen-API; Detail-DTO ueberschreibt
                     "sections": [],
                 }
                 entries[n] = e
@@ -282,8 +357,16 @@ def resolve_aliases(entries, alias_idx):
     return n
 
 
+STRUCTURAL_EXCLUDE = {"likes", "sections"}  # kein Delta-Rauschen
+
+
+def structural(e):
+    return {k: v for k, v in e.items() if k not in STRUCTURAL_EXCLUDE}
+
+
 def diff(entries, meta, sp):
-    """Snapshot schreiben + Delta gegen Vor-Snapshot (wie akibapass)."""
+    """Snapshot schreiben + Delta gegen Vor-Snapshot (wie akibapass).
+    "changed" vergleicht nur strukturelle Felder (ohne likes/sections)."""
     old_entries = {}
     if sp.exists():
         try:
@@ -294,13 +377,36 @@ def diff(entries, meta, sp):
     new = sorted(t for t in entries if t not in old_entries)
     removed = sorted(t for t in old_entries if t not in entries)
     changed = sorted(t for t in entries
-                     if t in old_entries and old_entries[t] != entries[t])
+                     if t in old_entries
+                     and structural(old_entries[t]) != structural(entries[t]))
     snapshot = dict(meta)
     snapshot["count"] = len(entries)
     snapshot["entries"] = entries
+    SNAP_DIR.mkdir(exist_ok=True)
     sp.write_text(
         json.dumps(snapshot, ensure_ascii=False, indent=1, sort_keys=True),
         encoding="utf-8")
+    # Snapshot-Grenze ~2 MB: synopsis/tags -> webtoon_details_{lang}.json
+    details_path = SNAP_DIR / f"webtoon_details_{meta['language']}.json"
+    raw = sp.read_text(encoding="utf-8")
+    if len(raw.encode("utf-8")) > 2_000_000:
+        details = {}
+        for nk, e in entries.items():
+            if "synopsis" in e or "tags" in e:
+                details[nk] = {k: e.pop(k) for k in ("synopsis", "tags")
+                               if k in e}
+        snapshot["has_details"] = True
+        sp.write_text(
+            json.dumps(snapshot, ensure_ascii=False, indent=1, sort_keys=True),
+            encoding="utf-8")
+        details_path.write_text(
+            json.dumps({"generated_at": meta["generated_at"],
+                         "source": "webtoons", "language": meta["language"],
+                         "entries": details},
+                        ensure_ascii=False, indent=1, sort_keys=True),
+            encoding="utf-8")
+    elif details_path.exists():
+        details_path.unlink()
     return {
         "new": {t: entries[t] for t in new},
         "removed": removed,
@@ -322,6 +428,9 @@ def main():
                     help="Sicherheitsstopp Seiten pro Genre")
     ap.add_argument("--delay", type=float, default=DELAY_S,
                     help="Pause zwischen Requests in Sekunden")
+    ap.add_argument("--details-every", type=int, default=4,
+                    help="Detail-Abruf (Titel-Seite) nur fuer title_no %% N == KW %% N; "
+                         "1 = alle Titel, 0 = aus (Default 4, rotierendes Subset)")
     args = ap.parse_args()
 
     lang = args.language
@@ -369,6 +478,43 @@ def main():
     n_alias = resolve_aliases(entries, alias_idx) if alias_idx else 0
     print(f"webtoon[{lang}]: {n_alias}/{len(entries)} Titel offline gegen "
           f"MAL/AniList-Indizes aufgeloest (mal_id/anilist_id/original_title)")
+
+    # v2: Detail-Abruf (Titel-Seite) auf rotierendem Subset
+    week = datetime.now(timezone.utc).isocalendar().week
+    n_det = n_det_err = 0
+    if args.details_every > 0:
+        for e in entries.values():
+            tno = e.get("title_no")
+            if not isinstance(tno, int) or not details_due(tno, args.details_every, week):
+                continue
+            m = re.search(r"webtoons\.com/\w+/([^/]+)/([^/]+)/list", e.get("url") or "")
+            if not m:
+                continue
+            genre_seo, group = m.group(1), m.group(2)
+            try:
+                dto = fetch_title_dto(lang, genre_seo, group, tno, args.delay)
+                e.update({k: v for k, v in dto.items() if v is not None})
+                n_det += 1
+            except Exception as ex:
+                n_det_err += 1
+            time.sleep(args.delay)
+        print(f"webtoon[{lang}]: Detail-Abruf {n_det} Titel "
+              f"(Subset 1/{args.details_every}, KW {week}), Fehler: {n_det_err}")
+
+    # v2: Slim-Index webtoon_index_{lang}.json
+    slim_fields = ("title", "title_no", "genre", "status", "mal_id",
+                   "anilist_id", "episodes", "access", "origin", "completed")
+    index = {
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "source": "webtoons",
+        "language": lang,
+        "count": len(entries),
+        "entries": {nk: {f: e[f] for f in slim_fields if f in e}
+                     for nk, e in entries.items()},
+    }
+    (SNAP_DIR / f"webtoon_index_{lang}.json").write_text(
+        json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True),
+        encoding="utf-8")
     sp = snap_path(lang)
     delta = diff(entries, meta, sp)
 

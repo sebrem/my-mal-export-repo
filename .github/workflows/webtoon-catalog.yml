@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add abo_snapshots/webtoon_catalog_*.json abo_changes.json
+          git add abo_snapshots/webtoon_*.json abo_changes.json
           if git diff --cached --quiet; then
             echo "Keine Aenderungen - kein Commit noetig"
             exit 0
@@ -59,7 +59,7 @@ jobs:
             git reset --hard FETCH_HEAD
             REPO_ROOT="${{ github.workspace }}" python scripts/webtoon_catalog.py --language de
             REPO_ROOT="${{ github.workspace }}" python scripts/webtoon_catalog.py --language en
-            git add abo_snapshots/webtoon_catalog_*.json abo_changes.json
+            git add abo_snapshots/webtoon_*.json abo_changes.json
             if git diff --cached --quiet; then
               echo "Nach Remote-Update keine Aenderung mehr - kein Push noetig"
               exit 0
