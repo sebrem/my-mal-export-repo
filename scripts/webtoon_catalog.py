@@ -55,6 +55,11 @@ v2 (01.12.2026):
 - v3: webtoon_reading.json - WEBTOON-Titel mit MAL-Status "reading"
   (mal_manga_index.json) aus beiden Sprach-Snapshots, kompaktes Format
   fuer den Release-Radar im MAL-Abgleich.
+- v5: Slim-Deltas — "new" nur mit Slim-Feldern, "changed" nur paarweise
+  Feld-Diffs (Feld muss in beiden Staenden vorhanden sein, rotations-robust
+  gegen --details-every; synopsis/tags nie im Vergleich). webtoon_changes.json
+  wird je Lauf komplett neu geschrieben (keine Akkumulation), Groessen-Warnung
+  bei > 1,5 MB nach dem Schreiben von webtoon_changes.json / abo_changes.json.
 Robustheit: Fehler pro Genre werden geloggt (Snapshot-Feld "errors"),
 Brechen den Lauf nicht ab. Bewusst reine stdlib (urllib).
 CLI: --language de|en (Default de), --sort MANA|UPDATE|LIKEIT,
@@ -417,11 +422,41 @@ def carry_over_aliases(entries, sp):
     return n
 
 
-STRUCTURAL_EXCLUDE = {"likes", "sections"}  # kein Delta-Rauschen
+# v5: Slim-Felder fuer Deltas (identisch zum Slim-Index webtoon_index_*.json).
+# synopsis/tags sind reine Detail-Payload (webtoon_details_*.json) und werden
+# NIEMALS im changed-Vergleich beruecksichtigt.
+SLIM_FIELDS = ("title", "title_no", "genre", "status", "mal_id",
+               "anilist_id", "episodes", "free_episodes", "access",
+               "origin", "completed")
 
 
-def structural(e):
-    return {k: v for k, v in e.items() if k not in STRUCTURAL_EXCLUDE}
+def slim_view(e):
+    """Nur Slim-Felder eines Entries (fehlende Felder weglassen)."""
+    return {f: e[f] for f in SLIM_FIELDS if f in e}
+
+
+def slim_field_diffs(old_e, new_e):
+    """v5: paarweise Feld-Diffs NUR ueber Slim-Felder, und nur wenn das Feld
+    in BEIDEN Staenden vorhanden ist. Felder, die wegen der rotierenden
+    Detail-Subset-Rotation (--details-every) in old ODER new fehlen, erzeugen
+    KEIN changed-Event und werden still ignoriert. Liefert {} bei Gleichstand."""
+    diffs = {}
+    for f in SLIM_FIELDS:
+        if f in old_e and f in new_e and old_e[f] != new_e[f]:
+            diffs[f] = {"old": old_e[f], "new": new_e[f]}
+    return diffs
+
+
+def check_file_size(path, label, limit=1_500_000):
+    """v5: Sicherheitsschutz — Dateigroesse nach dem Schreiben pruefen und bei
+    Ueberschreitung eine klare Warnung ausgeben, damit Wachstum frueh auffaellt."""
+    try:
+        size = path.stat().st_size
+    except OSError:
+        return
+    if size > limit:
+        print(f"WARNUNG: {label} ist {size/1_000_000:.2f} MB gross "
+              f"(> {limit/1_000_000:.1f} MB Limit) — Delta waechst unerwartet!")
 
 
 def write_reading_watch():
@@ -466,8 +501,13 @@ def write_reading_watch():
 
 
 def diff(entries, meta, sp):
-    """Snapshot schreiben + Delta gegen Vor-Snapshot (wie akibapass).
-    "changed" vergleicht nur strukturelle Felder (ohne likes/sections)."""
+    """Snapshot schreiben + SLIM-Delta gegen Vor-Snapshot.
+    v5: Delta enthaelt nur Slim-Felder (wie der Slim-Index):
+      "new":     {title: {slim-felder}}
+      "changed": {title: {feld: {"old": x, "new": y}}} — nur paarweise
+                 geaenderte Felder, nur wenn in BEIDEN Staenden vorhanden
+                 (rotations-robust gegen das Detail-Subset), ohne synopsis/tags.
+      "removed": [title, ...]"""
     old_entries = {}
     if sp.exists():
         try:
@@ -477,9 +517,13 @@ def diff(entries, meta, sp):
             old_entries = {}
     new = sorted(t for t in entries if t not in old_entries)
     removed = sorted(t for t in old_entries if t not in entries)
-    changed = sorted(t for t in entries
-                     if t in old_entries
-                     and structural(old_entries[t]) != structural(entries[t]))
+    changed = {}
+    for t in sorted(entries):
+        if t not in old_entries:
+            continue
+        fd = slim_field_diffs(old_entries[t], entries[t])
+        if fd:
+            changed[t] = fd
     snapshot = dict(meta)
     snapshot["count"] = len(entries)
     snapshot["entries"] = entries
@@ -509,10 +553,9 @@ def diff(entries, meta, sp):
     elif details_path.exists():
         details_path.unlink()
     return {
-        "new": {t: entries[t] for t in new},
+        "new": {t: slim_view(entries[t]) for t in new},
         "removed": removed,
-        "changed": {t: {"old": old_entries[t], "new": entries[t]}
-                    for t in changed},
+        "changed": changed,
     }
 
 
@@ -610,17 +653,13 @@ def main():
         print(f"webtoon[{lang}]: Detail-Abruf {n_det} Titel "
               f"(Subset 1/{args.details_every}, KW {week}), Fehler: {n_det_err}")
 
-    # v2: Slim-Index webtoon_index_{lang}.json
-    slim_fields = ("title", "title_no", "genre", "status", "mal_id",
-                   "anilist_id", "episodes", "free_episodes", "access",
-                   "origin", "completed")
+    # v2: Slim-Index webtoon_index_{lang}.json (Felder identisch zum Delta, v5)
     index = {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "webtoons",
         "language": lang,
         "count": len(entries),
-        "entries": {nk: {f: e[f] for f in slim_fields if f in e}
-                     for nk, e in entries.items()},
+        "entries": {nk: slim_view(e) for nk, e in entries.items()},
     }
     (SNAP_DIR / f"webtoon_index_{lang}.json").write_text(
         json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True),
@@ -639,23 +678,23 @@ def main():
             changes = json.loads(CHANGES_PATH.read_text(encoding="utf-8"))
         except Exception:
             changes = {}
-    changes[f"webtoon_{lang}"] = delta
+    changes[f"webtoon_{lang}"] = delta   # v5: Slim-Delta (gleich wie unten)
     CHANGES_PATH.write_text(
         json.dumps(changes, ensure_ascii=False, indent=1),
         encoding="utf-8")
+    check_file_size(CHANGES_PATH, "abo_changes.json")
 
-    # v4: schlankes Webtoon-Delta separat (abo_changes.json wird zu gross)
+    # v5: schlankes Webtoon-Delta separat — wird je Lauf KOMPLETT NEU
+    # geschrieben (kein Update auf den alten Stand, keine Akkumulation).
+    # Keys: webtoon_de / webtoon_en — nach einem vollen de+en-Lauf sind beide
+    # mit Slim-Deltas gefuellt.
     slim_changes_path = SNAP_DIR / "webtoon_changes.json"
-    slim_changes = {"generated_at": meta["generated_at"], "source": "webtoons"}
-    if slim_changes_path.exists():
-        try:
-            slim_changes.update(json.loads(slim_changes_path.read_text(encoding="utf-8")))
-        except Exception:
-            pass
-    slim_changes[f"webtoon_{lang}"] = delta
+    slim_changes = {"generated_at": meta["generated_at"], "source": "webtoons",
+                    f"webtoon_{lang}": delta}
     slim_changes_path.write_text(
         json.dumps(slim_changes, ensure_ascii=False, indent=1),
         encoding="utf-8")
+    check_file_size(slim_changes_path, "abo_snapshots/webtoon_changes.json")
 
     print(f"WEBTOON-Katalog ({lang}, sort={args.sort}): {len(entries)} Titel "
           f"aus {len(raw_by_genre)} Genres; neu: {len(delta['new'])}, "
