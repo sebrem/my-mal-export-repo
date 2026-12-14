@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-12-07T16:25:27Z",
- "count_records": 3029,
- "count_unmapped": 145,
+ "generated_at_utc": "2026-12-14T21:43:48Z",
+ "count_records": 3093,
+ "count_unmapped": 171,
  "sources": [
   "mal_manga.json",
   "mal_anime.json",
@@ -916,8 +916,8 @@
   {
    "mal_id": 249,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 249,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -925,9 +925,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "InuYasha",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Inuyasha",
+   "title_english": "InuYasha",
+   "title_native": "犬夜叉",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "InuYasha",
@@ -935,11 +935,19 @@
    "mal_synonyms": [
     "Inu Yasha"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Inu Yasha",
+    "이누야샤",
+    "אינויאשה",
+    "อินุยาฉะ เทพอสูรจิ้งจอกเงิน"
+   ],
+   "note": null,
    "keys": [
     "inu yasha",
     "inuyasha",
+    "אינויאשה",
+    "อ นยาฉะ เทพอสรจ งจอกเง น",
+    "이누야샤",
     "犬夜叉"
    ]
   },
@@ -1451,8 +1459,8 @@
   {
    "mal_id": 450,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 450,
+   "format": "MOVIE",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -1460,9 +1468,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "InuYasha Movie 2: Kagami no Naka no Mugenjou",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Inuyasha: Kagami no Naka no Mugenjo",
+   "title_english": "InuYasha the Movie 2: The Castle Beyond the Looking Glass",
+   "title_native": "犬夜叉 鏡の中の夢幻城",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "InuYasha the Movie 2: The Castle Beyond the Looking Glass",
@@ -1470,10 +1478,16 @@
    "mal_synonyms": [
     "Inu Yasha: Kagami no Naka no Mugenjou"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Inuyasha: El Castillo de Sueños en el Interior del Espejo",
+    "InuYasha - Das Traumschloss im Inneren der Spiegel"
+   ],
+   "note": null,
    "keys": [
     "inu yasha kagami no naka no mugenjou",
+    "inuyasha das traumschloss im inneren der spiegel",
+    "inuyasha el castillo de suenos en el interior del espejo",
+    "inuyasha kagami no naka no mugenjo",
     "inuyasha movie 2 kagami no naka no mugenjou",
     "inuyasha the movie 2 the castle beyond the looking glass",
     "犬夜叉 鏡の中の夢幻城"
@@ -1482,8 +1496,8 @@
   {
    "mal_id": 452,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 452,
+   "format": "MOVIE",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -1491,9 +1505,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "InuYasha Movie 1: Toki wo Koeru Omoi",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Inuyasha: Toki wo Koeru Omoi",
+   "title_english": "InuYasha the Movie: Affections Touching Across Time",
+   "title_native": "犬夜叉 時代を越える想い",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "InuYasha the Movie: Affections Touching Across Time",
@@ -1502,13 +1516,20 @@
     "Inu Yasha: Toki wo Koeru Omoi",
     "InuYasha: Love That Transcends Time"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "InuYasha: Love That Transcends Time",
+    "Inuyasha: La Batalla a traves del Tiempo",
+    "InuYasha - Gefühle, die die Zeit überwinden"
+   ],
+   "note": null,
    "keys": [
     "inu yasha toki wo koeru omoi",
+    "inuyasha gefuhle die die zeit uberwinden",
+    "inuyasha la batalla a traves del tiempo",
     "inuyasha love that transcends time",
     "inuyasha movie 1 toki wo koeru omoi",
     "inuyasha the movie affections touching across time",
+    "inuyasha toki wo koeru omoi",
     "犬夜叉 時代を越える想い"
    ]
   },
@@ -3960,6 +3981,38 @@
    ]
   },
   {
+   "mal_id": 3001,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Moyashimon",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "もやしもん",
+   "mal_synonyms": [
+    "Moyasimon",
+    "Tales of Agriculture"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "moyashimon",
+    "moyasimon",
+    "tales of agriculture",
+    "もやしもん"
+   ]
+  },
+  {
    "mal_id": 3024,
    "medium": "anime",
    "anilist_id": 3024,
@@ -4092,6 +4145,40 @@
     "the goddess is a middle school student",
     "かみちゅ",
     "かみちゅ ova"
+   ]
+  },
+  {
+   "mal_id": 3618,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Moyashimon: Kin Gekijou Deluxe",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "もやしもん　菌劇場デラックス",
+   "mal_synonyms": [
+    "Moyashimon: Microbe Theatre Deluxe",
+    "Moyasimon",
+    "Tales of Agriculture"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "moyashimon kin gekijou deluxe",
+    "moyashimon microbe theatre deluxe",
+    "moyasimon",
+    "tales of agriculture",
+    "もやしもん 菌劇場テラックス"
    ]
   },
   {
@@ -5348,8 +5435,8 @@
   {
    "mal_id": 6811,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 6811,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -5357,9 +5444,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "InuYasha: Kanketsu-hen",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Inuyasha: Kanketsu-hen",
+   "title_english": "InuYasha: The Final Act",
+   "title_native": "犬夜叉 完結編",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "InuYasha: The Final Act",
@@ -5367,12 +5454,18 @@
    "mal_synonyms": [
     "Inu Yasha: Kanketsu-hen"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Inu Yasha: Kanketsu-hen",
+    "이누야샤 완결편",
+    "Inuyasha: El acto final"
+   ],
+   "note": null,
    "keys": [
     "inu yasha kanketsu hen",
+    "inuyasha el acto final",
     "inuyasha kanketsu hen",
     "inuyasha the final act",
+    "이누야샤 완결편",
     "犬夜叉 完結編"
    ]
   },
@@ -5662,6 +5755,37 @@
     "gosick",
     "gosick コシック",
     "コシック"
+   ]
+  },
+  {
+   "mal_id": 8426,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Hourou Musuko",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Wandering Son",
+   "mal_title_ja": "放浪息子",
+   "mal_synonyms": [
+    "The Transient Son"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "hourou musuko",
+    "the transient son",
+    "wandering son",
+    "放浪息子"
    ]
   },
   {
@@ -6013,6 +6137,36 @@
     "hanasaku iroha blossoms for tomorrow",
     "花咲くいろは",
     "花开伊吕波"
+   ]
+  },
+  {
+   "mal_id": 9290,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Moyashimon CGI Anime",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "もやしもん",
+   "mal_synonyms": [
+    "Tales of Agriculture CGI Anime"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "moyashimon cgi anime",
+    "tales of agriculture cgi anime",
+    "もやしもん"
    ]
   },
   {
@@ -6857,6 +7011,41 @@
    ]
   },
   {
+   "mal_id": 10935,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Hourou Musuko Specials",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Wandering Son Specials",
+   "mal_title_ja": "放浪息子",
+   "mal_synonyms": [
+    "Hourou Musuko Episode 10",
+    "Hourou Musuko Episode 11",
+    "The Transient Son Specials"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "hourou musuko episode 10",
+    "hourou musuko episode 11",
+    "hourou musuko specials",
+    "the transient son specials",
+    "wandering son specials",
+    "放浪息子"
+   ]
+  },
+  {
    "mal_id": 11113,
    "medium": "anime",
    "anilist_id": 11113,
@@ -7361,6 +7550,38 @@
    "keys": [
     "one off",
     "わんおふ one off"
+   ]
+  },
+  {
+   "mal_id": 13409,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Moyashimon Returns",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "もやしもん リターンズ",
+   "mal_synonyms": [
+    "Moyashimon Returns: Tales of Agriculture",
+    "Moyasimon Returns"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "moyashimon returns",
+    "moyashimon returns tales of agriculture",
+    "moyasimon returns",
+    "もやしもん リターンス"
    ]
   },
   {
@@ -16014,6 +16235,32 @@
    ]
   },
   {
+   "mal_id": 35639,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Just Because!",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Just Because!",
+   "mal_title_ja": "Just Because!",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "just because"
+   ]
+  },
+  {
    "mal_id": 35672,
    "medium": "anime",
    "anilist_id": 98866,
@@ -18989,7 +19236,7 @@
    "finish_date": "2026-11-29",
    "title_mal": "Yuru Camp△ Season 2",
    "title_romaji": "Yuru Camp△ SEASON 2",
-   "title_english": "LAID-BACK CAMP SEASON2",
+   "title_english": "Laid-Back Camp Season 2",
    "title_native": "ゆるキャン△ SEASON２",
    "title_german": [],
    "de_sources": [],
@@ -19011,7 +19258,6 @@
    "note": null,
    "keys": [
     "laid back camp season 2",
-    "laid back camp season2",
     "yuru camp 2nd season",
     "yuru camp season 2",
     "yurucamp",
@@ -20596,9 +20842,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Bokutachi wa Benkyou ga Dekinai: Nagisa ni Usemono Arite Senjin wa Enzen to [X] Suru",
-   "title_romaji": "Bokutachi wa Benkyou ga Dekinai OVAs",
-   "title_english": "We Never Learn OVAs",
-   "title_native": "ぼくたちは勉強ができない OVAs",
+   "title_romaji": "Bokutachi wa Benkyou ga Dekinai OVA",
+   "title_english": "We Never Learn OVA",
+   "title_native": "ぼくたちは勉強ができない OVA",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "We Never Learn: BOKUBEN - The Predecessor [X] with Elegance with the Missing Item on the Beach",
@@ -20621,13 +20867,12 @@
     "bokuben ova",
     "bokutachi wa benkyou ga dekinai nagisa ni usemono arite senjin wa enzen to x suru",
     "bokutachi wa benkyou ga dekinai ova",
-    "bokutachi wa benkyou ga dekinai ovas",
     "chapel no kane wa x wo shukufuku suru",
     "nagisa ni usemono arite senjin wa enzen to x suru",
     "we never learn bokuben the predecessor x with elegance with the missing item on the beach",
-    "we never learn ovas",
+    "we never learn ova",
     "เร องน ต าราไมม สอน ova",
-    "ほくたちは勉強かてきない ovas",
+    "ほくたちは勉強かてきない ova",
     "ほくたちは勉強かてきない 渚に失せものありて先人は艶然と x する",
     "チャヘルの鐘は x を祝福する",
     "渚に失せものありて先人は艶然と x する"
@@ -21178,6 +21423,37 @@
    ]
   },
   {
+   "mal_id": 40513,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Nami yo Kiitekure",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Wave, Listen to Me!",
+   "mal_title_ja": "波よ聞いてくれ",
+   "mal_synonyms": [
+    "Nami yo Kiite Kure"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "nami yo kiite kure",
+    "nami yo kiitekure",
+    "wave listen to me",
+    "波よ聞いてくれ"
+   ]
+  },
+  {
    "mal_id": 40530,
    "medium": "anime",
    "anilist_id": 112443,
@@ -21592,6 +21868,37 @@
     "หนอนหน งส อย ดอ านาจ ภาค 2",
     "本好きの下剋上 司書になるためには手段を選んていられません 第2期",
     "爱书的下克上 为了成为图书管理员不择手段 2"
+   ]
+  },
+  {
+   "mal_id": 40834,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Ousama Ranking",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Ranking of Kings",
+   "mal_title_ja": "王様ランキング",
+   "mal_synonyms": [
+    "King Ranking"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "king ranking",
+    "ousama ranking",
+    "ranking of kings",
+    "王様ランキンク"
    ]
   },
   {
@@ -22488,8 +22795,8 @@
   {
    "mal_id": 41911,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 118399,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -22497,19 +22804,24 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Hanyou no Yashahime: Sengoku Otogizoushi",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Hanyou no Yashahime",
+   "title_english": "Yashahime: Princess Half-Demon",
+   "title_native": "半妖の夜叉姫",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Yashahime: Princess Half-Demon",
    "mal_title_ja": "半妖の夜叉姫 -戦国御伽草子-",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "ยาฉะฮิเมะ: เจ้าหญิงครึ่งอสูร"
+   ],
+   "note": null,
    "keys": [
+    "hanyou no yashahime",
     "hanyou no yashahime sengoku otogizoushi",
     "yashahime princess half demon",
+    "ยาฉะฮ เมะ เจาหญ งคร งอสร",
+    "半妖の夜叉姫",
     "半妖の夜叉姫 戦国御伽草子"
    ]
   },
@@ -22927,6 +23239,36 @@
     "princess connect re dive season 2",
     "ปร นเซส คอนเนค ร ไดฟ ภาค 2",
     "フリンセスコネクト re dive season 2"
+   ]
+  },
+  {
+   "mal_id": 42726,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Moyashimon Returns: Kin Gekijou Shutchou-ban",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "もやしもん リターンズ『菌劇場 しゅっちょうばん』",
+   "mal_synonyms": [
+    "Moyashimon Returns Specials"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "moyashimon returns kin gekijou shutchou ban",
+    "moyashimon returns specials",
+    "もやしもん リターンス 菌劇場 しゅっちょうはん"
    ]
   },
   {
@@ -23832,6 +24174,33 @@
    ]
   },
   {
+   "mal_id": 46352,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Blue Period",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Blue Period",
+   "mal_title_ja": "ブルーピリオド",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "blue period",
+    "フルーヒリオト"
+   ]
+  },
+  {
    "mal_id": 46422,
    "medium": "anime",
    "anilist_id": 128715,
@@ -24603,8 +24972,8 @@
   {
    "mal_id": 48505,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 131264,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -24612,9 +24981,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Hanyou no Yashahime: Sengoku Otogizoushi - Ni no Shou",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Hanyou no Yashahime: Ni no Shou",
+   "title_english": "Yashahime: Princess Half-Demon - The Second Act",
+   "title_native": "半妖の夜叉姫 弐の章",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Yashahime: Princess Half-Demon: The Second Act",
@@ -24622,12 +24991,17 @@
    "mal_synonyms": [
     "Hanyou no Yashahime: Sengoku Otogizoushi 2nd Season"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "ยาฉะฮิเมะ: เจ้าหญิงครึ่งอสูร ภาค 2"
+   ],
+   "note": null,
    "keys": [
+    "hanyou no yashahime ni no shou",
     "hanyou no yashahime sengoku otogizoushi 2nd season",
     "hanyou no yashahime sengoku otogizoushi ni no shou",
     "yashahime princess half demon the second act",
+    "ยาฉะฮ เมะ เจาหญ งคร งอสร ภาค 2",
+    "半妖の夜叉姫 弐の章",
     "半妖の夜叉姫 戦国御伽草子 弐の章"
    ]
   },
@@ -28039,11 +28413,14 @@
    "mal_title_en": "The Iceblade Sorcerer Shall Rule the World",
    "mal_title_ja": "冰剣の魔術師が世界を統べる",
    "mal_synonyms": [],
-   "synonyms": [],
+   "synonyms": [
+    "เรย์ไวท์ จอมเวทดาบเหมันต์ เด็กหนุ่มจอมเวทผู้แข็งแกร่งที่สุดในโลกได้เข้าร่ำเรียนในโรงเรียนเวทมนตร์"
+   ],
    "note": null,
    "keys": [
     "hyouken no majutsushi ga sekai wo suberu",
     "the iceblade sorcerer shall rule the world",
+    "เรย ไวท จอมเวทดาบเหม นต เด กหนมจอมเวทผแข งแกรงท สดในโลกไดเขาร าเร ยนในโรงเร ยนเวทมนตร",
     "冰剣の魔術師か世界を統へる"
    ]
   },
@@ -28383,13 +28760,15 @@
     "我推的孩子",
     "【최애의 아이】",
     "Đứa Con Của Thần Tượng",
-    "[OSHI NO KO]"
+    "[OSHI NO KO]",
+    "[MOJA GWIAZDA]"
    ],
    "note": null,
    "keys": [
     "anak idola",
     "favorite girl",
     "mein star",
+    "moja gwiazda",
     "my idol s child",
     "my star",
     "oshi no ko",
@@ -29102,6 +29481,37 @@
    ]
   },
   {
+   "mal_id": 52657,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Ousama Ranking: Yuuki no Takarabako",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Ranking of Kings: The Treasure Chest of Courage",
+   "mal_title_ja": "王様ランキング 勇気の宝箱",
+   "mal_synonyms": [
+    "Ranking of Kings: Treasure Chest of Courage"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "ousama ranking yuuki no takarabako",
+    "ranking of kings the treasure chest of courage",
+    "ranking of kings treasure chest of courage",
+    "王様ランキンク 勇気の宝箱"
+   ]
+  },
+  {
    "mal_id": 52701,
    "medium": "anime",
    "anilist_id": 153518,
@@ -29205,8 +29615,8 @@
   {
    "mal_id": 52736,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 153629,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -29214,9 +29624,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Tensei Oujo to Tensai Reijou no Mahou Kakumei",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Tensei Oujo to Tensai Reijou no Mahou Kakumei",
+   "title_english": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
+   "title_native": "転生王女と天才令嬢の魔法革命",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
@@ -29225,14 +29635,29 @@
     "Tenten Kakumei",
     "MagiRevo"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "MagiRevo",
+    "転天",
+    "TenTen",
+    "轉生公主與天才千金的魔法革命",
+    "Revolusi Sihir Sang Putri Reinkarnasi dan Tuan Putri Genius",
+    "การปฏิวัติเวทมนตร์ขององค์หญิงเกิดใหม่กับยัยคุณหนูยอดอัจฉริยะ",
+    "TenTen Kakumei",
+    "Магическая революция перерождённой принцессы и гениальной дочери благородного дома"
+   ],
+   "note": null,
    "keys": [
     "magirevo",
+    "revolusi sihir sang putri reinkarnasi dan tuan putri genius",
     "tensei oujo to tensai reijou no mahou kakumei",
+    "tenten",
     "tenten kakumei",
     "the magical revolution of the reincarnated princess and the genius young lady",
-    "転生王女と天才令嬢の魔法革命"
+    "магическая революция перерожденнои принцессы и гениальнои дочери благородного дома",
+    "การปฏ ว ต เวทมนตร ขององค หญ งเก ดใหมก บย ยคณหนยอดอ จฉร ยะ",
+    "転天",
+    "転生王女と天才令嬢の魔法革命",
+    "轉生公主與天才千金的魔法革命"
    ]
   },
   {
@@ -30029,6 +30454,34 @@
     "моя невысокая коллега",
     "รนพ ต วนอยดทาจะตกหลมร ก",
     "うちの会社の小さい先輩の話"
+   ]
+  },
+  {
+   "mal_id": 53393,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Tengoku Daimakyou",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Heavenly Delusion",
+   "mal_title_ja": "天国大魔境",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "heavenly delusion",
+    "tengoku daimakyou",
+    "天国大魔境"
    ]
   },
   {
@@ -31612,8 +32065,8 @@
   {
    "mal_id": 54632,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 162144,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -31621,9 +32074,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Gekai Elise",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Gekai Elise",
+   "title_english": "Doctor Elise: The Royal Lady with the Lamp",
+   "title_native": "外科医エリーゼ",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Doctor Elise: The Royal Lady with the Lamp",
@@ -31634,14 +32087,24 @@
     "Surgeon Elise",
     "Doctor Elise: Queen with a Scalpel"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Surgeon Elise",
+    " Oegwauisa Elise",
+    "외과의사 엘리제",
+    "เอลิเซ่ แพทย์หญิงทะลุมิติ",
+    "L'Impérieux Destin du Dr. Elise",
+    "Доктор Элизе: леди со скальпелем"
+   ],
+   "note": null,
    "keys": [
     "doctor elise queen with a scalpel",
     "doctor elise the royal lady with the lamp",
     "gekai elise",
+    "l imperieux destin du dr elise",
     "oegwauisa elise",
     "surgeon elise",
+    "доктор элизе леди со скальпелем",
+    "เอล เซ แพทย หญ งทะลม ต",
     "외과의사 엘리제",
     "外科医エリーセ"
    ]
@@ -32575,7 +33038,8 @@
     "Reincarnated as an Aristocrat with an Appraisal Skill"
    ],
    "synonyms": [
-    "KanteiSkill"
+    "KanteiSkill",
+    "เกิดใหม่เป็นขุนนางขึ้นเป็นใหญ่ด้วยสกิลประเมิน"
    ],
    "note": null,
    "keys": [
@@ -32583,6 +33047,7 @@
     "kanteiskill",
     "reincarnated as an aristocrat with an appraisal skill",
     "tensei kizoku kantei skill de nariagaru",
+    "เก ดใหมเป นขนนางข นเป นใหญดวยสก ลประเม น",
     "転生貴族 鑑定スキルて成り上かる"
    ]
   },
@@ -34649,8 +35114,8 @@
   {
    "mal_id": 57099,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 170891,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -34658,18 +35123,21 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Na Nare Hana Nare",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Na-Nare Hana-Nare",
+   "title_english": "Narenare -Cheer for you!-",
+   "title_native": "菜なれ花なれ",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Narenare -Cheer for You!-",
    "mal_title_ja": "菜なれ花なれ",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Narenare"
+   ],
+   "note": null,
    "keys": [
     "na nare hana nare",
+    "narenare",
     "narenare cheer for you",
     "菜なれ花なれ"
    ]
@@ -35194,7 +35662,8 @@
    "synonyms": [
     "Gwihwanjaui Mabeobeun",
     "Teukbyeolhaeya Hamnida",
-    "귀환자의 마법은 특별해야 합니다"
+    "귀환자의 마법은 특별해야 합니다",
+    "พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2"
    ],
    "note": null,
    "keys": [
@@ -35203,6 +35672,7 @@
     "gwihwanjaui mabeobeun",
     "kikansha no mahou wa tokubetsu desu 2nd season",
     "teukbyeolhaeya hamnida",
+    "พล งข นเทพของจอมเวทจต ใหม ซ ซ น 2",
     "귀환자의 마법은 특별해야 합니다",
     "帰還者の魔法は特別てす 2期",
     "帰還者の魔法は特別てす 第2期"
@@ -35288,29 +35758,36 @@
   {
    "mal_id": 57647,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
-   "status": "plan_to_watch",
-   "score": 0,
+   "anilist_id": 172420,
+   "format": "MOVIE",
+   "status": "completed",
+   "score": 9,
    "volumes_read": null,
    "chapters_read": null,
-   "start_date": null,
-   "finish_date": null,
+   "start_date": "2026-12-12",
+   "finish_date": "2026-12-12",
    "title_mal": "Uma Musume: Pretty Derby - Shin Jidai no Tobira",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Uma Musume: Pretty Derby - Shin Jidai no Tobira",
+   "title_english": "Umamusume: Pretty Derby - Beginning of a New Era",
+   "title_native": "ウマ娘 プリティーダービー 新時代の扉",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Umamusume: Pretty Derby - Beginning of a New Era",
    "mal_title_ja": "ウマ娘 プリティーダービー 新時代の扉",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Uma Musume: Pretty Derby Movie",
+    "劇場版 ウマ娘 プリティーダービー",
+    "ウマ娘 プリティーダービー BEGINNING OF A NEW ERA"
+   ],
+   "note": null,
    "keys": [
+    "uma musume pretty derby movie",
     "uma musume pretty derby shin jidai no tobira",
     "umamusume pretty derby beginning of a new era",
-    "ウマ娘 フリティーターヒー 新時代の扉"
+    "ウマ娘 フリティーターヒー beginning of a new era",
+    "ウマ娘 フリティーターヒー 新時代の扉",
+    "劇場版 ウマ娘 フリティーターヒー"
    ]
   },
   {
@@ -36501,7 +36978,8 @@
     "Монолог фармацевта 2",
     "Les Carnets de l'apothicaire Saison 2",
     "Los diarios de la boticaria temporada 2",
-    "Dược sư tự sự"
+    "Dược sư tự sự",
+    "สืบคดีปริศนา หมอยาตำรับโคมแดง ซีซั่น 2"
    ],
    "note": null,
    "keys": [
@@ -36515,6 +36993,7 @@
     "the apothecary diaries season 2",
     "the pharmacist s monologue",
     "монолог фармацевта 2",
+    "ส บคด ปร ศนา หมอยาต าร บโคมแดง ซ ซ น 2",
     "薬屋のひとりこと 第2期"
    ]
   },
@@ -36544,7 +37023,8 @@
     "佐々木とピーちゃん 第２期",
     "Sasaki to Pii-chan 2nd Season",
     "ささピー 2",
-    "SasaPii 2"
+    "SasaPii 2",
+    "ซาซากิกับพีจัง ซีซั่น 2"
    ],
    "note": null,
    "keys": [
@@ -36553,6 +37033,7 @@
     "sasaki to pii chan 2nd season",
     "sasaki to pii chan season 2",
     "sasapii 2",
+    "ซาซาก ก บพ จ ง ซ ซ น 2",
     "ささヒー 2",
     "佐々木とヒーちゃん season2",
     "佐々木とヒーちゃん シースン2",
@@ -37603,7 +38084,8 @@
     "Reincarnated as an Aristocrat with an Appraisal Skill Season 2"
    ],
    "synonyms": [
-    "KanteiSkill 2"
+    "KanteiSkill 2",
+    "เกิดใหม่เป็นขุนนางขึ้นเป็นใหญ่ด้วยสกิลประเมิน ซีซัน 2"
    ],
    "note": null,
    "keys": [
@@ -37611,6 +38093,7 @@
     "kanteiskill 2",
     "reincarnated as an aristocrat with an appraisal skill season 2",
     "tensei kizoku kantei skill de nariagaru 2nd season",
+    "เก ดใหมเป นขนนางข นเป นใหญดวยสก ลประเม น ซ ซ น 2",
     "転生貴族 鑑定スキルて成り上かる 第2期"
    ]
   },
@@ -39259,7 +39742,8 @@
    "synonyms": [
     "A History of the Romelia",
     "ロメリア戦記",
-    "Romelia Senki"
+    "Romelia Senki",
+    "บันทึกสงครามโรเมเลีย"
    ],
    "note": null,
    "keys": [
@@ -39269,6 +39753,7 @@
     "romelia senki maou wo taoshita ato mo jinrui yabasou dakara guntai soshiki shita",
     "romelia senki maou wo taoshita nochi mo jinrui yabasou dakara guntai soshiki shita",
     "romelia war chronicle",
+    "บ นท กสงครามโรเมเล ย",
     "ロメリア戦記",
     "ロメリア戦記 魔王を倒した後も人類やはそうたから軍隊組織した"
    ]
@@ -39656,7 +40141,8 @@
     "The Holy Wound Became a Villain Vengeance from a Saint Full of Wounds"
    ],
    "synonyms": [
-    "With Vengeance, Sincerely, Your Broken Saintess, The Holy Wound Became a Villain Vengeance from a Saint Full of Wounds"
+    "With Vengeance, Sincerely, Your Broken Saintess, The Holy Wound Became a Villain Vengeance from a Saint Full of Wounds",
+    "เมื่อนักบุญกลายเป็นนางร้าย"
    ],
    "note": null,
    "keys": [
@@ -39664,6 +40150,7 @@
     "the holy wound became a villain vengeance from a saint full of wounds",
     "with vengeance sincerely your broken saintess",
     "with vengeance sincerely your broken saintess the holy wound became a villain vengeance from a saint full of wounds",
+    "เม อน กบญกลายเป นนางราย",
     "傷たらけ聖女より報復をこめて"
    ]
   },
@@ -41296,12 +41783,12 @@
    "medium": "anime",
    "anilist_id": 185756,
    "format": "TV",
-   "status": "watching",
+   "status": "completed",
    "score": 8,
    "volumes_read": null,
    "chapters_read": null,
    "start_date": "2026-09-28",
-   "finish_date": null,
+   "finish_date": "2026-12-14",
    "title_mal": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
    "title_romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
    "title_english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
@@ -41314,7 +41801,8 @@
     "Reincarnated as an Aristocrat with an Appraisal Skill Season 3"
    ],
    "synonyms": [
-    "KanteiSkill 3"
+    "KanteiSkill 3",
+    "เกิดใหม่เป็นขุนนางขึ้นเป็นใหญ่ด้วยสกิลประเมิน ซีซัน 3"
    ],
    "note": null,
    "keys": [
@@ -41322,6 +41810,7 @@
     "kanteiskill 3",
     "reincarnated as an aristocrat with an appraisal skill season 3",
     "tensei kizoku kantei skill de nariagaru 3rd season",
+    "เก ดใหมเป นขนนางข นเป นใหญดวยสก ลประเม น ซ ซ น 3",
     "転生貴族 鑑定スキルて成り上かる 第3期"
    ]
   },
@@ -41580,7 +42069,7 @@
    "finish_date": null,
    "title_mal": "Fushigi no Kuni de Alice to: Dive in Wonderland",
    "title_romaji": "Fushigi ‌no ‌Kuni ‌de ‌Alice to: Dive ‌in ‌Wonderland",
-   "title_english": null,
+   "title_english": "Dive in Wonderland",
    "title_native": "不思議の国でアリスと -Dive in Wonderland-",
    "title_german": [],
    "de_sources": [],
@@ -41591,15 +42080,14 @@
    ],
    "synonyms": [
     "Alicja w Krainie Czarów: Dive in Wonderland",
-    "Alice au pays des merveilles : Dive in Wonderland",
-    "Alicja w Krainie Czarów: Skok w nieznane"
+    "Alice au pays des merveilles : Dive in Wonderland"
    ],
    "note": null,
    "keys": [
     "alice au pays des merveilles dive in wonderland",
     "alice in wonderland dive in wonderland",
     "alicja w krainie czarow dive in wonderland",
-    "alicja w krainie czarow skok w nieznane",
+    "dive in wonderland",
     "fushigi no kuni de alice to dive in wonderland",
     "不思議の国てアリスと dive in wonderland"
    ]
@@ -41776,7 +42264,8 @@
    ],
    "synonyms": [
     "Saikyosoubi",
-    "めざめざ"
+    "めざめざ",
+    "ตื่นมาพร้อมอุปกรณ์ขั้นเทพกับยานอวกาศรอบนี้ พี่ขอเป็นทหารรับจ้างเสรี หาที่ซื้อบ้านเดี่ยวสักหลัง"
    ],
    "note": null,
    "keys": [
@@ -41785,6 +42274,7 @@
     "mezameza",
     "reborn as a space mercenary i woke up piloting the strongest starship",
     "saikyosoubi",
+    "ต นมาพรอมอปกรณ ข นเทพก บยานอวกาศรอบน พ ขอเป นทหารร บจางเสร หาท ซ อบานเด ยวส กหล ง",
     "めさめさ",
     "目覚めたら最強装備と宇宙船持ちたったのて 一戸建て目指して傭兵として自由に生きたい"
    ]
@@ -41954,7 +42444,8 @@
    "mal_title_en": "The Kept Man of the Princess Knight",
    "mal_title_ja": "姫騎士様のヒモ",
    "mal_synonyms": [
-    "He Is a Kept Man for Princess Knight."
+    "He Is a Kept Man for Princess Knight.",
+    "Himehimo"
    ],
    "synonyms": [
     "The Kept Man of the Princess Knight"
@@ -41962,6 +42453,7 @@
    "note": null,
    "keys": [
     "he is a kept man for princess knight",
+    "himehimo",
     "himekishi sama no himo",
     "the kept man of the princess knight",
     "姫騎士様のヒモ"
@@ -42284,7 +42776,8 @@
    ],
    "synonyms": [
     "大聖女",
-    "Daiseijo"
+    "Daiseijo",
+    "สตรีศักดิ์สิทธิ์เกิดใหม่ แต่ไม่ขอบอกใครนะคะ"
    ],
    "note": null,
    "keys": [
@@ -42294,6 +42787,7 @@
     "tensei shita dai seijo wa seijo de aru koto wo hita kakusu",
     "tensei shita daiseijo wa seijo de aru koto wo hitakakusu",
     "the reincarnated great saint hides that she s a saint",
+    "สตร ศ กด ส ทธ เก ดใหม แตไมขอบอกใครนะคะ",
     "大聖女",
     "転生した大聖女は 聖女てあることをひた隠す"
    ]
@@ -44271,7 +44765,8 @@
     "Die Tagebücher der Apothekerin Season 3",
     "Diários de uma Apotecária 3ª Temporada",
     "Монолог фармацевта 3",
-    "Los diarios de la boticaria temporada 3"
+    "Los diarios de la boticaria temporada 3",
+    "สืบคดีปริศนา หมอยาตำรับโคมแดง ซีซั่น 3"
    ],
    "note": null,
    "keys": [
@@ -44284,6 +44779,7 @@
     "the apothecary diaries season 3",
     "the pharmacist s monologue",
     "монолог фармацевта 3",
+    "ส บคด ปร ศนา หมอยาต าร บโคมแดง ซ ซ น 3",
     "薬屋のひとりこと 第3期"
    ]
   },
@@ -44956,8 +45452,8 @@
   {
    "mal_id": 62187,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 197022,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -44965,9 +45461,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi",
-   "title_romaji": null,
+   "title_romaji": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister Kurashii",
    "title_english": null,
-   "title_native": null,
+   "title_native": "悪役令嬢の追放後！ 教会改革ごはんで悠々シスター暮らし",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "I Was Exiled as a Villainess!",
@@ -44975,10 +45471,14 @@
    "mal_synonyms": [
     "The Banished Villainess! Living the Leisurely Life of a Nun Making Revolutionary Church Food"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "The Banished Villainess! Living the Leisurely Life of a Nun Making Revolutionary Church Food",
+    "I Was Exiled as a Villainess!"
+   ],
+   "note": null,
    "keys": [
     "akuyaku reijou no tsuihougo kyoukai kaikaku gohan de yuuyuu sister gurashi",
+    "akuyaku reijou no tsuihougo kyoukai kaikaku gohan de yuuyuu sister kurashii",
     "i was exiled as a villainess",
     "the banished villainess living the leisurely life of a nun making revolutionary church food",
     "悪役令嬢の追放後 教会改革こはんて悠々シスター暮らし"
@@ -45473,7 +45973,8 @@
    "synonyms": [
     "Chiramune",
     "チラムネ",
-    "Chitose Is in the Ramune Bottle Part 2"
+    "Chitose Is in the Ramune Bottle Part 2",
+    "ชีวิตรสโซดาของจิโตเสะคุง 2"
    ],
    "note": null,
    "keys": [
@@ -45483,6 +45984,7 @@
     "chitose kun is inside a ramune bottle",
     "chitose kun wa ramune bin no naka part 2",
     "ramune no bin ni shizunda biidama no tsuki",
+    "ช ว ตรสโซดาของจ โตเสะคง 2",
     "チラムネ",
     "千歳くんはラムネ瓶のなか 2クール",
     "千歳くんはラムネ瓶のなか 第2クール"
@@ -45521,6 +46023,34 @@
     "2200 the island for cats japan",
     "2200年ねこの国ニッホン",
     "japan the land of cats in the year 2200"
+   ]
+  },
+  {
+   "mal_id": 62503,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Fuun kara no Saikyou Otoko",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "The Strongest Man, Born from Misfortune",
+   "mal_title_ja": "不運からの最強男",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "fuun kara no saikyou otoko",
+    "the strongest man born from misfortune",
+    "不運からの最強男"
    ]
   },
   {
@@ -46044,13 +46574,15 @@
     "Tetsuryo! Meet with Railroad Girls"
    ],
    "synonyms": [
-    "TETSURYO! meet with Tetsudou Musume"
+    "TETSURYO! meet with Tetsudou Musume",
+    "เท็ตสึเรียว! พบกับเท็ตสึโด มุสุเมะ"
    ],
    "note": null,
    "keys": [
     "tetsuryo meet with railroad girls",
     "tetsuryo meet with tetsudou musume",
     "tetsuryou meet with tetsudou musume",
+    "เท ตส เร ยว พบก บเท ตส โด มสเมะ",
     "てつりょー meet with 鉄道むすめ"
    ]
   },
@@ -46205,12 +46737,15 @@
    "mal_title_en": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
    "mal_title_ja": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
    "mal_synonyms": [],
-   "synonyms": [],
+   "synonyms": [
+    "ถึงฉันจะเป็นคุณหนูที่แสนขี้ขลาด แต่ก็ดันรับคำท้าพนันจากคู่หมั้นจอมเจ้าเล่ห์ซะแล้ว"
+   ],
    "note": null,
    "keys": [
     "even though i m a super timid noble girl i accepted the bet from my cunning fiance",
     "yowaki max reijou nano ni ratsuwan konyakusha sama no kake ni notte shimatta",
     "yowaki max reijou nanoni ratsuwan konyakusha sama no kake ni notte shimatta",
+    "ถ งฉ นจะเป นคณหนท แสนข ขลาด แตก ด นร บค าทาพน นจากคหม นจอมเจาเลห ซะแลว",
     "弱気max令嬢なのに 辣腕婚約者様の賭けに乗ってしまった"
    ]
   },
@@ -46729,7 +47264,8 @@
     "Pops Loves Kawaii Stuff",
     "Ojikawa",
     "おじかわ",
-    "Om-Om Suka yang Unyu-Unyu"
+    "Om-Om Suka yang Unyu-Unyu",
+    "รุ่นใหญ่หัวใจสุดคิวต์"
    ],
    "note": null,
    "keys": [
@@ -46740,6 +47276,7 @@
     "pops loves kawaii stuff",
     "this uncle likes cute things",
     "uncle s obsession with cute things",
+    "รนใหญห วใจสดค วต",
     "おしかわ",
     "おしさんはカワイイものかお好き"
    ]
@@ -46809,7 +47346,8 @@
     "貸した魔力は【リボ払い】で強制徴収～用済みとパーティー追放された俺は、可愛いサポート妖精と一緒に取り立てた魔力を運用して最強を目指す。～",
     "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu ~Youzumi to Party Tsuihou sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku wo Unyou shite Saikyou wo Mezasu.",
     "Maryoku Revo",
-    "魔力リボ"
+    "魔力リボ",
+    "พลังเวทที่ให้ยืมไปจะถูกบังคับเรียกเก็บผ่าน \"การผ่อนชำระ\""
    ],
    "note": null,
    "keys": [
@@ -46819,6 +47357,7 @@
     "magic repo man dumped by my party i ll cash in with a cute support fairy to become the strongest",
     "maryoku revo",
     "unlimited vault the magic they borrowed will be their downfall",
+    "พล งเวทท ใหย มไปจะถกบ งค บเร ยกเก บผาน การผอนช าระ",
     "貸した魔力は リホ払い て強制徴収",
     "貸した魔力は リホ払い て強制徴収 用済みとハーティー追放された俺は 可愛いサホート妖精と一緒に取り立てた魔力を運用して最強を目指す",
     "魔力リホ"
@@ -47161,8 +47700,8 @@
   {
    "mal_id": 63016,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 202906,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -47170,16 +47709,16 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Girl Crush",
-   "title_romaji": null,
+   "title_romaji": "GIRL CRUSH",
    "title_english": null,
-   "title_native": null,
+   "title_native": "ガールクラッシュ",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
    "mal_title_ja": "ガールクラッシュ",
    "mal_synonyms": [],
    "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "note": null,
    "keys": [
     "girl crush",
     "カールクラッシュ"
@@ -47242,8 +47781,8 @@
   {
    "mal_id": 63045,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 203275,
+   "format": "ONA",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -47251,19 +47790,28 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Demons' Crest",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Demons' Crest",
+   "title_english": "Devils' Crest",
+   "title_native": "デモンズ・クレスト",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Devils' Crest",
    "mal_title_ja": "デモンズ・クレスト",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "デモクレ",
+    "DemoKure",
+    "Diabelska pieczęć",
+    "ปริศนาตราปีศาจ"
+   ],
+   "note": null,
    "keys": [
+    "demokure",
     "demons crest",
     "devils crest",
+    "diabelska pieczec",
+    "ปร ศนาตราป ศาจ",
+    "テモクレ",
     "テモンス クレスト"
    ]
   },
@@ -47501,12 +48049,12 @@
    "medium": "anime",
    "anilist_id": 204389,
    "format": "ONA",
-   "status": "watching",
+   "status": "completed",
    "score": 8,
    "volumes_read": null,
    "chapters_read": null,
    "start_date": "2026-09-27",
-   "finish_date": null,
+   "finish_date": "2026-12-12",
    "title_mal": "Yasei no Last Boss ga Arawareta! 2nd Season",
    "title_romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
    "title_english": "A Wild Last Boss Appeared! Season 2",
@@ -47516,11 +48064,14 @@
    "mal_title_en": "A Wild Last Boss Appeared! Season 2",
    "mal_title_ja": "野生のラスボスが現れた！第2期",
    "mal_synonyms": [],
-   "synonyms": [],
+   "synonyms": [
+    "อุบัติการณ์ลาสบอสสุดแกร่ง ซีซัน 2"
+   ],
    "note": null,
    "keys": [
     "a wild last boss appeared season 2",
     "yasei no last boss ga arawareta 2nd season",
+    "อบ ต การณ ลาสบอสสดแกรง ซ ซ น 2",
     "野生のラスホスか現れた 第2期"
    ]
   },
@@ -47835,13 +48386,15 @@
     "Clear the World Like a Game with the Zero Believer Goddess"
    ],
    "synonyms": [
-    "Clear the World Like a Game with the Zero Believer Goddess"
+    "Clear the World Like a Game with the Zero Believer Goddess",
+    "พิชิตต่างโลกกับท่านเทพธิดาผู้ไร้สาวก"
    ],
    "note": null,
    "keys": [
     "clear the world like a game with the zero believer goddess",
     "full clearing another world under a goddess with zero believers",
     "shinja zero no megami sama to hajimeru isekai kouryaku",
+    "พ ช ตตางโลกก บทานเทพธ ดาผไรสาวก",
     "信者セロの女神サマと始める異世界攻略"
    ]
   },
@@ -47865,11 +48418,16 @@
    "mal_title_en": "Firefly Wedding",
    "mal_title_ja": "ホタルの嫁入り",
    "mal_synonyms": [],
-   "synonyms": [],
+   "synonyms": [
+    "Les Noces des Lucioles",
+    "วิวาห์แห่งหิ่งห้อย"
+   ],
    "note": null,
    "keys": [
     "firefly wedding",
     "hotaru no yomeiri",
+    "les noces des lucioles",
+    "ว วาห แหงห งหอย",
     "ホタルの嫁入り"
    ]
   },
@@ -48062,14 +48620,16 @@
    "mal_title_ja": "FX戦士くるみちゃん",
    "mal_synonyms": [],
    "synonyms": [
-    "Kurumi si Pejuang Forex"
+    "Kurumi si Pejuang Forex",
+    "คุรุมิจัง นักสู้ FX"
    ],
    "note": null,
    "keys": [
     "fx fighter kurumi chan",
     "fx senshi kurumi chan",
     "fx戦士くるみちゃん",
-    "kurumi si pejuang forex"
+    "kurumi si pejuang forex",
+    "ครม จ ง น กส fx"
    ]
   },
   {
@@ -48248,7 +48808,8 @@
     "I'm a witch who's crush requested a love potion",
     "惚れ魔女",
     "Horemajo",
-    "Love Potion, la sorcière mal-aimée"
+    "Love Potion, la sorcière mal-aimée",
+    "สวัสดีค่ะ ฉันคือแม่มดที่ถูกคนที่แอบชอบขอร้องให้ทำยาเสน่ห์"
    ],
    "note": null,
    "keys": [
@@ -48258,6 +48819,7 @@
     "horemajo",
     "i m a witch who s crush requested a love potion",
     "love potion la sorciere mal aimee",
+    "สว สด คะ ฉ นค อแมมดท ถกคนท แอบชอบขอรองใหท ายาเสนห",
     "とうも 好きな人に惚れ薬を依頼された魔女てす",
     "惚れ魔女"
    ]
@@ -48356,7 +48918,8 @@
     "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
     "Chii-Fuyo",
     "チー付与",
-    "The Laid-Off Cheat-Granting Mage Enjoys a New Life"
+    "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
+    "จอมเวทมอบพลังโกงผู้ถูกเนรเทศ กับชีวิตที่สองแสนสุข"
    ],
    "note": null,
    "keys": [
@@ -48365,6 +48928,7 @@
     "the laid off cheat granting mage enjoys a new life",
     "the laid off cheat granting mage enjoys a second lease on life",
     "tsuihou sareta cheat fuyo majutsushi wa kimama na second life wo ouka suru ore wa buki dake ja naku arayuru mono ni kyouka point wo fuyo dekiru shi ore no ishi de itsudemo kouka wo kaijo dekiru kedo nokotta hitotachi daijoubu",
+    "จอมเวทมอบพล งโกงผถกเนรเทศ ก บช ว ตท สองแสนสข",
     "チー付与",
     "追放されたチート付与魔術師は気ままなセカントライフを謳歌する 俺は武器たけしゃなく あらゆるものに 強化ホイント を付与てきるし 俺の意思ていつても効果を解除てきるけと 残った人たち大丈夫"
    ]
@@ -49029,7 +49593,7 @@
    "finish_date": null,
    "title_mal": "Boku no Kokoro no Yabai Yatsu 3rd Season",
    "title_romaji": "Boku no Kokoro no Yabai Yatsu 3rd Season",
-   "title_english": null,
+   "title_english": "The Dangers in My Heart Season 3",
    "title_native": "僕の心のヤバイやつ 第3期",
    "title_german": [],
    "de_sources": [],
@@ -49040,7 +49604,6 @@
    ],
    "synonyms": [
     "BokuYaba 3",
-    "The Dangers in My Heart Season 3",
     "僕ヤバ 3"
    ],
    "note": null,
@@ -49146,7 +49709,8 @@
    "synonyms": [
     "しおあま",
     "ShioAma",
-    "The Salty Koharu Has a Soft Spot for Me"
+    "The Salty Koharu Has a Soft Spot for Me",
+    "คุณซาโต้ยอดนักเมิน เธอหวานใส่ผมแค่คนเดียว"
    ],
    "note": null,
    "keys": [
@@ -49155,6 +49719,7 @@
     "shiotaiou no satou san ga ore ni dake amai",
     "the cold sato san is only sweet to me",
     "the salty koharu has a soft spot for me",
+    "คณซาโตยอดน กเม น เธอหวานใสผมแคคนเด ยว",
     "しおあま",
     "塩対応の佐藤さんか俺にたけ甘い"
    ]
@@ -49850,7 +50415,8 @@
     "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
     "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
     "Sekamajo",
-    "せかまじょ"
+    "せかまじょ",
+    "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
    ],
    "note": null,
    "keys": [
@@ -49858,6 +50424,7 @@
     "sekai saikyou no majo hajimemashita watashi dake kouryaku site wo mireru sekai de jiyuu ni ikimasu",
     "sekamajo",
     "the world s strongest witch",
+    "แมมดสดแกรงแหงปฐพ ออกโรงแลวคะ",
     "せかましょ",
     "世界最強の魔女 始めました",
     "世界最強の魔女 始めました 私たけ 攻略サイト を見れる世界て自由に生きます"
@@ -49914,13 +50481,16 @@
    "mal_synonyms": [
     "The Holy Wound Became a Villain Vengeance from a Saint Full of Wounds Season 2"
    ],
-   "synonyms": [],
+   "synonyms": [
+    "เมื่อนักบุญกลายเป็นนางร้าย ซีซัน 2"
+   ],
    "note": null,
    "keys": [
     "kizu darake seijo yori houfuku wo komete season 2",
     "kizu darake seijo yori houfuku wo komete season2",
     "the holy wound became a villain vengeance from a saint full of wounds season 2",
     "with vengeance sincerely your broken saintess season 2",
+    "เม อน กบญกลายเป นนางราย ซ ซ น 2",
     "傷たらけ聖女より報復をこめて season2"
    ]
   },
@@ -49947,7 +50517,8 @@
     "Hyouken no Majutsushi ga Sekai wo Suberu 2nd Season"
    ],
    "synonyms": [
-    "The Iceblade Sorcerer Shall Rule the World Season 2"
+    "The Iceblade Sorcerer Shall Rule the World Season 2",
+    "เรย์ไวท์ จอมเวทดาบเหมันต์ เด็กหนุ่มจอมเวทผู้แข็งแกร่งที่สุดในโลกได้เข้าร่ำเรียนในโรงเรียนเวทมนตร์ ภาคที่ 2"
    ],
    "note": null,
    "keys": [
@@ -49955,6 +50526,7 @@
     "hyouken no majutsushi ga sekai wo suberu ii",
     "the iceblade sorcerer shall rule the world ii",
     "the iceblade sorcerer shall rule the world season 2",
+    "เรย ไวท จอมเวทดาบเหม นต เด กหนมจอมเวทผแข งแกรงท สดในโลกไดเขาร าเร ยนในโรงเร ยนเวทมนตร ภาคท 2",
     "冰剣の魔術師か世界を統へるii"
    ]
   },
@@ -50016,7 +50588,8 @@
    "synonyms": [
     "Siedmiu Rycerzy Królestwa Marronnier",
     "Os Sete Cavaleiros do Reino Marronnier",
-    "Los siete caballeros del Reino Marronnier"
+    "Los siete caballeros del Reino Marronnier",
+    "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
    ],
    "note": null,
    "keys": [
@@ -50025,6 +50598,7 @@
     "os sete cavaleiros do reino marronnier",
     "siedmiu rycerzy krolestwa marronnier",
     "the seven knights of the marronnier kingdom",
+    "เจ ดอ ศว นแหงอาณาจ กรมาร รอนเน ยร",
     "マロニエ王国の七人の騎士"
    ]
   },
@@ -50033,7 +50607,7 @@
    "medium": "anime",
    "anilist_id": 212888,
    "format": "ONA",
-   "status": "watching",
+   "status": "completed",
    "score": 8,
    "volumes_read": null,
    "chapters_read": null,
@@ -50053,13 +50627,15 @@
    "synonyms": [
     "템빨",
     "Temppal",
-    "Tempal - Item no Chikara"
+    "Tempal - Item no Chikara",
+    "โอเวอร์เกียร์"
    ],
    "note": null,
    "keys": [
     "overgeared",
     "tempal item no chikara",
     "temppal",
+    "โอเวอร เก ยร",
     "템빨",
     "テムハル アイテムの力"
    ]
@@ -50089,6 +50665,34 @@
    "keys": [
     "dengeki daisy",
     "電撃テイシー"
+   ]
+  },
+  {
+   "mal_id": 64379,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Saikyou Mahoushi no Inton Keikaku",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "The Greatest Magicmaster's Retirement Plan",
+   "mal_title_ja": "最強魔法師の隠遁計画",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "saikyou mahoushi no inton keikaku",
+    "the greatest magicmaster s retirement plan",
+    "最強魔法師の隠遁計画"
    ]
   },
   {
@@ -50231,16 +50835,14 @@
    "finish_date": null,
    "title_mal": "Akane-banashi 2nd Season",
    "title_romaji": "Akane-banashi 2nd Season",
-   "title_english": null,
+   "title_english": "Akane-banashi Season 2",
    "title_native": "あかね噺 第2期",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Akane-banashi Season 2",
    "mal_title_ja": "あかね噺 第2期",
    "mal_synonyms": [],
-   "synonyms": [
-    "Akane-banashi Season 2"
-   ],
+   "synonyms": [],
    "note": null,
    "keys": [
     "akane banashi 2nd season",
@@ -50306,12 +50908,16 @@
    "mal_title_ja": "フールナイト",
    "mal_synonyms": [],
    "synonyms": [
-    "Ночь дурака"
+    "Ночь дурака",
+    "Ніч дурнів",
+    "คืนพฤกษาสิ้นแสง"
    ],
    "note": null,
    "keys": [
     "fool night",
     "ночь дурака",
+    "ніч дурнів",
+    "ค นพฤกษาส นแสง",
     "フールナイト"
    ]
   },
@@ -50340,6 +50946,41 @@
    "keys": [
     "re bel robotica",
     "レヘルロホチカ"
+   ]
+  },
+  {
+   "mal_id": 64466,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Nabe ni Tama wo Ukenagara",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Getting Shots on a Frying Pan",
+   "mal_title_ja": "鍋に弾丸を受けながら",
+   "mal_synonyms": [
+    "Nabetama",
+    "Getting Shots on Frying Pan",
+    "Getting Shot on the Frying Pan"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "getting shot on the frying pan",
+    "getting shots on a frying pan",
+    "getting shots on frying pan",
+    "nabe ni tama wo ukenagara",
+    "nabetama",
+    "鍋に弾丸を受けなから"
    ]
   },
   {
@@ -50672,11 +51313,14 @@
    "mal_title_en": "The Ramparts of Ice Season 2",
    "mal_title_ja": "氷の城壁 第2期",
    "mal_synonyms": [],
-   "synonyms": [],
+   "synonyms": [
+    "ปราการน้ำแข็งแห่งหัวใจ ซีซั่น 2"
+   ],
    "note": null,
    "keys": [
     "koori no jouheki 2nd season",
     "the ramparts of ice season 2",
+    "ปราการน าแข งแหงห วใจ ซ ซ น 2",
     "氷の城壁 第2期"
    ]
   },
@@ -50693,7 +51337,7 @@
    "finish_date": null,
    "title_mal": "Li Shiya",
    "title_romaji": "Li Shiya",
-   "title_english": null,
+   "title_english": "The Girl Downstairs 2「Shia」",
    "title_native": "李诗雅",
    "title_german": [],
    "de_sources": [],
@@ -52144,8 +52788,8 @@
   {
    "mal_id": 65600,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 220469,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -52153,9 +52797,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru",
-   "title_romaji": null,
+   "title_romaji": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashi Sugiru\" to Omotteiru",
    "title_english": null,
-   "title_native": null,
+   "title_native": "声がだせない少女は「彼女が優しすぎる」と思っている",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
@@ -52164,8 +52808,9 @@
     "The Mute Girl and Her New Friend, A Girl Who Can't Speak Thinks \"She Is Too Kind.\""
    ],
    "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "note": null,
    "keys": [
+    "koe ga dasenai shoujo wa kanojo ga yasashi sugiru to omotteiru",
     "koe ga dasenai shoujo wa kanojo ga yasashisugiru to omotteiru",
     "the mute girl and her new friend a girl who can t speak thinks she is too kind",
     "声かたせない少女は 彼女か優しすきる と思っている"
@@ -52174,8 +52819,8 @@
   {
    "mal_id": 65608,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 220722,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -52183,9 +52828,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Kuru Hi mo Neko Me~waku",
-   "title_romaji": null,
+   "title_romaji": "Kuru Hi mo Neko Me~waku",
    "title_english": null,
-   "title_native": null,
+   "title_native": "来る日もねこめ～わく",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
@@ -52194,8 +52839,10 @@
     "Kuru Hi mo Neko Meiwaku",
     "Yuriko in Cat's Planet"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Yuriko in Cat's Planet"
+   ],
+   "note": null,
    "keys": [
     "kuru hi mo neko me waku",
     "kuru hi mo neko meiwaku",
@@ -52206,8 +52853,8 @@
   {
    "mal_id": 65613,
    "medium": "anime",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 220558,
+   "format": "TV",
    "status": "plan_to_watch",
    "score": 0,
    "volumes_read": null,
@@ -52215,9 +52862,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai",
-   "title_romaji": null,
+   "title_romaji": "Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
    "title_english": null,
-   "title_native": null,
+   "title_native": "高度に発達した医学は魔法と区別がつかない",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "The Isekai Doctor",
@@ -52226,8 +52873,10 @@
     "The Isekai Doctor: Any Sufficiently Advanced Medical Science Is Indistinguishable from Magic.",
     "I Used High-Level Medicine to Counter Magic"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "The Isekai Doctor"
+   ],
+   "note": null,
    "keys": [
     "i used high level medicine to counter magic",
     "koudo ni hattatsu shita igaku wa mahou to kubetsu ga tsukanai",
@@ -52239,6 +52888,39 @@
   {
    "mal_id": 65622,
    "medium": "anime",
+   "anilist_id": 220625,
+   "format": "TV",
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Sotsugyou Album no Kanojo-tachi",
+   "title_romaji": "Sotsugyou Album no Kanojotachi",
+   "title_english": null,
+   "title_native": "卒業アルバムの彼女たち",
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "卒業アルバムの彼女たち",
+   "mal_synonyms": [
+    "The Heroines in My Graduation Albums"
+   ],
+   "synonyms": [
+    "The Heroines in My Graduation Albums"
+   ],
+   "note": null,
+   "keys": [
+    "sotsugyou album no kanojo tachi",
+    "sotsugyou album no kanojotachi",
+    "the heroines in my graduation albums",
+    "卒業アルハムの彼女たち"
+   ]
+  },
+  {
+   "mal_id": 65653,
+   "medium": "anime",
    "anilist_id": null,
    "format": null,
    "status": "plan_to_watch",
@@ -52247,23 +52929,237 @@
    "chapters_read": null,
    "start_date": null,
    "finish_date": null,
-   "title_mal": "Sotsugyou Album no Kanojo-tachi",
+   "title_mal": "Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi",
    "title_romaji": null,
    "title_english": null,
    "title_native": null,
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
-   "mal_title_ja": "卒業アルバムの彼女たち",
+   "mal_title_ja": "ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち",
    "mal_synonyms": [
-    "The Heroines in My Graduation Albums"
+    "The Cynical Knight and Gentle Princess: Building Fairy Homes and a Life Together"
    ],
    "synonyms": [],
    "note": "unmapped (kein AniList-Treffer)",
    "keys": [
-    "sotsugyou album no kanojo tachi",
-    "the heroines in my graduation albums",
-    "卒業アルハムの彼女たち"
+    "hinekure kishi to fuwafuwa himesama kojougurashi to chiisana ouchi",
+    "the cynical knight and gentle princess building fairy homes and a life together",
+    "ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち"
+   ]
+  },
+  {
+   "mal_id": 65658,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Onegai AiPri 2nd Season",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "おねがいアイプリ 2期",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "onegai aipri 2nd season",
+    "おねかいアイフリ 2期"
+   ]
+  },
+  {
+   "mal_id": 65663,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Sekigan Sekiwan Sekkyaku no Majutsushi",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "隻眼・隻腕・隻脚の魔術師",
+   "mal_synonyms": [
+    "The One-Eyed, One-Armed, One-Legged Sorcerer"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "sekigan sekiwan sekkyaku no majutsushi",
+    "the one eyed one armed one legged sorcerer",
+    "隻眼 隻腕 隻脚の魔術師"
+   ]
+  },
+  {
+   "mal_id": 65675,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Yancha Gal no Anjou-san",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "やんちゃギャルの安城さん",
+   "mal_synonyms": [
+    "Anjo the Mischievous Gal"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "anjo the mischievous gal",
+    "yancha gal no anjou san",
+    "やんちゃキャルの安城さん"
+   ]
+  },
+  {
+   "mal_id": 65680,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Ogami Tsumiki to Kinichijou.",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Tsumiki Ogami & the Strange Everyday Life.",
+   "mal_title_ja": "尾守つみきと奇日常。",
+   "mal_synonyms": [
+    "Tsumiki Ogami's Not-So-Ordinary Life"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "ogami tsumiki to kinichijou",
+    "tsumiki ogami s not so ordinary life",
+    "tsumiki ogami the strange everyday life",
+    "尾守つみきと奇日常"
+   ]
+  },
+  {
+   "mal_id": 65682,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Maydare Tensei Monogatari",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "メイデーア転生物語",
+   "mal_synonyms": [
+    "Tales of Reincarnation in Maydare: This World's Worst Witch",
+    "Tales of Reincarnation in Maydare: The World's Worst Witch"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "maydare tensei monogatari",
+    "tales of reincarnation in maydare the world s worst witch",
+    "tales of reincarnation in maydare this world s worst witch",
+    "メイテーア転生物語"
+   ]
+  },
+  {
+   "mal_id": 65693,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Tensei Majo wa Horobi wo Tsugeru",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "転生魔女は滅びを告げる",
+   "mal_synonyms": [
+    "A Reincarnated Witch Spells Doom",
+    "The Reborn Witch Foretells Destruction",
+    "In Which a Witch Casts the Curse of Death"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "a reincarnated witch spells doom",
+    "in which a witch casts the curse of death",
+    "tensei majo wa horobi wo tsugeru",
+    "the reborn witch foretells destruction",
+    "転生魔女は滅ひを告ける"
+   ]
+  },
+  {
+   "mal_id": 65712,
+   "medium": "anime",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_watch",
+   "score": 0,
+   "volumes_read": null,
+   "chapters_read": null,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Futsuu no Keion-bu",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "ふつうの軽音部",
+   "mal_synonyms": [
+    "Girl Meets Rock!"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "futsuu no keion bu",
+    "girl meets rock",
+    "ふつうの軽音部"
    ]
   },
   {
@@ -53198,6 +54094,37 @@
    ]
   },
   {
+   "mal_id": 585,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Hourou Musuko",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Wandering Son",
+   "mal_title_ja": "放浪息子",
+   "mal_synonyms": [
+    "The Transient Son"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "hourou musuko",
+    "the transient son",
+    "wandering son",
+    "放浪息子"
+   ]
+  },
+  {
    "mal_id": 591,
    "medium": "manga",
    "anilist_id": 30591,
@@ -53388,8 +54315,8 @@
   {
    "mal_id": 676,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 30676,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -53397,9 +54324,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "InuYasha",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Inuyasha",
+   "title_english": "InuYasha",
+   "title_native": "犬夜叉",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "InuYasha",
@@ -53408,11 +54335,18 @@
     "Inu-Yasha",
     "Inu Yasha"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Inu-Yasha",
+    "Inu Yasha",
+    "Inu-Yasha. Baśń z feudalnych czasów",
+    "이누야샤"
+   ],
+   "note": null,
    "keys": [
     "inu yasha",
+    "inu yasha basn z feudalnych czasow",
     "inuyasha",
+    "이누야샤",
     "犬夜叉"
    ]
   },
@@ -54246,6 +55180,37 @@
     "rakkyo",
     "the borderline of emptiness",
     "空の境界 the garden of sinners"
+   ]
+  },
+  {
+   "mal_id": 2970,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Moyashimon",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Moyasimon: Tales of Agriculture",
+   "mal_title_ja": "もやしもん",
+   "mal_synonyms": [
+    "Moyasimon"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "moyashimon",
+    "moyasimon",
+    "moyasimon tales of agriculture",
+    "もやしもん"
    ]
   },
   {
@@ -58139,6 +59104,36 @@
    ]
   },
   {
+   "mal_id": 30079,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Annarasumanara",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Annarasumanara",
+   "mal_title_ja": "안나라수마나라",
+   "mal_synonyms": [
+    "The Sound of Magic"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "annarasumanara",
+    "the sound of magic",
+    "안나라수마나라"
+   ]
+  },
+  {
    "mal_id": 30595,
    "medium": "manga",
    "anilist_id": 60595,
@@ -58200,6 +59195,33 @@
     "14歳の恋",
     "love at fourteen",
     "love fourteen"
+   ]
+  },
+  {
+   "mal_id": 31337,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Bakuon!!",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "ばくおん!!",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "bakuon",
+    "はくおん"
    ]
   },
   {
@@ -61677,8 +62699,8 @@
   {
    "mal_id": 75441,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 106857,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -61686,9 +62708,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Neko Me~waku",
-   "title_romaji": null,
+   "title_romaji": "Neko Me~waku",
    "title_english": null,
-   "title_native": null,
+   "title_native": "ねこめ〜わく",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
@@ -61699,15 +62721,50 @@
     "Neko Meiwaku",
     "Yuriko in Cat's Planet"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Cat Troubles",
+    "Yuriko in Cat's Planet"
+   ],
+   "note": null,
    "keys": [
+    "cat troubles",
     "neko me waku",
     "neko meewaku",
     "neko meiwaku",
     "neko mewaku",
     "yuriko in cat s planet",
     "ねこめ わく"
+   ]
+  },
+  {
+   "mal_id": 75489,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Nami yo Kiitekure",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Wave, Listen to Me!",
+   "mal_title_ja": "波よ聞いてくれ",
+   "mal_synonyms": [
+    "Nami yo Kiite Kure"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "nami yo kiite kure",
+    "nami yo kiitekure",
+    "wave listen to me",
+    "波よ聞いてくれ"
    ]
   },
   {
@@ -62920,7 +63977,8 @@
     "I diari della speziale",
     "Diários de uma Apotecária",
     "Die Tagebücher der Apothekerin",
-    "Şifacı Günceleri"
+    "Şifacı Günceleri",
+    "Монолог Травниці"
    ],
    "note": null,
    "keys": [
@@ -62935,6 +63993,7 @@
     "sifacı gunceleri",
     "the apothecary diaries",
     "the pharmacist s monologue",
+    "монолог травниці",
     "ส บคด ปร ศนา หมอยาต าร บโคมแดง",
     "薬屋のひとりこと",
     "藥師少女的獨語"
@@ -63530,7 +64589,8 @@
    "mal_synonyms": [],
    "synonyms": [
     "อิซากายะต่างโลก โนบุ",
-    "Quán rượu dị giới \"Nobu\""
+    "Quán rượu dị giới \"Nobu\"",
+    "이세계 주점 노부"
    ],
    "note": null,
    "keys": [
@@ -63538,6 +64598,7 @@
     "otherworldly izakaya nobu",
     "quan ruou di gioi nobu",
     "อ ซากายะตางโลก โนบ",
+    "이세계 주점 노부",
     "異世界居酒屋 のふ"
    ]
   },
@@ -65702,6 +66763,33 @@
     "とんかり帽子のアトリエ",
     "尖帽子的魔法工坊",
     "魔法帽的工作室"
+   ]
+  },
+  {
+   "mal_id": 100090,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Otonari Complex",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Otonari Complex",
+   "mal_title_ja": "おとなりコンプレックス",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "otonari complex",
+    "おとなりコンフレックス"
    ]
   },
   {
@@ -67917,13 +69005,40 @@
    ]
   },
   {
+   "mal_id": 107931,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Blue Period",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Blue Period",
+   "mal_title_ja": "ブルーピリオド",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "blue period",
+    "フルーヒリオト"
+   ]
+  },
+  {
    "mal_id": 108021,
    "medium": "manga",
    "anilist_id": 86342,
    "format": "MANGA",
-   "status": "plan_to_read",
-   "score": 0,
-   "volumes_read": 0,
+   "status": "reading",
+   "score": 8,
+   "volumes_read": 1,
    "chapters_read": 0,
    "start_date": null,
    "finish_date": null,
@@ -68267,6 +69382,34 @@
     "the white cat that swore vengeance was just lazing on the dragon king s lap",
     "復讐を誓った白猫",
     "復讐を誓った白猫は竜王の膝の上て惰眠をむさほる"
+   ]
+  },
+  {
+   "mal_id": 109091,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Madoromi Barmaid",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Sleepy Barmaid",
+   "mal_title_ja": "まどろみバーメイド",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "madoromi barmaid",
+    "sleepy barmaid",
+    "まとろみハーメイト"
    ]
   },
   {
@@ -69163,6 +70306,32 @@
    ]
   },
   {
+   "mal_id": 111275,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Just Because!",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "Just Because!",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "just because"
+   ]
+  },
+  {
    "mal_id": 111322,
    "medium": "manga",
    "anilist_id": 101417,
@@ -69464,6 +70633,37 @@
    ]
   },
   {
+   "mal_id": 111745,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Tengoku Daimakyou",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Heavenly Delusion",
+   "mal_title_ja": "天国大魔境",
+   "mal_synonyms": [
+    "Heaven's Great Magical Barrier"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "heaven s great magical barrier",
+    "heavenly delusion",
+    "tengoku daimakyou",
+    "天国大魔境"
+   ]
+  },
+  {
    "mal_id": 111798,
    "medium": "manga",
    "anilist_id": 102211,
@@ -69601,6 +70801,33 @@
     "the ghost in the shell five new short stories",
     "the ghost in the shell novel anthology",
     "攻殻機動隊小説アンソロシー"
+   ]
+  },
+  {
+   "mal_id": 112245,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Navillera: Like a Butterfly",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Navillera: Like a Butterfly",
+   "mal_title_ja": "나빌레라",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "navillera like a butterfly",
+    "나빌레라"
    ]
   },
   {
@@ -72083,8 +73310,8 @@
   {
    "mal_id": 116922,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 103554,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -72092,9 +73319,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Around 40 Kenja no Isekai Seikatsu Nikki",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
+   "title_english": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+   "title_native": "アラフォー賢者の異世界生活日記",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
@@ -72103,11 +73330,15 @@
     "Arafoo Kenja no Isekai Seikatsu Nikki",
     "The Diary Of A Sage Around 40 Living In Another World"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Around 40 Kenja no Isekai Seikatsu Nikki"
+   ],
+   "note": null,
    "keys": [
     "arafoo kenja no isekai seikatsu nikki",
+    "arafou kenja no isekai seikatsu nikki",
     "around 40 kenja no isekai seikatsu nikki",
+    "the diary of a middle aged sage s carefree life in another world",
     "the diary of a sage around 40 living in another world",
     "アラフォー賢者の異世界生活日記"
    ]
@@ -73923,8 +75154,8 @@
   {
    "mal_id": 119381,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 108089,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -73932,9 +75163,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister Kurashii",
+   "title_english": "I Was Exiled as a Villainess! I Am Now a Sister Living the Good life Through a Culinary Reform",
+   "title_native": "悪役令嬢の追放後！ 教会改革ごはんで悠々シスター暮らし",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
@@ -73942,10 +75173,18 @@
    "mal_synonyms": [
     "The Banished Villainess! Living the Leisurely Life of a Nun Making Revolutionary Church Food"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "The Banished Villainess! Living the Leisurely Life of a Nun Making Revolutionary Church Food  ",
+    "Akuyakureijou no Tsuihougo",
+    "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Shisutaa Kurashii"
+   ],
+   "note": null,
    "keys": [
+    "akuyaku reijou no tsuihougo kyoukai kaikaku gohan de yuuyuu shisutaa kurashii",
     "akuyaku reijou no tsuihougo kyoukai kaikaku gohan de yuuyuu sister gurashi",
+    "akuyaku reijou no tsuihougo kyoukai kaikaku gohan de yuuyuu sister kurashii",
+    "akuyakureijou no tsuihougo",
+    "i was exiled as a villainess i am now a sister living the good life through a culinary reform",
     "the banished villainess living the leisurely life of a nun making revolutionary church food",
     "悪役令嬢の追放後 教会改革こはんて悠々シスター暮らし"
    ]
@@ -74554,6 +75793,39 @@
    ]
   },
   {
+   "mal_id": 120521,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Tensei Majo wa Horobi wo Tsugeru",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "A Reincarnated Witch Spells Doom",
+   "mal_title_ja": "転生魔女は滅びを告げる",
+   "mal_synonyms": [
+    "The Reborn Witch Foretells Destruction",
+    "In Which a Witch Casts the Curse of Death"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "a reincarnated witch spells doom",
+    "in which a witch casts the curse of death",
+    "tensei majo wa horobi wo tsugeru",
+    "the reborn witch foretells destruction",
+    "転生魔女は滅ひを告ける"
+   ]
+  },
+  {
    "mal_id": 120616,
    "medium": "manga",
    "anilist_id": null,
@@ -74828,6 +76100,37 @@
     "mahou sekai no uketsukejou ni naritai desu",
     "the sorcerer s receptionist",
     "魔法世界の受付嬢になりたいてす"
+   ]
+  },
+  {
+   "mal_id": 120907,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Taikouhi Kouho dakedo, Kenjitsu ni Ikou to Omoimasu",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "I'm Running for Crown Princess, but All I Want Is a Steady Paycheck!",
+   "mal_title_ja": "大公妃候補だけど、堅実に行こうと思います",
+   "mal_synonyms": [
+    "I'm the Prince's Consort Candidate However, I Believe I Can Certainly Surpass It!"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "i m running for crown princess but all i want is a steady paycheck",
+    "i m the prince s consort candidate however i believe i can certainly surpass it",
+    "taikouhi kouho dakedo kenjitsu ni ikou to omoimasu",
+    "大公妃候補たけと 堅実に行こうと思います"
    ]
   },
   {
@@ -75247,12 +76550,14 @@
    ],
    "synonyms": [
     "Please Put These On, Takamine-san",
-    "หยุดถอดเถอะครับ คุณทาคามิเนะ ",
+    "หยุดถอดเถอะครับ คุณทาคามิเนะ",
     "拜託請穿上，鷹峰同學",
-    "입어주세요, 타카미네 양"
+    "입어주세요, 타카미네 양",
+    "Bitte zieh dich an, Takamine!"
    ],
    "note": null,
    "keys": [
+    "bitte zieh dich an takamine",
     "haite kudasai takamine san",
     "let me put your panties on takamine san",
     "please put them on takamine san",
@@ -75554,6 +76859,37 @@
     "koukaku kidoutai the human algorithm",
     "the ghost in the shell the human algorithm",
     "攻殻機動隊 the human algorithm"
+   ]
+  },
+  {
+   "mal_id": 121544,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Ousama Ranking",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Ranking of Kings",
+   "mal_title_ja": "王様ランキング",
+   "mal_synonyms": [
+    "King Ranking"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "king ranking",
+    "ousama ranking",
+    "ranking of kings",
+    "王様ランキンク"
    ]
   },
   {
@@ -77201,6 +78537,33 @@
    ]
   },
   {
+   "mal_id": 123577,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Taikouhi Kouho dakedo, Kenjitsu ni Ikou to Omoimasu",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "大公妃候補だけど、堅実に行こうと思います",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "taikouhi kouho dakedo kenjitsu ni ikou to omoimasu",
+    "大公妃候補たけと 堅実に行こうと思います"
+   ]
+  },
+  {
    "mal_id": 123632,
    "medium": "manga",
    "anilist_id": 113961,
@@ -77626,6 +78989,65 @@
    ]
   },
   {
+   "mal_id": 124036,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Sakurai-san wa Kizuite Hoshii",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Sakurai-san Wants to Be Noticed",
+   "mal_title_ja": "桜井さんは気づいてほしい",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "sakurai san wa kizuite hoshii",
+    "sakurai san wants to be noticed",
+    "桜井さんは気ついてほしい"
+   ]
+  },
+  {
+   "mal_id": 124139,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Maydare Tensei Monogatari: Kono Sekai de Ichiban Warui Majo",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Tales of Reincarnation in Maydare: This World's Worst Witch",
+   "mal_title_ja": "メイデーア転生物語〜この世界で一番悪い魔女〜",
+   "mal_synonyms": [
+    "Tales of Reincarnation in Maydare: The World's Worst Witch"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "maydare tensei monogatari kono sekai de ichiban warui majo",
+    "tales of reincarnation in maydare the world s worst witch",
+    "tales of reincarnation in maydare this world s worst witch",
+    "メイテーア転生物語 この世界て一番悪い魔女"
+   ]
+  },
+  {
    "mal_id": 124209,
    "medium": "manga",
    "anilist_id": 113076,
@@ -77793,7 +79215,7 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru",
-   "title_romaji": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashi sugiru\" to Omotteiru",
+   "title_romaji": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashi Sugiru\" to Omotteiru",
    "title_english": null,
    "title_native": "声がだせない少女は「彼女が優しすぎる」と思っている",
    "title_german": [],
@@ -78426,7 +79848,7 @@
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
-   "chapters_read": 110,
+   "chapters_read": 111,
    "start_date": "2026-06-29",
    "finish_date": null,
    "title_mal": "Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau",
@@ -79447,7 +80869,7 @@
    "finish_date": null,
    "title_mal": "Tights de Iyashite Kureru Yome",
    "title_romaji": "Tights de Iyashite Kureru Yome",
-   "title_english": null,
+   "title_english": "A WIFE WHO HEALS WITH TIGHTS",
    "title_native": "タイツで癒してくれる嫁",
    "title_german": [],
    "de_sources": [],
@@ -81444,8 +82866,8 @@
   {
    "mal_id": 130806,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 107918,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -81453,9 +82875,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Doctor Elise: The Royal Lady with the Lamp",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Oegwauisa Elise",
+   "title_english": "Doctor Elise: The Royal Lady with the Lamp",
+   "title_native": "외과의사 엘리제",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Doctor Elise: The Royal Lady with the Lamp",
@@ -81464,13 +82886,36 @@
     "Oegwauisa Elise",
     "Doctor Elise: Queen with a Scalpel"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Queen with a Scalpel",
+    "Surgeon Elise",
+    "Doctor Elise",
+    "Oegwauisa Ellije",
+    "L'Impèrieux Destin du Dr Élise",
+    "外科医エリーゼ",
+    "Dokter Elise",
+    "女王的手术刀",
+    "เอลิเซ่ แพทย์หญิงทะลุมิติ",
+    "外科醫生愛麗絲",
+    "Gekai Elise"
+   ],
+   "note": null,
    "keys": [
+    "doctor elise",
     "doctor elise queen with a scalpel",
     "doctor elise the royal lady with the lamp",
+    "dokter elise",
+    "gekai elise",
+    "l imperieux destin du dr elise",
     "oegwauisa elise",
-    "외과의사 엘리제"
+    "oegwauisa ellije",
+    "queen with a scalpel",
+    "surgeon elise",
+    "เอล เซ แพทย หญ งทะลม ต",
+    "외과의사 엘리제",
+    "外科医エリーセ",
+    "外科醫生愛麗絲",
+    "女王的手术刀"
    ]
   },
   {
@@ -81586,6 +83031,37 @@
     "never going home again",
     "nidoto ie ni wa kaerimasen",
     "二度と家には帰りません"
+   ]
+  },
+  {
+   "mal_id": 131017,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Watashi wa Kabe ni Naritai",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "I Want to Be a Wall",
+   "mal_title_ja": "わたしは壁になりたい",
+   "mal_synonyms": [
+    "I Want to Be the Wall"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "i want to be a wall",
+    "i want to be the wall",
+    "watashi wa kabe ni naritai",
+    "わたしは壁になりたい"
    ]
   },
   {
@@ -83919,8 +85395,8 @@
   {
    "mal_id": 134672,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 116669,
+   "format": "MANGA",
    "status": "reading",
    "score": 9,
    "volumes_read": 2,
@@ -83928,19 +85404,28 @@
    "start_date": "2026-12-05",
    "finish_date": null,
    "title_mal": "Majo Raba Majo Reba",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Majo Raba Majo Reba",
+   "title_english": "If Witch, Then Which?",
+   "title_native": "魔女らば魔女れば",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "If Witch, Then Which?",
    "mal_title_ja": "魔女らば魔女れば",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Witch Raba Witch Reba",
+    "Higajo no Mon",
+    "The gates of ESA",
+    "ヒガジョの門"
+   ],
+   "note": null,
    "keys": [
+    "higajo no mon",
     "if witch then which",
     "majo raba majo reba",
+    "the gates of esa",
+    "witch raba witch reba",
+    "ヒカショの門",
     "魔女らは魔女れは"
    ]
   },
@@ -84808,6 +86293,36 @@
     "starting today we re childhood friends",
     "오늘부터 시작하는 소꿉친구",
     "今日から始める幼なしみ"
+   ]
+  },
+  {
+   "mal_id": 136687,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Nee Sensei, Shiranai no?",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "ねぇ先生、知らないの?",
+   "mal_synonyms": [
+    "Hey Sensei, Don't You Know?"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "hey sensei don t you know",
+    "nee sensei shiranai no",
+    "ねぇ先生 知らないの"
    ]
   },
   {
@@ -87217,8 +88732,8 @@
   {
    "mal_id": 140901,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 140169,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -87226,19 +88741,22 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Iden Ehon Zoushi: Hanyou no Yashahime",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Iden Ehon Zoushi: Hanyou no Yashahime",
+   "title_english": "Yashahime: Princess Half-Demon",
+   "title_native": "～異伝・絵本草子～ 半妖の夜叉姫",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Yashahime: Princess Half-Demon",
    "mal_title_ja": "～異伝・絵本草子～ 半妖の夜叉姫",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "반요 야샤히메"
+   ],
+   "note": null,
    "keys": [
     "iden ehon zoushi hanyou no yashahime",
     "yashahime princess half demon",
+    "반요 야샤히메",
     "異伝 絵本草子 半妖の夜叉姫"
    ]
   },
@@ -87716,8 +89234,8 @@
   {
    "mal_id": 142097,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 128406,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -87725,18 +89243,21 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Girl Crush",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "GIRL CRUSH",
+   "title_english": "Girl Crush",
+   "title_native": "ガールクラッシュ",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Girl Crush",
    "mal_title_ja": "ガールクラッシュ",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "걸 크러시"
+   ],
+   "note": null,
    "keys": [
     "girl crush",
+    "걸 크러시",
     "カールクラッシュ"
    ]
   },
@@ -88702,7 +90223,7 @@
    "finish_date": null,
    "title_mal": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
    "title_romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-   "title_english": null,
+   "title_english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
    "title_native": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
    "title_german": [],
    "de_sources": [],
@@ -90337,6 +91858,36 @@
    ]
   },
   {
+   "mal_id": 146267,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Navillera: Curtain Call",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "나빌레라 커튼콜",
+   "mal_synonyms": [
+    "Navillera: Like a Butterfly SE"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "navillera curtain call",
+    "navillera like a butterfly se",
+    "나빌레라 커튼콜"
+   ]
+  },
+  {
    "mal_id": 146325,
    "medium": "manga",
    "anilist_id": null,
@@ -90462,6 +92013,36 @@
    ]
   },
   {
+   "mal_id": 146532,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Shousetsu Blue Period",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "小説 ブルーピリオド",
+   "mal_synonyms": [
+    "Blue Period Novel"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "blue period novel",
+    "shousetsu blue period",
+    "小説 フルーヒリオト"
+   ]
+  },
+  {
    "mal_id": 146546,
    "medium": "manga",
    "anilist_id": 142948,
@@ -90528,6 +92109,38 @@
     "マケイン",
     "敗北女角太多了 comic",
     "負けヒロインか多すきる comic"
+   ]
+  },
+  {
+   "mal_id": 146909,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "SSS-Class Revival Hunter",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "SSS-Class Revival Hunter",
+   "mal_title_ja": "SSS급 죽어야 사는 헌터",
+   "mal_synonyms": [
+    "SSS-Class Suicide Hunter",
+    "SSS-geup Jugeoya Saneun Hunter"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "sss class revival hunter",
+    "sss class suicide hunter",
+    "sss geup jugeoya saneun hunter",
+    "sss급 죽어야 사는 헌터"
    ]
   },
   {
@@ -91529,8 +93142,8 @@
   {
    "mal_id": 148258,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 144599,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -91538,9 +93151,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+   "title_english": "THE ISEKAI DOCTOR: Any sufficiently advanced medical science is indistinguishable from magic.",
+   "title_native": "高度に発達した医学は魔法と区別がつかない",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "The Isekai Doctor: Any Sufficiently Advanced Medical Science Is Indistinguishable from Magic.",
@@ -91548,12 +93161,16 @@
    "mal_synonyms": [
     "I Used High-Level Medicine to Counter Magic"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "I Used High-Level Medicine to Counter Magic",
+    "先進醫療和魔法沒兩樣"
+   ],
+   "note": null,
    "keys": [
     "i used high level medicine to counter magic",
     "koudo ni hattatsu shita igaku wa mahou to kubetsu ga tsukanai",
     "the isekai doctor any sufficiently advanced medical science is indistinguishable from magic",
+    "先進醫療和魔法沒兩樣",
     "高度に発達した医学は魔法と区別かつかない"
    ]
   },
@@ -92309,6 +93926,36 @@
     "workin on a night shift at akumart",
     "workin the night shift at akumart",
     "コンヒニ夜勤のあくまちゃん"
+   ]
+  },
+  {
+   "mal_id": 150749,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Burberry Blue Period",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "BURBERRY ブルーピリオド",
+   "mal_synonyms": [
+    "Burberry x Blue Period Collaboration"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "burberry blue period",
+    "burberry x blue period collaboration",
+    "burberry フルーヒリオト"
    ]
   },
   {
@@ -94283,6 +95930,36 @@
     "bocchi the rock anthology comic",
     "bocchi the rock comic anthology",
     "ほっち さ ろっく アンソロシーコミック"
+   ]
+  },
+  {
+   "mal_id": 155724,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Akira-kun Kamoshirenaishi Akira-chan Kamoshirenai",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "晃くんかもしれないし晃ちゃんかもしれない",
+   "mal_synonyms": [
+    "Maybe Akira-kun, Maybe Akira-chan"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "akira kun kamoshirenaishi akira chan kamoshirenai",
+    "maybe akira kun maybe akira chan",
+    "晃くんかもしれないし晃ちゃんかもしれない"
    ]
   },
   {
@@ -97354,6 +99031,39 @@
    ]
   },
   {
+   "mal_id": 163550,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Nabe ni Tama wo Ukenagara",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Getting Shots on Frying Pan",
+   "mal_title_ja": "鍋に弾丸〈たま〉を受けながら",
+   "mal_synonyms": [
+    "Nabetama",
+    "Getting Shot on the Frying Pan"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "getting shot on the frying pan",
+    "getting shots on frying pan",
+    "nabe ni tama wo ukenagara",
+    "nabetama",
+    "鍋に弾丸 たま を受けなから"
+   ]
+  },
+  {
    "mal_id": 163698,
    "medium": "manga",
    "anilist_id": 170167,
@@ -97394,8 +99104,8 @@
   {
    "mal_id": 163717,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 154372,
+   "format": "NOVEL",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -97403,18 +99113,23 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Demons' Crest",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Demons' Crest",
+   "title_english": "Demons' Crest",
+   "title_native": "デモンズ・クレスト",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Demons' Crest",
    "mal_title_ja": "デモンズ・クレスト",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "デモクレ",
+    "DemoKure"
+   ],
+   "note": null,
    "keys": [
+    "demokure",
     "demons crest",
+    "テモクレ",
     "テモンス クレスト"
    ]
   },
@@ -98121,8 +99836,8 @@
   {
    "mal_id": 165142,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 171289,
+   "format": "MANGA",
    "status": "reading",
    "score": 10,
    "volumes_read": 0,
@@ -98130,9 +99845,9 @@
    "start_date": "2026-12-05",
    "finish_date": null,
    "title_mal": "Kaisha to Shiseikatsu: On to Off",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Kaisha to Shiseikatsu: On to Off",
+   "title_english": "On and Off: Work-Life Imbalance",
+   "title_native": "会社と私生活－オンとオフ－",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "On and Off: Work-Life Imbalance",
@@ -98140,12 +99855,20 @@
    "mal_synonyms": [
     "Company and Private Life -On and Off-"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Company and Private Life -On and Off-",
+    "Trabajo y Vida Privada On/Off",
+    "Secret Life of Corporate Flowers: On & Off",
+    "Особисте та робоче: on and off"
+   ],
+   "note": null,
    "keys": [
     "company and private life on and off",
     "kaisha to shiseikatsu on to off",
     "on and off work life imbalance",
+    "secret life of corporate flowers on off",
+    "trabajo y vida privada on off",
+    "особисте та робоче on and off",
     "会社と私生活 オンとオフ"
    ]
   },
@@ -98299,6 +100022,34 @@
     "gokugoku futsuu no fuufu no hanashi matome",
     "こくこく普通の夫婦の話",
     "こくこく普通の夫婦の話 まとめ"
+   ]
+  },
+  {
+   "mal_id": 165708,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Sekigan Sekiwan Sekkyaku no Majutsushi @comic: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai dake nanoni",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "The One-Eyed, One-Armed, One-Legged Sorcerer",
+   "mal_title_ja": "隻眼・隻腕・隻脚の魔術師@COMIC ~森の小屋に籠っていたら早2000年。気づけば魔神と呼ばれていた。僕はただ魔術の探求をしたいだけなのに~",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "sekigan sekiwan sekkyaku no majutsushi comic mori no koya ni komotteitara haya 2000 nen kizukeba majin to yobareteita boku wa tada majutsu no tankyuu wo shitai dake nanoni",
+    "the one eyed one armed one legged sorcerer",
+    "隻眼 隻腕 隻脚の魔術師 comic 森の小屋に籠っていたら早2000年 気つけは魔神と呼はれていた 僕はたた魔術の探求をしたいたけなのに"
    ]
   },
   {
@@ -99030,8 +100781,8 @@
   {
    "mal_id": 167314,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 196528,
+   "format": "MANGA",
    "status": "completed",
    "score": 7,
    "volumes_read": 3,
@@ -99039,17 +100790,22 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Saijaku Boukensha ga \"Kanzen Drop\" de Gendai Saikyou: Jibun dake no Rare Skill to Custom Ability wo Kushi shite Hoka no Dare yori Tsuyoku Naru",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Saijaku Boukensha ga [Kanzen Drop] de Gendai Saikyou: Jibun dake no Rare Skill to Custom Ability wo Kushi Shite Hoka no Dare yori Tsuyoku Naru!",
+   "title_english": "I Became the Strongest Adventurer in the World Thanks to Perfect Drops",
+   "title_native": "最弱冒険者が【完全ドロップ】で現代最強 自分だけのレアスキルとカスタムアビリティを駆使して他の誰より強くなる!",
    "title_german": [],
    "de_sources": [],
-   "mal_title_en": "The Weakest Adventurer Becomes the Strongest in the World Thanks to \"Perfect Loot Rolls\"",
+   "mal_title_en": "I Became the Strongest Adventurer in the World Thanks to Perfect Drops",
    "mal_title_ja": "最弱冒険者が【完全ドロップ】で現代最強 自分だけのレアスキルとカスタムアビリティを駆使して他の誰より強くなる!",
-   "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "mal_synonyms": [
+    "The Weakest Adventurer Becomes the Strongest in the World Thanks to \"Perfect Loot Rolls\""
+   ],
+   "synonyms": [
+    "The Weakest Adventurer Becomes the Strongest in the World Thanks to \"Perfect Loot Rolls\""
+   ],
+   "note": null,
    "keys": [
+    "i became the strongest adventurer in the world thanks to perfect drops",
     "saijaku boukensha ga kanzen drop de gendai saikyou jibun dake no rare skill to custom ability wo kushi shite hoka no dare yori tsuyoku naru",
     "the weakest adventurer becomes the strongest in the world thanks to perfect loot rolls",
     "最弱冒険者か 完全トロッフ て現代最強 自分たけのレアスキルとカスタムアヒリティを駆使して他の誰より強くなる"
@@ -99214,6 +100970,67 @@
     "kowamote no rinjin ga ω datta toki no taishohou",
     "험악한 얼굴의 이웃이 오메가일 때의 대처법",
     "コワモテの隣人かωたった時の対処法"
+   ]
+  },
+  {
+   "mal_id": 168045,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "completed",
+   "score": 9,
+   "volumes_read": 0,
+   "chapters_read": 1,
+   "start_date": "2026-12-11",
+   "finish_date": "2026-12-11",
+   "title_mal": "Boku no Kanojo wa Dekkawaii",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "My Girlfriend Is Big & Cute!",
+   "mal_title_ja": "僕の彼女はデッカワイイ",
+   "mal_synonyms": [
+    "My Girlfriend Is Big and Cute!"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "boku no kanojo wa dekkawaii",
+    "my girlfriend is big and cute",
+    "my girlfriend is big cute",
+    "僕の彼女はテッカワイイ"
+   ]
+  },
+  {
+   "mal_id": 168312,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "reading",
+   "score": 9,
+   "volumes_read": 0,
+   "chapters_read": 6,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Childhood Friend Complex",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Childhood Friend Complex",
+   "mal_title_ja": "소꿉친구 컴플렉스",
+   "mal_synonyms": [
+    "Sokkupchingu Complex"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "childhood friend complex",
+    "sokkupchingu complex",
+    "소꿉친구 컴플렉스"
    ]
   },
   {
@@ -99743,6 +101560,38 @@
    ]
   },
   {
+   "mal_id": 169915,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Maydare Tensei Monogatari",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "メイデーア転生物語",
+   "mal_synonyms": [
+    "Tales of Reincarnation in Maydare: This World's Worst Witch",
+    "Tales of Reincarnation in Maydare: The World's Worst Witch"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "maydare tensei monogatari",
+    "tales of reincarnation in maydare the world s worst witch",
+    "tales of reincarnation in maydare this world s worst witch",
+    "メイテーア転生物語"
+   ]
+  },
+  {
    "mal_id": 169971,
    "medium": "manga",
    "anilist_id": 196391,
@@ -100192,6 +102041,33 @@
     "majutsushi danchou no keiyaku kekkon",
     "the commander sorcerer s contract marriage",
     "魔術師団長の契約結婚"
+   ]
+  },
+  {
+   "mal_id": 170513,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Shousetsu Blue Period: Ano Hi no Bokura",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "小説 ブルーピリオド あの日の僕ら",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "shousetsu blue period ano hi no bokura",
+    "小説 フルーヒリオト あの日の僕ら"
    ]
   },
   {
@@ -100855,8 +102731,8 @@
   {
    "mal_id": 172168,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 186368,
+   "format": "MANGA",
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
@@ -100864,9 +102740,9 @@
    "start_date": "2026-12-02",
    "finish_date": null,
    "title_mal": "Hai Kouen no Homeless Seijo",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Hai Kouen no Homeless Seijo",
+   "title_english": "Homeless Saint in the Abandoned Park",
+   "title_native": "廃公園のホームレス聖女",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Homeless Saint in the Abandoned Park",
@@ -100875,8 +102751,10 @@
     "Homeless Saint in Abandoned Park",
     "The Homeless Saint in the Abandoned Park"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Homeless Saint in Abandoned Park"
+   ],
+   "note": null,
    "keys": [
     "hai kouen no homeless seijo",
     "homeless saint in abandoned park",
@@ -100983,12 +102861,12 @@
    "medium": "manga",
    "anilist_id": 177188,
    "format": "MANGA",
-   "status": "plan_to_read",
-   "score": 0,
-   "volumes_read": 0,
-   "chapters_read": 0,
-   "start_date": null,
-   "finish_date": null,
+   "status": "reading",
+   "score": 9,
+   "volumes_read": 1,
+   "chapters_read": 4,
+   "start_date": "2026-12-11",
+   "finish_date": "2026-12-11",
    "title_mal": "Boku no Kanojo wa Dekkawaii",
    "title_romaji": "Boku no Kanojo wa Dekkawaii",
    "title_english": "My Girlfriend Is a Colossal Cutie",
@@ -101674,7 +103552,7 @@
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
-   "chapters_read": 24,
+   "chapters_read": 25,
    "start_date": "2026-06-30",
    "finish_date": null,
    "title_mal": "Saikyou wa Inaka Nouka no Ossan deshita: Saikou Rank no Dragon wo Kujo shita Kekka, Jitsuryoku ga Sekai ni Baremashita",
@@ -102708,8 +104586,8 @@
   {
    "mal_id": 177394,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 193215,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -102717,16 +104595,18 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Seijo-sensei no Mahou wa Susunderu!",
-   "title_romaji": null,
+   "title_romaji": "Seijo Sensei no Mahou wa Susunderu!",
    "title_english": null,
-   "title_native": null,
+   "title_native": "聖女先生の魔法は進んでる!",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "The Saint Teacher's Witchcraft is Progressive!",
    "mal_title_ja": "聖女先生の魔法は進んでる!",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "The Saint Teacher's Witchcraft Is Progressive!"
+   ],
+   "note": null,
    "keys": [
     "seijo sensei no mahou wa susunderu",
     "the saint teacher s witchcraft is progressive",
@@ -102950,8 +104830,8 @@
   {
    "mal_id": 178442,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 186696,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -102959,18 +104839,21 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Sotsugyou Album no Kanojo-tachi",
-   "title_romaji": null,
+   "title_romaji": "Sotsugyou Album no Kanojotachi",
    "title_english": null,
-   "title_native": null,
+   "title_native": "卒業アルバムの彼女たち",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "The Heroines in My Graduation Albums",
    "mal_title_ja": "卒業アルバムの彼女たち",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "The Heroines in My Graduation Albums"
+   ],
+   "note": null,
    "keys": [
     "sotsugyou album no kanojo tachi",
+    "sotsugyou album no kanojotachi",
     "the heroines in my graduation albums",
     "卒業アルハムの彼女たち"
    ]
@@ -103378,11 +105261,14 @@
    "mal_title_en": "Maison and the Man-Eating Apartment",
    "mal_title_ja": "人喰いマンションと大家のメゾン",
    "mal_synonyms": [],
-   "synonyms": [],
+   "synonyms": [
+    "Maison et l’appartement mangeur d’hommes"
+   ],
    "note": null,
    "keys": [
     "hitokui mansion to ooya no maison",
     "maison and the man eating apartment",
+    "maison et l appartement mangeur d hommes",
     "人喰いマンションと大家のメソン"
    ]
   },
@@ -103526,10 +105412,10 @@
    "medium": "manga",
    "anilist_id": 188919,
    "format": "MANGA",
-   "status": "plan_to_read",
-   "score": 0,
-   "volumes_read": 0,
-   "chapters_read": 0,
+   "status": "reading",
+   "score": 9,
+   "volumes_read": 1,
+   "chapters_read": 5,
    "start_date": null,
    "finish_date": null,
    "title_mal": "Asayake Refrain",
@@ -103594,7 +105480,7 @@
    "status": "reading",
    "score": 9,
    "volumes_read": 0,
-   "chapters_read": 75,
+   "chapters_read": 76,
    "start_date": "2026-07-15",
    "finish_date": null,
    "title_mal": "Yamero Suki ni Natteshimau",
@@ -104155,7 +106041,7 @@
    "status": "reading",
    "score": 9,
    "volumes_read": 0,
-   "chapters_read": 69,
+   "chapters_read": 83,
    "start_date": "2026-08-15",
    "finish_date": null,
    "title_mal": "Inuta-san",
@@ -104432,7 +106318,7 @@
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
-   "chapters_read": 36,
+   "chapters_read": 37,
    "start_date": "2026-07-16",
    "finish_date": null,
    "title_mal": "Osananananajimi",
@@ -104645,8 +106531,8 @@
   {
    "mal_id": 184083,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 196148,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -104654,9 +106540,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Tayutau Koi no Chirigiwa ni",
-   "title_romaji": null,
+   "title_romaji": "Tayutau Koi no Chirigiwa ni",
    "title_english": null,
-   "title_native": null,
+   "title_native": "たゆたう恋の散り際に",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "Wounds Shared Between Girls",
@@ -104664,11 +106550,18 @@
    "mal_synonyms": [
     "As Our Wavering Love Falls"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Wound Shared Between Girls",
+    "As The Wavering Love Falls",
+    "TayuKoi"
+   ],
+   "note": null,
    "keys": [
     "as our wavering love falls",
+    "as the wavering love falls",
+    "tayukoi",
     "tayutau koi no chirigiwa ni",
+    "wound shared between girls",
     "wounds shared between girls",
     "たゆたう恋の散り際に"
    ]
@@ -104949,8 +106842,8 @@
   {
    "mal_id": 184969,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 125171,
+   "format": "NOVEL",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -104958,18 +106851,22 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi",
-   "title_romaji": null,
+   "title_romaji": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister Kurashii",
    "title_english": null,
-   "title_native": null,
+   "title_native": "悪役令嬢の追放後！ 教会改革ごはんで悠々シスター暮らし",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
    "mal_title_ja": "悪役令嬢の追放後! 教会改革ごはんで悠々シスター暮らし",
    "mal_synonyms": [],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "The Banished Villainess! Living the Leisurely Life of a Nun Making Revolutionary Church Food"
+   ],
+   "note": null,
    "keys": [
     "akuyaku reijou no tsuihougo kyoukai kaikaku gohan de yuuyuu sister gurashi",
+    "akuyaku reijou no tsuihougo kyoukai kaikaku gohan de yuuyuu sister kurashii",
+    "the banished villainess living the leisurely life of a nun making revolutionary church food",
     "悪役令嬢の追放後 教会改革こはんて悠々シスター暮らし"
    ]
   },
@@ -105392,7 +107289,7 @@
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
-   "chapters_read": 16,
+   "chapters_read": 17,
    "start_date": "2026-09-05",
    "finish_date": null,
    "title_mal": "Hisentoushoku no Madougu Kenkyuuin, Jitsu wa Kikakugai no S-Rank Madoushi: Kinmu Jikangai ni Mukyuu de Seika wo Agetekita noni Munou to Iwarete Kubi ni Narimashita",
@@ -105468,6 +107365,33 @@
    ]
   },
   {
+   "mal_id": 188042,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "One Night Love Yuri Anthology",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "ワンナイトラブ百合アンソロジー",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "one night love yuri anthology",
+    "ワンナイトラフ百合アンソロシー"
+   ]
+  },
+  {
    "mal_id": 188079,
    "medium": "manga",
    "anilist_id": 199999,
@@ -105540,7 +107464,7 @@
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
-   "chapters_read": 23,
+   "chapters_read": 24,
    "start_date": "2026-08-19",
    "finish_date": null,
    "title_mal": "\"Kimi wo Aisuru Koto wa Nai\" to Itta Koori no Majutsushi-sama no Kataomoi Aite ga, Hensou shita Watashi Datta",
@@ -105596,7 +107520,7 @@
    "status": "reading",
    "score": 9,
    "volumes_read": 0,
-   "chapters_read": 44,
+   "chapters_read": 45,
    "start_date": "2026-07-03",
    "finish_date": null,
    "title_mal": "Haimiya-senpai wa Kowakute Kawaii",
@@ -106235,6 +108159,34 @@
    ]
   },
   {
+   "mal_id": 189598,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "reading",
+   "score": 9,
+   "volumes_read": 0,
+   "chapters_read": 11,
+   "start_date": "2026-12-11",
+   "finish_date": null,
+   "title_mal": "Ikemen Sugimasu Natsume-san",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Ms. Natsume Is Too Handsome",
+   "mal_title_ja": "イケメンすぎます棗さん",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "ikemen sugimasu natsume san",
+    "ms natsume is too handsome",
+    "イケメンすきます棗さん"
+   ]
+  },
+  {
    "mal_id": 189860,
    "medium": "manga",
    "anilist_id": 204912,
@@ -106242,7 +108194,7 @@
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
-   "chapters_read": 24,
+   "chapters_read": 25,
    "start_date": "2026-11-09",
    "finish_date": null,
    "title_mal": "Shima Rock",
@@ -106357,8 +108309,8 @@
   {
    "mal_id": 190050,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 194072,
+   "format": "MANGA",
    "status": "reading",
    "score": 9,
    "volumes_read": 0,
@@ -106366,21 +108318,30 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Kamoku dakedo Mechakucha Nori no Ii Kuroneko-chan",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Kamoku dakedo Mechakucha Nori no Ii Kuroneko-chan",
+   "title_english": "Kuroi-chan, The Untalkative But Upbeat Black Cat Girl",
+   "title_native": "寡黙だけどめちゃくちゃノリの良い黒猫ちゃん",
    "title_german": [],
    "de_sources": [],
-   "mal_title_en": "The Silent Black Cat That's Got Your Back",
+   "mal_title_en": "Kuroi-chan, the Untalkative but Upbeat Black Cat Girl",
    "mal_title_ja": "寡黙だけどめちゃくちゃノリの良い黒猫ちゃん",
    "mal_synonyms": [
-    "Taciturn but Absurdly Enthusiastic Black Cat-chan"
+    "Taciturn but Absurdly Enthusiastic Black Cat-chan",
+    "A Quiet but Extremely Cheerful Black Cat",
+    "The Silent Black Cat That's Got Your Back"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Taciturn But Absurdly Enthusiastic Black Cat–chan",
+    "The Quiet but Incredibly Spirited Black Cat Girl",
+    "A quiet but extremely cheerful black cat"
+   ],
+   "note": null,
    "keys": [
+    "a quiet but extremely cheerful black cat",
     "kamoku dakedo mechakucha nori no ii kuroneko chan",
+    "kuroi chan the untalkative but upbeat black cat girl",
     "taciturn but absurdly enthusiastic black cat chan",
+    "the quiet but incredibly spirited black cat girl",
     "the silent black cat that s got your back",
     "寡黙たけとめちゃくちゃノリの良い黒猫ちゃん"
    ]
@@ -106504,6 +108465,63 @@
     "tsuihou sareta seijo desu ga jitsu wa kunijuu kara aisare sugitete kowain desu kedo",
     "tsuihou sareta seijo desu ga jitsu wa kunijuu kara aisaresugitete kowain desu kedo",
     "追放された聖女てすか 実は国中から愛されすきてて怖いんてすけと"
+   ]
+  },
+  {
+   "mal_id": 190389,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Ikemen Sugimasu Natsume-san",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "イケメンすぎます棗さん",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "ikemen sugimasu natsume san",
+    "イケメンすきます棗さん"
+   ]
+  },
+  {
+   "mal_id": 190510,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Moyashimon+",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "もやしもん＋",
+   "mal_synonyms": [
+    "Moyashimon Plus"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "moyashimon",
+    "moyashimon plus",
+    "もやしもん"
    ]
   },
   {
@@ -107247,6 +109265,37 @@
    ]
   },
   {
+   "mal_id": 193341,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Asobi no Kankei",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Playful Relationships",
+   "mal_title_ja": "あそびのかんけい",
+   "mal_synonyms": [
+    "The Relationship of Play"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "asobi no kankei",
+    "playful relationships",
+    "the relationship of play",
+    "あそひのかんけい"
+   ]
+  },
+  {
    "mal_id": 193346,
    "medium": "manga",
    "anilist_id": 212342,
@@ -107272,6 +109321,33 @@
     "the fairy next to me",
     "tonari no yousei san",
     "となりの妖精さん"
+   ]
+  },
+  {
+   "mal_id": 193371,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Pairing Gear",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "ペアリングギア",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "pairing gear",
+    "ヘアリンクキア"
    ]
   },
   {
@@ -107978,7 +110054,7 @@
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
-   "chapters_read": 13,
+   "chapters_read": 14,
    "start_date": "2026-09-05",
    "finish_date": null,
    "title_mal": "Morino-san Darugaramu",
@@ -108120,9 +110196,9 @@
    "anilist_id": 216884,
    "format": "MANGA",
    "status": "reading",
-   "score": 8,
+   "score": 9,
    "volumes_read": 0,
-   "chapters_read": 12,
+   "chapters_read": 13,
    "start_date": "2026-09-22",
    "finish_date": null,
    "title_mal": "Evangeline wa Kutsu wo Haku",
@@ -108179,6 +110255,38 @@
    ]
   },
   {
+   "mal_id": 196717,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Asobi no Kankei",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "",
+   "mal_title_ja": "あそびのかんけい",
+   "mal_synonyms": [
+    "Playful Relationships",
+    "The Relationship of Play"
+   ],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "asobi no kankei",
+    "playful relationships",
+    "the relationship of play",
+    "あそひのかんけい"
+   ]
+  },
+  {
    "mal_id": 196788,
    "medium": "manga",
    "anilist_id": 217478,
@@ -108186,7 +110294,7 @@
    "status": "reading",
    "score": 9,
    "volumes_read": 0,
-   "chapters_read": 8,
+   "chapters_read": 9,
    "start_date": "2026-11-09",
    "finish_date": null,
    "title_mal": "Slap Shot Girls",
@@ -108571,8 +110679,8 @@
   {
    "mal_id": 198171,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 217296,
+   "format": "MANGA",
    "status": "plan_to_read",
    "score": 0,
    "volumes_read": 0,
@@ -108580,9 +110688,9 @@
    "start_date": null,
    "finish_date": null,
    "title_mal": "Yoru ni Himawari: Oneechan to Yankee-chan",
-   "title_romaji": null,
+   "title_romaji": "Yoru ni Himawari: Onee-chan to Yankee-chan",
    "title_english": null,
-   "title_native": null,
+   "title_native": "夜にひまわり～お姉ちゃんとヤンキーちゃん～",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "",
@@ -108590,10 +110698,13 @@
    "mal_synonyms": [
     "Sunflowers at Night: Big Sister and the Delinquent"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Sunflowers at Night: Big Sister and the Delinquent"
+   ],
+   "note": null,
    "keys": [
     "sunflowers at night big sister and the delinquent",
+    "yoru ni himawari onee chan to yankee chan",
     "yoru ni himawari oneechan to yankee chan",
     "夜にひまわり お姉ちゃんとヤンキーちゃん"
    ]
@@ -108660,8 +110771,8 @@
   {
    "mal_id": 198444,
    "medium": "manga",
-   "anilist_id": null,
-   "format": null,
+   "anilist_id": 217888,
+   "format": "MANGA",
    "status": "reading",
    "score": 8,
    "volumes_read": 0,
@@ -108669,9 +110780,9 @@
    "start_date": "2026-12-03",
    "finish_date": null,
    "title_mal": "Metsubou Kokka no Yarinaoshi: Kyou kara Hajimeru Gunshi Seikatsu",
-   "title_romaji": null,
-   "title_english": null,
-   "title_native": null,
+   "title_romaji": "Metsubou Kokka no Yarinaoshi: Kyou kara Hajimeru Gunshi Seikatsu",
+   "title_english": "A Strategist’s Second Chance to Save His Fallen Nation",
+   "title_native": "滅亡国家のやり直し 今日から始める軍師生活",
    "title_german": [],
    "de_sources": [],
    "mal_title_en": "A Strategist's Second Chance to Save His Fallen Nation",
@@ -108679,8 +110790,10 @@
    "mal_synonyms": [
     "Second Chance to Save My Fallen Nation"
    ],
-   "synonyms": [],
-   "note": "unmapped (kein AniList-Treffer)",
+   "synonyms": [
+    "Second Chance to Save My Fallen Nation"
+   ],
+   "note": null,
    "keys": [
     "a strategist s second chance to save his fallen nation",
     "metsubou kokka no yarinaoshi kyou kara hajimeru gunshi seikatsu",
@@ -108691,6 +110804,39 @@
   {
    "mal_id": 198475,
    "medium": "manga",
+   "anilist_id": 220723,
+   "format": "MANGA",
+   "status": "plan_to_read",
+   "score": 0,
+   "volumes_read": 0,
+   "chapters_read": 0,
+   "start_date": null,
+   "finish_date": null,
+   "title_mal": "Kuru Hi mo Neko Me~waku",
+   "title_romaji": "Kuru Hi mo Neko Me~waku",
+   "title_english": null,
+   "title_native": "来る日もねこめ~わく",
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Yuriko in Cat's Planet",
+   "mal_title_ja": "来る日もねこめ～わく",
+   "mal_synonyms": [
+    "Kuru Hi mo Neko Meiwaku"
+   ],
+   "synonyms": [
+    "Yuriko in Cat's Planet"
+   ],
+   "note": null,
+   "keys": [
+    "kuru hi mo neko me waku",
+    "kuru hi mo neko meiwaku",
+    "yuriko in cat s planet",
+    "来る日もねこめ わく"
+   ]
+  },
+  {
+   "mal_id": 198604,
+   "medium": "manga",
    "anilist_id": null,
    "format": null,
    "status": "plan_to_read",
@@ -108699,24 +110845,77 @@
    "chapters_read": 0,
    "start_date": null,
    "finish_date": null,
-   "title_mal": "Kuru Hi mo Neko Me~waku",
+   "title_mal": "Sekigan Sekiwan Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai dake nanoni",
    "title_romaji": null,
    "title_english": null,
    "title_native": null,
    "title_german": [],
    "de_sources": [],
-   "mal_title_en": "Yuriko in Cat's Planet",
-   "mal_title_ja": "来る日もねこめ～わく",
-   "mal_synonyms": [
-    "Kuru Hi mo Neko Meiwaku"
-   ],
+   "mal_title_en": "The One-Eyed, One-Armed, One-Legged Sorcerer",
+   "mal_title_ja": "隻眼・隻腕・隻脚の魔術師〜森の小屋に籠っていたら早2000年。気づけば魔神と呼ばれていた。僕はただ魔術の探求をしたいだけなのに",
+   "mal_synonyms": [],
    "synonyms": [],
    "note": "unmapped (kein AniList-Treffer)",
    "keys": [
-    "kuru hi mo neko me waku",
-    "kuru hi mo neko meiwaku",
-    "yuriko in cat s planet",
-    "来る日もねこめ わく"
+    "sekigan sekiwan sekkyaku no majutsushi mori no koya ni komotteitara haya 2000 nen kizukeba majin to yobareteita boku wa tada majutsu no tankyuu wo shitai dake nanoni",
+    "the one eyed one armed one legged sorcerer",
+    "隻眼 隻腕 隻脚の魔術師 森の小屋に籠っていたら早2000年 気つけは魔神と呼はれていた 僕はたた魔術の探求をしたいたけなのに"
+   ]
+  },
+  {
+   "mal_id": 198625,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "reading",
+   "score": 9,
+   "volumes_read": 0,
+   "chapters_read": 14,
+   "start_date": "2026-12-12",
+   "finish_date": null,
+   "title_mal": "Toutoi 5-saijitachi ga Watashi ni Kekkon Aite wo Assen shitekimasu: Suterare Reijou no Watashi ni Shoukai sareta no wa Nanto Saishou Hosa",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Matchmade by Minis: These Toddlers Set Me Up with the Prime Minister's Aide!",
+   "mal_title_ja": "尊い5歳児たちが私に結婚相手を斡旋してきます～捨てられ令嬢の私に紹介されたのはなんと宰相補佐～",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "matchmade by minis these toddlers set me up with the prime minister s aide",
+    "toutoi 5 saijitachi ga watashi ni kekkon aite wo assen shitekimasu suterare reijou no watashi ni shoukai sareta no wa nanto saishou hosa",
+    "尊い5歳児たちか私に結婚相手を斡旋してきます 捨てられ令嬢の私に紹介されたのはなんと宰相補佐"
+   ]
+  },
+  {
+   "mal_id": 198649,
+   "medium": "manga",
+   "anilist_id": null,
+   "format": null,
+   "status": "reading",
+   "score": 8,
+   "volumes_read": 0,
+   "chapters_read": 1,
+   "start_date": "2026-12-11",
+   "finish_date": null,
+   "title_mal": "Oka-Love: Okano Hasuna no Lovely Life",
+   "title_romaji": null,
+   "title_english": null,
+   "title_native": null,
+   "title_german": [],
+   "de_sources": [],
+   "mal_title_en": "Oka-Love: Hasuna Okano's Lovely Life",
+   "mal_title_ja": "岡ラブ～岡野蓮奈のラブリーライフ～",
+   "mal_synonyms": [],
+   "synonyms": [],
+   "note": "unmapped (kein AniList-Treffer)",
+   "keys": [
+    "oka love hasuna okano s lovely life",
+    "oka love okano hasuna no lovely life",
+    "岡ラフ 岡野蓮奈のラフリーライフ"
    ]
   }
  ]
