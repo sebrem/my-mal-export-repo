@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T17:02:18.029627+00:00",
+ "generated_at": "2026-12-14T22:42:23.471350+00:00",
  "note": "Vorfilter fuer Abo-Discovery-Check (20./Monat). Fund != Empfehlung: Kandidaten vom Agenten verifizieren (Doppelkauf-Check-Sequenz + MAL-Lesestand nach Format-Lesarten). already_tracked nicht als Neufund melden (Status-Drift pruefen). mp_noise ignorieren.",
  "counts": {
-  "candidates": 114,
-  "already_tracked": 45,
+  "candidates": 113,
+  "already_tracked": 46,
   "mp_noise": 3
  },
  "candidates": {
@@ -1324,18 +1324,6 @@
     "mal_score": null
    },
    {
-    "title": "[jnc] What's with the Bag, Kamiyama-san? (Manga)",
-    "title_id": "what-s-with-the-bag-kamiyama-san-manga",
-    "title_url": "https://j-novel.club/series/what-s-with-the-bag-kamiyama-san-manga",
-    "platform": "jnc",
-    "patterns": [
-     "Food/Slow-Life"
-    ],
-    "mal_id": null,
-    "mal_status": null,
-    "mal_score": null
-   },
-   {
     "title": "[jnc_nina] 7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy! (Light Novel)",
     "title_id": "7th-time-loop-the-villainess-enjoys-a-carefree-life-married-to-her-worst-enemy-light-novel",
     "title_url": "https://j-novel.club/series/7th-time-loop-the-villainess-enjoys-a-carefree-life-married-to-her-worst-enemy-light-novel",
@@ -1934,6 +1922,18 @@
     "Kreaturen/Fantasy"
    ],
    "mal_id": 174676,
+   "mal_status": "plan_to_read",
+   "mal_score": 0
+  },
+  {
+   "title": "[jnc] What's with the Bag, Kamiyama-san? (Manga)",
+   "title_id": "what-s-with-the-bag-kamiyama-san-manga",
+   "title_url": "https://j-novel.club/series/what-s-with-the-bag-kamiyama-san-manga",
+   "platform": "jnc",
+   "patterns": [
+    "Food/Slow-Life"
+   ],
+   "mal_id": 139352,
    "mal_status": "plan_to_read",
    "mal_score": 0
   },

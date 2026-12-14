@@ -589,15 +589,7 @@
  "black-summoner-manga": {
   "library": false,
   "library_vols": [],
-  "prepub_active": [
-   {
-    "number": 24,
-    "prepub_expiry": "2027-01-15",
-    "publishing": "2026-12-09T18:00:00Z",
-    "readerStreamingEnabled": false,
-    "title": "Black Summoner (Manga) Volume 24"
-   }
-  ],
+  "prepub_active": [],
   "status": "DEFAULT",
   "title": "Black Summoner (Manga)"
  },
@@ -1014,8 +1006,11 @@
   "title": "Did I Seriously Just Get Reincarnated as My Gag Character?!"
  },
  "did-i-seriously-just-get-reincarnated-as-my-gag-character-manga": {
-  "library": false,
-  "library_vols": [],
+  "library": true,
+  "library_vols": [
+   1,
+   2
+  ],
   "prepub_active": [],
   "status": "DEFAULT",
   "title": "Did I Seriously Just Get Reincarnated as My Gag Character?! (Manga)"
@@ -1168,7 +1163,15 @@
  "even-exiled-she-s-still-the-beloved-saint-st-evelyn-s-weird-and-wonderful-friends-manga": {
   "library": false,
   "library_vols": [],
-  "prepub_active": [],
+  "prepub_active": [
+   {
+    "number": 5,
+    "prepub_expiry": "2027-03-15",
+    "publishing": "2027-02-24T17:00:00Z",
+    "readerStreamingEnabled": false,
+    "title": "Even Exiled, She's Still the Beloved Saint! St. Evelyn's Weird and Wonderful Friends (Manga) Volume 5"
+   }
+  ],
   "status": "DEFAULT",
   "title": "Even Exiled, She's Still the Beloved Saint! St. Evelyn's Weird and Wonderful Friends (Manga)"
  },
@@ -2173,6 +2176,13 @@
     "publishing": "2026-12-15T06:00:00Z",
     "readerStreamingEnabled": false,
     "title": "Isekai Tensei: Recruited to Another World Volume 15"
+   },
+   {
+    "number": 16,
+    "prepub_expiry": "2027-05-17",
+    "publishing": "2027-04-27T05:00:00Z",
+    "readerStreamingEnabled": false,
+    "title": "Isekai Tensei: Recruited to Another World Volume 16"
    }
   ],
   "status": "DEFAULT",
@@ -2479,6 +2489,13 @@
     "publishing": "2026-12-28T06:00:00Z",
     "readerStreamingEnabled": false,
     "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid: Volume 5"
+   },
+   {
+    "number": 6,
+    "prepub_expiry": "2027-05-17",
+    "publishing": "2027-04-12T05:00:00Z",
+    "readerStreamingEnabled": false,
+    "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid: Volume 6"
    }
   ],
   "status": "DEFAULT",
@@ -2487,7 +2504,15 @@
  "looks-like-a-job-for-a-maid-the-tales-of-a-dismissed-supermaid-manga": {
   "library": false,
   "library_vols": [],
-  "prepub_active": [],
+  "prepub_active": [
+   {
+    "number": 7,
+    "prepub_expiry": "2027-03-15",
+    "publishing": "2027-02-24T15:00:00Z",
+    "readerStreamingEnabled": false,
+    "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid (Manga) Volume 7"
+   }
+  ],
   "status": "DEFAULT",
   "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid (Manga)"
  },
@@ -2701,7 +2726,15 @@
    2,
    3
   ],
-  "prepub_active": [],
+  "prepub_active": [
+   {
+    "number": 14,
+    "prepub_expiry": "2027-07-15",
+    "publishing": "2027-06-10T05:00:00Z",
+    "readerStreamingEnabled": false,
+    "title": "Min-Maxing My TRPG Build in Another World: Volume 11 Canto II"
+   }
+  ],
   "status": "DEFAULT",
   "title": "Min-Maxing My TRPG Build in Another World"
  },
@@ -2859,8 +2892,12 @@
   "title": "My Fiancé Cheated, But a New Love Rings! (Manga)"
  },
  "my-friend-s-little-sister-has-it-in-for-me": {
-  "library": false,
-  "library_vols": [],
+  "library": true,
+  "library_vols": [
+   1,
+   2,
+   3
+  ],
   "prepub_active": [],
   "status": "DEFAULT",
   "title": "My Friend's Little Sister Has It In for Me!"
@@ -2984,15 +3021,7 @@
  "nia-liston-the-merciless-maiden": {
   "library": false,
   "library_vols": [],
-  "prepub_active": [
-   {
-    "number": 11,
-    "prepub_expiry": "2027-01-15",
-    "publishing": "2026-12-09T06:00:00Z",
-    "readerStreamingEnabled": false,
-    "title": "Nia Liston: The Merciless Maiden Volume 11"
-   }
-  ],
+  "prepub_active": [],
   "status": "DEFAULT",
   "title": "Nia Liston: The Merciless Maiden"
  },
@@ -3311,15 +3340,7 @@
  "reborn-to-reign-imposing-my-rules-with-my-mastery-of-magic": {
   "library": false,
   "library_vols": [],
-  "prepub_active": [
-   {
-    "number": 2,
-    "prepub_expiry": "2027-01-15",
-    "publishing": "2026-12-11T06:00:00Z",
-    "readerStreamingEnabled": false,
-    "title": "Reborn to Reign: Imposing My Rules with My Mastery of Magic Volume 2"
-   }
-  ],
+  "prepub_active": [],
   "status": "DEFAULT",
   "title": "Reborn to Reign: Imposing My Rules with My Mastery of Magic"
  },
@@ -3381,8 +3402,12 @@
   "title": "Record of Wortenia War"
  },
  "record-of-wortenia-war-manga": {
-  "library": false,
-  "library_vols": [],
+  "library": true,
+  "library_vols": [
+   1,
+   2,
+   3
+  ],
   "prepub_active": [],
   "status": "DEFAULT",
   "title": "Record of Wortenia War (Manga)"
@@ -3642,8 +3667,11 @@
   "title": "Shannon Wants to Die!"
  },
  "she-s-the-cutest-but-we-re-just-friends": {
-  "library": false,
-  "library_vols": [],
+  "library": true,
+  "library_vols": [
+   1,
+   2
+  ],
   "prepub_active": [],
   "status": "COMPLETE",
   "title": "She's the Cutest... But We're Just Friends!"
@@ -4100,7 +4128,15 @@
  "the-coppersmith-s-bride": {
   "library": false,
   "library_vols": [],
-  "prepub_active": [],
+  "prepub_active": [
+   {
+    "number": 8,
+    "prepub_expiry": "2027-03-15",
+    "publishing": "2027-02-24T21:00:00Z",
+    "readerStreamingEnabled": false,
+    "title": "The Coppersmith's Bride: Volume 8"
+   }
+  ],
   "status": "DEFAULT",
   "title": "The Coppersmith's Bride"
  },
@@ -4345,15 +4381,7 @@
  "the-frontier-lord-begins-with-zero-subjects-tales-of-blue-dias-and-the-beastkin-alna": {
   "library": false,
   "library_vols": [],
-  "prepub_active": [
-   {
-    "number": 14,
-    "prepub_expiry": "2027-01-15",
-    "publishing": "2026-12-09T17:00:00Z",
-    "readerStreamingEnabled": false,
-    "title": "The Frontier Lord Begins with Zero Subjects (Manga): Tales of Blue Dias and the Onikin Alna: Volume 14"
-   }
-  ],
+  "prepub_active": [],
   "status": "DEFAULT",
   "title": "The Frontier Lord Begins with Zero Subjects (Manga): Tales of Blue Dias and the Onikin Alna"
  },
@@ -4854,6 +4882,13 @@
     "publishing": "2026-12-28T06:00:00Z",
     "readerStreamingEnabled": false,
     "title": "The Tiny Witch from the Deep Woods: Volume 6"
+   },
+   {
+    "number": 7,
+    "prepub_expiry": "2027-04-15",
+    "publishing": "2027-04-02T05:00:00Z",
+    "readerStreamingEnabled": false,
+    "title": "The Tiny Witch from the Deep Woods: Volume 7"
    }
   ],
   "status": "DEFAULT",
@@ -4863,13 +4898,6 @@
   "library": false,
   "library_vols": [],
   "prepub_active": [
-   {
-    "number": 9,
-    "prepub_expiry": "2027-01-15",
-    "publishing": "2026-12-11T06:00:00Z",
-    "readerStreamingEnabled": false,
-    "title": "The Trials and Tribulations of My Next Life as a Noblewoman: Volume 5 Part 2"
-   },
    {
     "number": 10,
     "prepub_expiry": "2027-04-15",

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T17:01:55+00:00",
+ "generated_at": "2026-12-14T22:42:09+00:00",
  "counts": {
-  "NUR-PP": 310,
+  "NUR-PP": 307,
   "KONFLIKT": 4,
-  "START_OK": 159,
-  "LUECKE": 75,
+  "START_OK": 163,
+  "LUECKE": 74,
   "FORTSETZUNG": 6
  },
  "note": "JNC-Anschluss-Klassifikation (START_OK/FORTSETZUNG/KONFLIKT/LUECKE/NUR-PP); KONFLIKT = Abo-Baende content-gleich bereits besessen - nie als 'jetzt lesbar' melden; Einheit = Volume; Fund != Empfehlung. Seit v2 (17.11.): Nina-Serien mit Key 'nina:<slug>', platform jnc_nina, Pre-Pub-Abo ohne Backlist-Library.",
@@ -825,19 +825,12 @@
   },
   "black-summoner-manga": {
    "title": "Black Summoner (Manga)",
-   "klassifikation": "LUECKE",
+   "klassifikation": "NUR-PP",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": [],
-   "lib_vols": [],
-   "pp_vols": [
-    24
-   ],
-   "own_vols": [],
-   "mal_volumes_read": 0,
-   "overlap": []
+   "eilt": []
   },
   "blade-bastard": {
    "title": "BLADE & BASTARD",
@@ -1390,12 +1383,20 @@
   },
   "did-i-seriously-just-get-reincarnated-as-my-gag-character-manga": {
    "title": "Did I Seriously Just Get Reincarnated as My Gag Character?! (Manga)",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "START_OK",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [
+    1,
+    2
+   ],
+   "pp_vols": [],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "dimension-wave": {
    "title": "Dimension Wave",
@@ -1587,12 +1588,19 @@
   },
   "even-exiled-she-s-still-the-beloved-saint-st-evelyn-s-weird-and-wonderful-friends-manga": {
    "title": "Even Exiled, She's Still the Beloved Saint! St. Evelyn's Weird and Wonderful Friends (Manga)",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "LUECKE",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    5
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "exp-is-golden": {
    "title": "EXP Is Golden",
@@ -2854,7 +2862,8 @@
     3
    ],
    "pp_vols": [
-    15
+    15,
+    16
    ],
    "own_vols": [],
    "mal_volumes_read": 0,
@@ -3217,7 +3226,8 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    5
+    5,
+    6
    ],
    "own_vols": [],
    "mal_volumes_read": 0,
@@ -3225,12 +3235,19 @@
   },
   "looks-like-a-job-for-a-maid-the-tales-of-a-dismissed-supermaid-manga": {
    "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid (Manga)",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "LUECKE",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    7
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "lucia-and-the-loom-weaving-her-way-to-happiness": {
    "title": "Lucia and the Loom: Weaving Her Way to Happiness",
@@ -3516,7 +3533,9 @@
     2,
     3
    ],
-   "pp_vols": [],
+   "pp_vols": [
+    14
+   ],
    "own_vols": [],
    "mal_volumes_read": 0,
    "overlap": []
@@ -3736,12 +3755,21 @@
   },
   "my-friend-s-little-sister-has-it-in-for-me": {
    "title": "My Friend's Little Sister Has It In for Me!",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "START_OK",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [
+    1,
+    2,
+    3
+   ],
+   "pp_vols": [],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "my-instant-death-ability-is-so-overpowered-no-one-in-this-other-world-stands-a-chance-against-me": {
    "title": "My Instant Death Ability Is So Overpowered, No One in This Other World Stands a Chance Against Me!",
@@ -3899,19 +3927,12 @@
   },
   "nia-liston-the-merciless-maiden": {
    "title": "Nia Liston: The Merciless Maiden",
-   "klassifikation": "LUECKE",
+   "klassifikation": "NUR-PP",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": [],
-   "lib_vols": [],
-   "pp_vols": [
-    11
-   ],
-   "own_vols": [],
-   "mal_volumes_read": 0,
-   "overlap": []
+   "eilt": []
   },
   "no-one-gets-past-this-gatekeeper-the-unwanted-warrior-guards-his-new-post": {
    "title": "No One Gets Past This Gatekeeper: The Unwanted Warrior Guards His New Post",
@@ -4314,19 +4335,12 @@
   },
   "reborn-to-reign-imposing-my-rules-with-my-mastery-of-magic": {
    "title": "Reborn to Reign: Imposing My Rules with My Mastery of Magic",
-   "klassifikation": "LUECKE",
+   "klassifikation": "NUR-PP",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": [],
-   "lib_vols": [],
-   "pp_vols": [
-    2
-   ],
-   "own_vols": [],
-   "mal_volumes_read": 0,
-   "overlap": []
+   "eilt": []
   },
   "rebuild-world": {
    "title": "Rebuild World",
@@ -4390,12 +4404,21 @@
   },
   "record-of-wortenia-war-manga": {
    "title": "Record of Wortenia War (Manga)",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "START_OK",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [
+    1,
+    2,
+    3
+   ],
+   "pp_vols": [],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "redefining-the-meta-at-vrmmo-academy": {
    "title": "Redefining the META at VRMMO Academy",
@@ -4733,12 +4756,20 @@
   },
   "she-s-the-cutest-but-we-re-just-friends": {
    "title": "She's the Cutest... But We're Just Friends!",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "START_OK",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [
+    1,
+    2
+   ],
+   "pp_vols": [],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "shut-in-savior-sent-to-another-world-with-my-house-manga": {
    "title": "Shut-in Savior: Sent to Another World with My House! (Manga)",
@@ -5320,12 +5351,19 @@
   },
   "the-coppersmith-s-bride": {
    "title": "The Coppersmith's Bride",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "LUECKE",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    8
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "the-countess-is-a-coward-no-more-this-reincarnated-witch-just-wants-a-break": {
    "title": "The Countess Is a Coward No More! This Reincarnated Witch Just Wants a Break",
@@ -5619,19 +5657,12 @@
   },
   "the-frontier-lord-begins-with-zero-subjects-tales-of-blue-dias-and-the-beastkin-alna": {
    "title": "The Frontier Lord Begins with Zero Subjects (Manga): Tales of Blue Dias and the Onikin Alna",
-   "klassifikation": "LUECKE",
+   "klassifikation": "NUR-PP",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": [],
-   "lib_vols": [],
-   "pp_vols": [
-    14
-   ],
-   "own_vols": [],
-   "mal_volumes_read": 0,
-   "overlap": []
+   "eilt": []
   },
   "the-game-master-has-logged-into-a-different-world": {
    "title": "The Game Master Has Logged In to Another World",
@@ -6289,7 +6320,8 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    6
+    6,
+    7
    ],
    "own_vols": [],
    "mal_volumes_read": 0,
@@ -6305,7 +6337,6 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    9,
     10
    ],
    "own_vols": [],
