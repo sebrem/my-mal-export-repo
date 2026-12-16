@@ -61,8 +61,8 @@ jobs:
             rm -f "$ndjson"
           }
 
-          fetch_list anime ',num_episodes,alternative_titles{en,ja,synonyms}'
-          fetch_list manga ',num_chapters,num_volumes,alternative_titles{en,ja,synonyms}'
+          fetch_list anime ',num_episodes,media_type,alternative_titles{en,ja,synonyms}'
+          fetch_list manga ',num_chapters,num_volumes,media_type,alternative_titles{en,ja,synonyms}'
 
       - name: Slim-Indexe erzeugen (MAL, Session-Schutz 02.11.2026)
         run: python3 scripts/make_indexes.py --mal

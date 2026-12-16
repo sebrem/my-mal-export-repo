@@ -13,7 +13,8 @@ id/Titel/Status/Score bzw. verdict/Anbieter – dafuer dienen diese Indexe.
 Erzeugt (jeweils im Repo-Root, neben den Quelldateien):
 - aus mal_anime.json / mal_manga.json:
     mal_anime_index.json / mal_manga_index.json
-    Eintraege: id, title, status, score, progress (Ep./Kap.), updated_at
+    Eintraege: id, title, status, score, progress (Ep./Kap.), updated_at,
+    media_type
 - aus streaming_rollcheck.json:
     streaming_rollcheck_index.json
       entries[<mal_id>] = {title, mal_status, checked_at, verdict,
@@ -126,6 +127,10 @@ def mal_index(kind):
             # Einheit = Volume; progress = Kapitel ist dafuer unbrauchbar).
             "volumes": ls.get("num_volumes_read"),
             "updated_at": ls.get("updated_at"),
+            # media_type (tv/movie/ova/... bzw. manga/novel/one_shot/...):
+            # ab MAL-Export mit media_type im fields-Param; bei aelteren
+            # Exporten null. Trennt z. B. Manga vs. Light-Novel in mal_manga.json.
+            "media_type": item.get("media_type"),
         })
     out = {
         "generated_at": data.get("generated_at"),
