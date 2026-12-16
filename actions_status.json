@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:00:07.685571+00:00",
+  "generated_at": "2026-12-16T21:14:17.843476+00:00",
   "ok": false,
   "grace_hours": 4,
   "late_alarm_hours": 8,
@@ -30,8 +30,8 @@
     },
     {
       "name": "Verlags-Announcements",
-      "status": "waiting",
-      "detail": "kein Run seit erwartetem Termin, Jitter-Fenster offen bis 2026-12-16T13:47:00+00:00",
+      "status": "late",
+      "detail": "Erfolg 2026-12-16T16:19:56Z (Run 49844553992), aber 10.5h nach Termin 2026-12-16T05:47:00+00:00 (Schwelle 8h)",
       "expected": "2026-12-16T05:47:00+00:00"
     },
     {
@@ -42,8 +42,8 @@
     },
     {
       "name": "Streaming Rollcheck",
-      "status": "waiting",
-      "detail": "kein Run seit erwartetem Termin, Jitter-Fenster offen bis 2026-12-16T11:17:00+00:00",
+      "status": "late",
+      "detail": "Erfolg 2026-12-16T14:22:57Z (Run 49818806497), aber 11.1h nach Termin 2026-12-16T03:17:00+00:00 (Schwelle 8h)",
       "expected": "2026-12-16T03:17:00+00:00"
     },
     {
@@ -61,8 +61,8 @@
     {
       "name": "Anime2You Feed Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-12-16T02:30:58Z (Run 49702198880), aber 20.0h nach Termin 2026-12-15T06:30:00+00:00 (Schwelle 8h)",
-      "expected": "2026-12-15T06:30:00+00:00"
+      "detail": "Erfolg 2026-12-16T17:27:38Z (Run 49859351533), aber 11.0h nach Termin 2026-12-16T06:30:00+00:00 (Schwelle 8h)",
+      "expected": "2026-12-16T06:30:00+00:00"
     },
     {
       "name": "DE-License-Check",
