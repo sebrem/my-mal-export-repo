@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T22:42:09+00:00",
+ "generated_at": "2026-12-18T10:57:18+00:00",
  "counts": {
-  "NUR-PP": 307,
+  "NUR-PP": 306,
   "KONFLIKT": 4,
-  "START_OK": 163,
-  "LUECKE": 74,
+  "START_OK": 165,
+  "LUECKE": 76,
   "FORTSETZUNG": 6
  },
  "note": "JNC-Anschluss-Klassifikation (START_OK/FORTSETZUNG/KONFLIKT/LUECKE/NUR-PP); KONFLIKT = Abo-Baende content-gleich bereits besessen - nie als 'jetzt lesbar' melden; Einheit = Volume; Fund != Empfehlung. Seit v2 (17.11.): Nina-Serien mit Key 'nina:<slug>', platform jnc_nina, Pre-Pub-Abo ohne Backlist-Library.",
@@ -464,7 +464,9 @@
     2,
     3
    ],
-   "pp_vols": [],
+   "pp_vols": [
+    22
+   ],
    "own_vols": [],
    "mal_volumes_read": 0,
    "overlap": []
@@ -653,19 +655,12 @@
   },
   "ascendance-of-a-bookworm-manga": {
    "title": "Ascendance of a Bookworm (Manga)",
-   "klassifikation": "LUECKE",
+   "klassifikation": "NUR-PP",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": [],
-   "lib_vols": [],
-   "pp_vols": [
-    107
-   ],
-   "own_vols": [],
-   "mal_volumes_read": 0,
-   "overlap": []
+   "eilt": []
   },
   "ascendance-of-a-bookworm-royal-academy-stories-first-year": {
    "title": "Ascendance of a Bookworm: Royal Academy Stories - First Year",
@@ -796,12 +791,19 @@
   },
   "bibliophile-princess-manga": {
    "title": "Bibliophile Princess (Manga)",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "LUECKE",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    11
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "black-summoner": {
    "title": "Black Summoner",
@@ -1056,7 +1058,6 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    13,
     14
    ],
    "own_vols": [],
@@ -1804,19 +1805,12 @@
   },
   "forget-being-the-villainess-i-want-to-be-an-adventurer-manga": {
    "title": "Forget Being the Villainess, I Want to Be an Adventurer! (Manga)",
-   "klassifikation": "LUECKE",
+   "klassifikation": "NUR-PP",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": [],
-   "lib_vols": [],
-   "pp_vols": [
-    6
-   ],
-   "own_vols": [],
-   "mal_volumes_read": 0,
-   "overlap": []
+   "eilt": []
   },
   "formerly-the-fallen-daughter-of-the-duke": {
    "title": "Formerly, the Fallen Daughter of the Duke",
@@ -2705,12 +2699,19 @@
   },
   "in-another-world-with-household-spells": {
    "title": "In Another World with Household Spells",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "LUECKE",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
-   "eilt": []
+   "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    7
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": []
   },
   "in-another-world-with-my-smartphone": {
    "title": "In Another World With My Smartphone",
@@ -2725,7 +2726,9 @@
     2,
     3
    ],
-   "pp_vols": [],
+   "pp_vols": [
+    32
+   ],
    "own_vols": [],
    "mal_volumes_read": 0,
    "overlap": []
@@ -2862,7 +2865,6 @@
     3
    ],
    "pp_vols": [
-    15,
     16
    ],
    "own_vols": [],
@@ -4274,7 +4276,6 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    3,
     4
    ],
    "own_vols": [],
@@ -4395,7 +4396,6 @@
     3
    ],
    "pp_vols": [
-    31,
     32
    ],
    "own_vols": [],
@@ -4552,7 +4552,6 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    7,
     8
    ],
    "own_vols": [],
@@ -5732,9 +5731,7 @@
     2,
     3
    ],
-   "pp_vols": [
-    20
-   ],
+   "pp_vols": [],
    "own_vols": [],
    "mal_volumes_read": 0,
    "overlap": []
@@ -6441,7 +6438,8 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    3
+    3,
+    4
    ],
    "own_vols": [],
    "mal_volumes_read": 0,
@@ -7166,6 +7164,16 @@
    "overlap": [],
    "platform": "jnc_nina"
   },
+  "nina:dem-mond-das-gift-der-nacht-die-medizin": {
+   "title": "Dem Mond das Gift, der Nacht die Medizin",
+   "klassifikation": "NUR-PP",
+   "mal_id": null,
+   "mal_status": null,
+   "own_platform": null,
+   "own_edition": null,
+   "eilt": [],
+   "platform": "jnc_nina"
+  },
   "nina:der-yakuza-ist-ein-papa": {
    "title": "Der Yakuza ist ein Papa und ...",
    "klassifikation": "NUR-PP",
@@ -7186,7 +7194,8 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    6
+    6,
+    7
    ],
    "own_vols": [],
    "mal_volumes_read": 0,
@@ -7327,6 +7336,24 @@
    "eilt": [],
    "platform": "jnc_nina"
   },
+  "nina:makeine-too-many-loosing-heroines-light-novel": {
+   "title": "Makeine: Too Many Loosing Heroines!",
+   "klassifikation": "START_OK",
+   "mal_id": null,
+   "mal_status": null,
+   "own_platform": null,
+   "own_edition": null,
+   "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    1,
+    2
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": [],
+   "platform": "jnc_nina"
+  },
   "nina:mushoku-tensei-in-dieser-welt-mach-ich-alles-anders": {
    "title": "Mushoku Tensei: In dieser Welt mach ich alles anders",
    "klassifikation": "NUR-PP",
@@ -7359,12 +7386,19 @@
   },
   "nina:reincarnated-as-a-sword-another-wish-manga": {
    "title": "Reincarnated as a Sword: Another Wish (Manga)",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "LUECKE",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
    "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    3
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": [],
    "platform": "jnc_nina"
   },
   "nina:roll-over-and-die-i-will-fight-for-an-ordinary-life-with-my-love-and-cursed-sword-manga": {
@@ -7461,6 +7495,24 @@
    "eilt": [],
    "platform": "jnc_nina"
   },
+  "nina:the-holy-grail-of-eris-light-novel": {
+   "title": "The Holy Grail of Eris (Light Novel)",
+   "klassifikation": "START_OK",
+   "mal_id": null,
+   "mal_status": null,
+   "own_platform": null,
+   "own_edition": null,
+   "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    1,
+    2
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": [],
+   "platform": "jnc_nina"
+  },
   "nina:the-too-perfect-saint-tossed-aside-by-my-fianc-and-sold-to-another-kingdom-manga": {
    "title": "The Too-Perfect Saint: Tossed Aside by My Fiancé and Sold to Another Kingdom (Manga)",
    "klassifikation": "NUR-PP",
@@ -7491,7 +7543,8 @@
    "eilt": [],
    "lib_vols": [],
    "pp_vols": [
-    5
+    5,
+    6
    ],
    "own_vols": [],
    "mal_volumes_read": 0,
@@ -7530,12 +7583,19 @@
   },
   "nina:vom-yakuza-zur-villainess-wiedergeboren-in-einem-otome-game-manga": {
    "title": "Vom Yakuza zur Villainess: Wiedergeboren in einem Otome-Game (Manga)",
-   "klassifikation": "NUR-PP",
+   "klassifikation": "LUECKE",
    "mal_id": null,
    "mal_status": null,
    "own_platform": null,
    "own_edition": null,
    "eilt": [],
+   "lib_vols": [],
+   "pp_vols": [
+    4
+   ],
+   "own_vols": [],
+   "mal_volumes_read": 0,
+   "overlap": [],
    "platform": "jnc_nina"
   },
   "nina:your-forma": {

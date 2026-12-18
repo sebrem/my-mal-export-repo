@@ -1,68 +1,1543 @@
 {
- "run_at": "2026-12-14T22:40:58Z",
+ "run_at": "2026-12-18T10:55:48Z",
  "mangaplaza": {
   "new": {},
   "removed": [],
   "changed": {}
  },
  "jnc": {
-  "new": {},
+  "new": {
+   "[jnc_nina] Dem Mond das Gift, der Nacht die Medizin": {
+    "slug": "dem-mond-das-gift-der-nacht-die-medizin",
+    "status": "DEFAULT",
+    "type": "NOVEL",
+    "tags": [
+     "Arzt",
+     "Assassine",
+     "Drama",
+     "Fantasy",
+     "Liebe",
+     "Prinzessin",
+     "Romance",
+     "Shonen",
+     "Yuri"
+    ],
+    "imprint": null
+   },
+   "[jnc_nina] Makeine: Too Many Loosing Heroines!": {
+    "slug": "makeine-too-many-loosing-heroines-light-novel",
+    "status": "DEFAULT",
+    "type": "NOVEL",
+    "tags": [
+     "Anime",
+     "Drama",
+     "Liebe",
+     "RomCom",
+     "Romance",
+     "Schule",
+     "Shonen"
+    ],
+    "imprint": null
+   },
+   "[jnc_nina] The Holy Grail of Eris (Light Novel)": {
+    "slug": "the-holy-grail-of-eris-light-novel",
+    "status": "DEFAULT",
+    "type": "NOVEL",
+    "tags": [
+     "Action",
+     "Anime",
+     "Drama",
+     "Fantasy",
+     "Mystery",
+     "Romance",
+     "weibliche Hauptfigur"
+    ],
+    "imprint": null
+   }
+  },
   "removed": [],
-  "changed": {}
+  "changed": {
+   "[jnc] A Cave King’s Road to Paradise: Climbing to the Top with My Almighty Mining Skills! (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "a-cave-king-s-road-to-paradise-climbing-to-the-top-with-my-almighty-mining-skills-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "OP protagonist",
+      "base building",
+      "fantasy",
+      "friendship",
+      "heartwarming",
+      "magic",
+      "male protagonist",
+      "monster taming",
+      "personal growth",
+      "royalty"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "a-cave-king-s-road-to-paradise-climbing-to-the-top-with-my-almighty-mining-skills-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "OP protagonist",
+      "available in print",
+      "base building",
+      "fantasy",
+      "friendship",
+      "heartwarming",
+      "magic",
+      "male protagonist",
+      "monster taming",
+      "personal growth",
+      "royalty"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires": {
+    "old": {
+     "imprint": null,
+     "slug": "a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires",
+     "status": "DEFAULT",
+     "tags": [
+      "OP protagonist",
+      "anime",
+      "fantasy world",
+      "female protagonist",
+      "magic",
+      "nobility",
+      "revenge",
+      "strong female lead"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "OP protagonist",
+      "anime",
+      "available in print",
+      "fantasy world",
+      "female protagonist",
+      "magic",
+      "nobility",
+      "revenge",
+      "strong female lead"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] A Royal Rebound: Forget My Ex-Fiancé, I'm Being Pampered by the Prince! (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "a-royal-rebound-forget-my-ex-fianc-i-m-being-pampered-by-the-prince-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "academy",
+      "arranged marriage",
+      "fantasy",
+      "female protagonist",
+      "j-novel heart",
+      "magic",
+      "magical abilities",
+      "romance",
+      "royalty"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "a-royal-rebound-forget-my-ex-fianc-i-m-being-pampered-by-the-prince-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "academy",
+      "arranged marriage",
+      "available in print",
+      "fantasy",
+      "female protagonist",
+      "j-novel heart",
+      "magic",
+      "magical abilities",
+      "romance",
+      "royalty"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] A Wild Last Boss Appeared! (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "a-wild-last-boss-appeared-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "anime",
+      "fantasy",
+      "game",
+      "gamer protagonist",
+      "gender-bend",
+      "isekai",
+      "magic",
+      "mmorpg",
+      "strong heroine"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "a-wild-last-boss-appeared-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "anime",
+      "available in print",
+      "fantasy",
+      "game",
+      "gamer protagonist",
+      "gender-bend",
+      "isekai",
+      "magic",
+      "mmorpg",
+      "strong heroine"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] ATLAS: Her, the Combatant, and Him, the Hero": {
+    "old": {
+     "imprint": null,
+     "slug": "atlas-her-the-combatant-and-him-the-hero",
+     "status": "HIATUS",
+     "tags": [
+      "coerced hero",
+      "evil corporations",
+      "futuristic",
+      "group of friends",
+      "heartwarming",
+      "high action",
+      "mech suits",
+      "original light novel (OLN)",
+      "poor versus rich",
+      "resistance",
+      "revolution",
+      "romance",
+      "star-crossed lovers"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "atlas-her-the-combatant-and-him-the-hero",
+     "status": "HIATUS",
+     "type": "NOVEL",
+     "tags": [
+      "available in print",
+      "coerced hero",
+      "evil corporations",
+      "futuristic",
+      "group of friends",
+      "heartwarming",
+      "high action",
+      "mech suits",
+      "original light novel (OLN)",
+      "poor versus rich",
+      "resistance",
+      "revolution",
+      "romance",
+      "star-crossed lovers"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] All Eyes on Nekoyashiki-kun! Notice Me, Not My Characters": {
+    "old": {
+     "imprint": null,
+     "slug": "all-eyes-on-nekoyashiki-kun-notice-me-not-my-characters",
+     "status": "DEFAULT",
+     "tags": [
+      "BL",
+      "Boys' Love",
+      "childhood friend",
+      "comedy",
+      "idol",
+      "j-novel knight",
+      "modern day",
+      "slow burn romance"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "all-eyes-on-nekoyashiki-kun-notice-me-not-my-characters",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "BL",
+      "Boys' Love",
+      "available in print",
+      "childhood friend",
+      "comedy",
+      "idol",
+      "j-novel knight",
+      "modern day",
+      "slow burn romance"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] An Unruly Summon": {
+    "old": {
+     "imprint": null,
+     "slug": "an-unruly-summon",
+     "status": "HIATUS",
+     "tags": [
+      "genre-aware",
+      "harem",
+      "humor",
+      "isekai",
+      "magic",
+      "original light novel (OLN)",
+      "politics",
+      "satire",
+      "smart protagonist"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "an-unruly-summon",
+     "status": "HIATUS",
+     "type": "NOVEL",
+     "tags": [
+      "available in print",
+      "genre-aware",
+      "harem",
+      "humor",
+      "isekai",
+      "magic",
+      "original light novel (OLN)",
+      "politics",
+      "satire",
+      "smart protagonist"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Beautiful Daydream": {
+    "old": {
+     "imprint": null,
+     "slug": "beautiful-daydream",
+     "status": "HIATUS",
+     "tags": [
+      "bittersweet",
+      "coming of age",
+      "identity",
+      "magical realism",
+      "modern",
+      "original light novel (OLN)",
+      "romance",
+      "siblings"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "beautiful-daydream",
+     "status": "HIATUS",
+     "type": "NOVEL",
+     "tags": [
+      "available in print",
+      "bittersweet",
+      "coming of age",
+      "identity",
+      "magical realism",
+      "modern",
+      "original light novel (OLN)",
+      "romance",
+      "siblings"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Chivalry of a Failed Knight": {
+    "old": {
+     "imprint": null,
+     "slug": "chivalry-of-a-failed-knight",
+     "status": "DEFAULT",
+     "tags": [
+      "action",
+      "anime",
+      "battles",
+      "fantasy",
+      "magic academy",
+      "romance",
+      "strong female lead"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "chivalry-of-a-failed-knight",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "action",
+      "anime",
+      "available in print",
+      "battles",
+      "fantasy",
+      "magic academy",
+      "romance",
+      "strong female lead"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Cogs of Time": {
+    "old": {
+     "imprint": null,
+     "slug": "cogs-of-time",
+     "status": "HIATUS",
+     "tags": [
+      "j-novel heart",
+      "magic powers",
+      "mystery",
+      "nobility",
+      "original light novel (OLN)",
+      "romance",
+      "steampunk",
+      "thriller"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "cogs-of-time",
+     "status": "HIATUS",
+     "type": "NOVEL",
+     "tags": [
+      "available in print",
+      "j-novel heart",
+      "magic powers",
+      "mystery",
+      "nobility",
+      "original light novel (OLN)",
+      "romance",
+      "steampunk",
+      "thriller"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] D-Genesis: Three Years after the Dungeons Appeared": {
+    "old": {
+     "imprint": null,
+     "slug": "d-genesis",
+     "status": "DEFAULT",
+     "tags": [
+      "Adult Protagonists",
+      "Modern Day Japan",
+      "Multiple POVs",
+      "Status Screens",
+      "comedy",
+      "dungeons",
+      "fantasy",
+      "military",
+      "science fiction",
+      "slice of life"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "d-genesis",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "Adult Protagonists",
+      "Modern Day Japan",
+      "Multiple POVs",
+      "Status Screens",
+      "available in print",
+      "comedy",
+      "dungeons",
+      "fantasy",
+      "military",
+      "science fiction",
+      "slice of life"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] From Villainess to Healer": {
+    "old": {
+     "imprint": null,
+     "slug": "from-villainess-to-healer",
+     "status": "DEFAULT",
+     "tags": [
+      "adventure",
+      "female protagonist",
+      "gamer protagonist",
+      "isekai",
+      "mmorpg",
+      "otome",
+      "reincarnation",
+      "revenge",
+      "video game",
+      "villainess"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "from-villainess-to-healer",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "adventure",
+      "available in print",
+      "female protagonist",
+      "gamer protagonist",
+      "isekai",
+      "mmorpg",
+      "otome",
+      "reincarnation",
+      "revenge",
+      "video game",
+      "villainess"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] From Villainess to Healer: I Know the Cheat to Change My Fate (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "from-villainess-to-healer-i-know-the-cheat-to-change-my-fate-manga-volume-1",
+     "status": "DEFAULT",
+     "tags": [
+      "fantasy",
+      "magic",
+      "other world",
+      "villainess"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "from-villainess-to-healer-i-know-the-cheat-to-change-my-fate-manga-volume-1",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "available in print",
+      "fantasy",
+      "magic",
+      "other world",
+      "villainess"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Haibara’s Teenage New Game+": {
+    "old": {
+     "imprint": null,
+     "slug": "haibara-s-teenage-new-game",
+     "status": "DEFAULT",
+     "tags": [
+      "anime",
+      "high school",
+      "light novel",
+      "lighthearted",
+      "modern day",
+      "ordinary protagonist",
+      "romcom",
+      "seinen",
+      "self-improvement",
+      "slice of life",
+      "time leap"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "haibara-s-teenage-new-game",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "anime",
+      "available in print",
+      "high school",
+      "light novel",
+      "lighthearted",
+      "modern day",
+      "ordinary protagonist",
+      "romcom",
+      "seinen",
+      "self-improvement",
+      "slice of life",
+      "time leap"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] His Reluctant Thrall": {
+    "old": {
+     "imprint": null,
+     "slug": "his-reluctant-thrall",
+     "status": "DEFAULT",
+     "tags": [
+      "BL",
+      "Boys' Love",
+      "changed by love",
+      "cohabitation",
+      "contracts",
+      "drama",
+      "j-novel knight",
+      "original light novel (OLN)",
+      "romance",
+      "slow burn romance",
+      "vampires"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "his-reluctant-thrall",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "BL",
+      "Boys' Love",
+      "available in print",
+      "changed by love",
+      "cohabitation",
+      "contracts",
+      "drama",
+      "j-novel knight",
+      "original light novel (OLN)",
+      "romance",
+      "slow burn romance",
+      "vampires"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] It's Tough Being a Necromancer": {
+    "old": {
+     "imprint": null,
+     "slug": "it-s-tough-being-a-necromancer",
+     "status": "DEFAULT",
+     "tags": [
+      "adventure",
+      "fantasy",
+      "magic",
+      "monster girls",
+      "original light novel (OLN)"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "it-s-tough-being-a-necromancer",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "adventure",
+      "available in print",
+      "fantasy",
+      "magic",
+      "monster girls",
+      "original light novel (OLN)"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Min-Maxing My TRPG Build in Another World": {
+    "old": {
+     "imprint": null,
+     "slug": "min-maxing-my-trpg-build-in-another-world",
+     "status": "DEFAULT",
+     "tags": [
+      "action",
+      "adventure",
+      "age progression",
+      "fantasy",
+      "harem",
+      "isekai",
+      "mature",
+      "slice of life",
+      "trpg"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "min-maxing-my-trpg-build-in-another-world",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "action",
+      "adventure",
+      "age progression",
+      "available in print",
+      "fantasy",
+      "harem",
+      "isekai",
+      "mature",
+      "slice of life",
+      "trpg"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] My Quiet Blacksmith Life in Another World (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "my-quiet-blacksmith-life-in-another-world-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "alternate universe",
+      "blacksmithing",
+      "catgirl",
+      "fantasy world",
+      "isekai",
+      "it metaphors",
+      "middle-aged protagonist",
+      "not the hero",
+      "overpowered protagonist",
+      "slice of life"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "my-quiet-blacksmith-life-in-another-world-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "alternate universe",
+      "available in print",
+      "blacksmithing",
+      "catgirl",
+      "fantasy world",
+      "isekai",
+      "it metaphors",
+      "middle-aged protagonist",
+      "not the hero",
+      "overpowered protagonist",
+      "slice of life"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Nia Liston: The Merciless Maiden": {
+    "old": {
+     "imprint": null,
+     "slug": "nia-liston-the-merciless-maiden",
+     "status": "DEFAULT",
+     "tags": [
+      "action",
+      "anime",
+      "fantasy",
+      "female protagonist",
+      "magic",
+      "martial arts",
+      "nobility",
+      "reincarnation",
+      "tensai protagonist"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "nia-liston-the-merciless-maiden",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "action",
+      "anime",
+      "available in print",
+      "fantasy",
+      "female protagonist",
+      "magic",
+      "martial arts",
+      "nobility",
+      "reincarnation",
+      "tensai protagonist"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon": {
+    "old": {
+     "imprint": null,
+     "slug": "now-i-m-a-demon-lord-happily-ever-after-with-monster-girls-in-my-dungeon",
+     "status": "DEFAULT",
+     "tags": [
+      "action",
+      "adventure",
+      "demon lord",
+      "dragons",
+      "dungeons",
+      "fantasy",
+      "game elements",
+      "harem",
+      "humor",
+      "isekai",
+      "magic",
+      "monster girls",
+      "overpowered",
+      "reincarnation",
+      "slow life"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "now-i-m-a-demon-lord-happily-ever-after-with-monster-girls-in-my-dungeon",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "action",
+      "adventure",
+      "available in print",
+      "demon lord",
+      "dragons",
+      "dungeons",
+      "fantasy",
+      "game elements",
+      "harem",
+      "humor",
+      "isekai",
+      "magic",
+      "monster girls",
+      "overpowered",
+      "reincarnation",
+      "slow life"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "now-i-m-a-demon-lord-happily-ever-after-with-monster-girls-in-my-dungeon-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "action",
+      "adventure",
+      "demon lord",
+      "dragons",
+      "dungeons",
+      "fantasy",
+      "game elements",
+      "harem",
+      "humor",
+      "isekai",
+      "magic",
+      "monster girls",
+      "overpowered",
+      "reincarnation",
+      "slow life"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "now-i-m-a-demon-lord-happily-ever-after-with-monster-girls-in-my-dungeon-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "action",
+      "adventure",
+      "available in print",
+      "demon lord",
+      "dragons",
+      "dungeons",
+      "fantasy",
+      "game elements",
+      "harem",
+      "humor",
+      "isekai",
+      "magic",
+      "monster girls",
+      "overpowered",
+      "reincarnation",
+      "slow life"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Private Tutor to the Duke’s Daughter (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "private-tutor-to-the-duke-s-daughter-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "academy",
+      "action",
+      "anime",
+      "aristocrats",
+      "comedy",
+      "fantasy",
+      "harem",
+      "magic",
+      "maids",
+      "male protagonist",
+      "royalty"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "private-tutor-to-the-duke-s-daughter-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "academy",
+      "action",
+      "anime",
+      "aristocrats",
+      "available in print",
+      "comedy",
+      "fantasy",
+      "harem",
+      "magic",
+      "maids",
+      "male protagonist",
+      "royalty"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Promised to a Dragon": {
+    "old": {
+     "imprint": null,
+     "slug": "promised-to-a-dragon",
+     "status": "HIATUS",
+     "tags": [
+      "adventure",
+      "dragons",
+      "fantasy",
+      "fluff",
+      "j-novel heart",
+      "original light novel (OLN)",
+      "romance",
+      "royalty",
+      "supernatural"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "promised-to-a-dragon",
+     "status": "HIATUS",
+     "type": "NOVEL",
+     "tags": [
+      "adventure",
+      "available in print",
+      "dragons",
+      "fantasy",
+      "fluff",
+      "j-novel heart",
+      "original light novel (OLN)",
+      "romance",
+      "royalty",
+      "supernatural"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Rebuild World": {
+    "old": {
+     "imprint": null,
+     "slug": "rebuild-world",
+     "status": "DEFAULT",
+     "tags": [
+      "Post-Apocalyptic",
+      "action",
+      "ai",
+      "anime",
+      "cyberpunk",
+      "guns",
+      "male protagonist",
+      "sci-fi",
+      "science fantasy",
+      "survival"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "rebuild-world",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "Post-Apocalyptic",
+      "action",
+      "ai",
+      "anime",
+      "available in print",
+      "cyberpunk",
+      "guns",
+      "male protagonist",
+      "sci-fi",
+      "science fantasy",
+      "survival"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] Safe & Sound in the Arms of an Elite Knight (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "safe-sound-in-the-arms-of-an-elite-knight-manga",
+     "status": "COMPLETE",
+     "tags": [
+      "heartwarming",
+      "j-novel heart",
+      "literal white knight",
+      "romantic comedy",
+      "slice of life",
+      "slow burn romance"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "safe-sound-in-the-arms-of-an-elite-knight-manga",
+     "status": "COMPLETE",
+     "type": "MANGA",
+     "tags": [
+      "available in print",
+      "heartwarming",
+      "j-novel heart",
+      "literal white knight",
+      "romantic comedy",
+      "slice of life",
+      "slow burn romance"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The 100th Time’s the Charm: She Was Executed 99 Times, So How Did She Unlock “Super Love” Mode?! (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "the-100th-time-s-the-charm-she-was-executed-99-times-so-how-did-she-unlock-super-love-mode",
+     "status": "DEFAULT",
+     "tags": [
+      "cheat skill",
+      "fantasy",
+      "female protagonist",
+      "j-novel heart",
+      "romantic comedy",
+      "time loop",
+      "villainess"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "the-100th-time-s-the-charm-she-was-executed-99-times-so-how-did-she-unlock-super-love-mode",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "available in print",
+      "cheat skill",
+      "fantasy",
+      "female protagonist",
+      "j-novel heart",
+      "romantic comedy",
+      "time loop",
+      "villainess"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Accursed Chef and His Pair of Furry Foodies (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "the-accursed-chef-and-his-pair-of-furry-foodies-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "beastfolk",
+      "cooking",
+      "foodie",
+      "furry",
+      "isekai",
+      "magic",
+      "mana",
+      "reincarnation",
+      "survival"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "the-accursed-chef-and-his-pair-of-furry-foodies-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "available in print",
+      "beastfolk",
+      "cooking",
+      "foodie",
+      "furry",
+      "isekai",
+      "magic",
+      "mana",
+      "reincarnation",
+      "survival"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Adorable Dungeon Master": {
+    "old": {
+     "imprint": null,
+     "slug": "the-adorable-dungeon-master",
+     "status": "HIATUS",
+     "tags": [
+      "OP protagonist",
+      "adventure",
+      "cute",
+      "dungeon",
+      "female protagonist",
+      "isekai",
+      "litrpg",
+      "magic",
+      "original light novel (OLN)"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "the-adorable-dungeon-master",
+     "status": "HIATUS",
+     "type": "NOVEL",
+     "tags": [
+      "OP protagonist",
+      "adventure",
+      "available in print",
+      "cute",
+      "dungeon",
+      "female protagonist",
+      "isekai",
+      "litrpg",
+      "magic",
+      "original light novel (OLN)"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Despicable Duke Settles His Affairs": {
+    "old": {
+     "imprint": null,
+     "slug": "the-despicable-duke-settles-his-affairs",
+     "status": "DEFAULT",
+     "tags": [
+      "BL",
+      "Boys' Love",
+      "intrigue",
+      "isekai",
+      "j-novel knight",
+      "master and servant",
+      "no magic",
+      "nobility",
+      "politics",
+      "romance",
+      "villain"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "the-despicable-duke-settles-his-affairs",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "BL",
+      "Boys' Love",
+      "available in print",
+      "intrigue",
+      "isekai",
+      "j-novel knight",
+      "master and servant",
+      "no magic",
+      "nobility",
+      "politics",
+      "romance",
+      "villain"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Dragon and the Blade Saint: This Isn't Where We End": {
+    "old": {
+     "imprint": null,
+     "slug": "the-dragon-and-the-blade-saint-this-isn-t-where-we-end",
+     "status": "HIATUS",
+     "tags": [
+      "dragons",
+      "fantasy",
+      "magic academy",
+      "monster girls",
+      "original light novel (OLN)",
+      "revenge",
+      "time leap"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "the-dragon-and-the-blade-saint-this-isn-t-where-we-end",
+     "status": "HIATUS",
+     "type": "NOVEL",
+     "tags": [
+      "available in print",
+      "dragons",
+      "fantasy",
+      "magic academy",
+      "monster girls",
+      "original light novel (OLN)",
+      "revenge",
+      "time leap"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "the-eternal-fool-s-words-of-wisdom-a-pawsitively-fantastic-adventure-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "RPG",
+      "action",
+      "adventure",
+      "comedy",
+      "dungeon",
+      "dungeon diving",
+      "familiars",
+      "fantasy",
+      "game elements",
+      "humor",
+      "lazy protagonist",
+      "talking animals"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "the-eternal-fool-s-words-of-wisdom-a-pawsitively-fantastic-adventure-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "RPG",
+      "action",
+      "adventure",
+      "available in print",
+      "comedy",
+      "dungeon",
+      "dungeon diving",
+      "familiars",
+      "fantasy",
+      "game elements",
+      "humor",
+      "lazy protagonist",
+      "talking animals"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Frontier Lord Begins with Zero Subjects (Manga): Tales of Blue Dias and the Onikin Alna": {
+    "old": {
+     "imprint": null,
+     "slug": "the-frontier-lord-begins-with-zero-subjects-tales-of-blue-dias-and-the-beastkin-alna",
+     "status": "DEFAULT",
+     "tags": [
+      "adventure",
+      "anime",
+      "battle",
+      "family",
+      "fantasy",
+      "farming",
+      "fish out of water",
+      "slice of life"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "the-frontier-lord-begins-with-zero-subjects-tales-of-blue-dias-and-the-beastkin-alna",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "adventure",
+      "anime",
+      "available in print",
+      "battle",
+      "family",
+      "fantasy",
+      "farming",
+      "fish out of water",
+      "slice of life"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Oblivious Saint Can't Contain Her Power: Disgraced No Longer, I'm Finding Happiness with the Prince! (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "the-oblivious-saint-can-t-contain-her-power-disgraced-no-longer-i-m-finding-happiness-with-the-prince-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "anime",
+      "arranged marriage",
+      "drama",
+      "j-novel heart",
+      "knights",
+      "magic",
+      "personal growth",
+      "political intrigue",
+      "romance"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "the-oblivious-saint-can-t-contain-her-power-disgraced-no-longer-i-m-finding-happiness-with-the-prince-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "anime",
+      "arranged marriage",
+      "available in print",
+      "drama",
+      "j-novel heart",
+      "knights",
+      "magic",
+      "personal growth",
+      "political intrigue",
+      "romance"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Water Magician": {
+    "old": {
+     "imprint": null,
+     "slug": "the-water-magician",
+     "status": "DEFAULT",
+     "tags": [
+      "Multiple perspectives",
+      "Slow romance",
+      "a hero's journey",
+      "action",
+      "adventure",
+      "anime",
+      "creative magical combat",
+      "extensive world-building",
+      "fantasy",
+      "isekai reincarnation",
+      "magic",
+      "monsters",
+      "normal male protagonist",
+      "overcoming difficulties",
+      "overpowered protagonist",
+      "political scheming",
+      "politics",
+      "slow life",
+      "swords",
+      "the power of friendship"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "the-water-magician",
+     "status": "DEFAULT",
+     "type": "NOVEL",
+     "tags": [
+      "Multiple perspectives",
+      "Slow romance",
+      "a hero's journey",
+      "action",
+      "adventure",
+      "anime",
+      "available in print",
+      "creative magical combat",
+      "extensive world-building",
+      "fantasy",
+      "isekai reincarnation",
+      "magic",
+      "monsters",
+      "normal male protagonist",
+      "overcoming difficulties",
+      "overpowered protagonist",
+      "political scheming",
+      "politics",
+      "slow life",
+      "swords",
+      "the power of friendship"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Water Magician (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "the-water-magician-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "Slow romance",
+      "action",
+      "adventure",
+      "anime",
+      "fantasy",
+      "isekai reincarnation",
+      "magic",
+      "monsters",
+      "overpowered protagonist",
+      "politics",
+      "slow life",
+      "swords"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "the-water-magician-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "Slow romance",
+      "action",
+      "adventure",
+      "anime",
+      "available in print",
+      "fantasy",
+      "isekai reincarnation",
+      "magic",
+      "monsters",
+      "overpowered protagonist",
+      "politics",
+      "slow life",
+      "swords"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] The Young Lady Is the Substitute Harvest Goddess": {
+    "old": {
+     "imprint": null,
+     "slug": "the-young-lady-is-the-substitute-harvest-goddess",
+     "status": "HIATUS",
+     "tags": [
+      "OP protagonist",
+      "cottagecore",
+      "fantasy",
+      "female protagonist",
+      "litrpg",
+      "original light novel (OLN)",
+      "slow life"
+     ],
+     "type": "NOVEL"
+    },
+    "new": {
+     "slug": "the-young-lady-is-the-substitute-harvest-goddess",
+     "status": "HIATUS",
+     "type": "NOVEL",
+     "tags": [
+      "OP protagonist",
+      "available in print",
+      "cottagecore",
+      "fantasy",
+      "female protagonist",
+      "litrpg",
+      "original light novel (OLN)",
+      "slow life"
+     ],
+     "imprint": null
+    }
+   },
+   "[jnc] What's with the Bag, Kamiyama-san? (Manga)": {
+    "old": {
+     "imprint": null,
+     "slug": "what-s-with-the-bag-kamiyama-san-manga",
+     "status": "DEFAULT",
+     "tags": [
+      "School clubs",
+      "comedy",
+      "cute girls",
+      "fanservice",
+      "friendship",
+      "high school",
+      "lighthearted",
+      "romance",
+      "romantic comedy",
+      "slice of life",
+      "slow life"
+     ],
+     "type": "MANGA"
+    },
+    "new": {
+     "slug": "what-s-with-the-bag-kamiyama-san-manga",
+     "status": "DEFAULT",
+     "type": "MANGA",
+     "tags": [
+      "School clubs",
+      "available in print",
+      "comedy",
+      "cute girls",
+      "fanservice",
+      "friendship",
+      "high school",
+      "lighthearted",
+      "romance",
+      "romantic comedy",
+      "slice of life",
+      "slow life"
+     ],
+     "imprint": null
+    }
+   }
+  }
  },
  "errors": [],
  "jnc_watchlist": {
   "new": {},
   "removed": [],
-  "changed": {}
+  "changed": {
+   "[jnc] An Archdemon's Dilemma: How to Love Your Elf Bride": {
+    "old": {
+     "latest_date": null,
+     "latest_volume": "An Archdemon's Dilemma: How to Love Your Elf Bride: Volume 21",
+     "slug": "an-archdemon-s-dilemma-how-to-love-your-slave-elf-bride",
+     "status": null,
+     "volumes_released": 21,
+     "volumes_total": 21
+    },
+    "new": {
+     "slug": "an-archdemon-s-dilemma-how-to-love-your-slave-elf-bride",
+     "status": null,
+     "volumes_total": 22,
+     "volumes_released": 22,
+     "latest_volume": "An Archdemon's Dilemma: How to Love Your Elf Bride: Volume 22",
+     "latest_date": null
+    }
+   }
+  }
  },
  "mangaup": {
   "new": {
-   "Doomed as the Villainous Noble, I Defied Death with Virtue, and Now Everyone Thinks I&#x27;m the Hero": {
-    "title_id": "1128",
-    "title_url": "https://global.manga-up.com/manga/1128"
+   "Death Loop on My Wedding Night": {
+    "title_id": "1176",
+    "title_url": "https://global.manga-up.com/manga/1176"
    },
-   "Ms. Natsume Is Too Handsome": {
-    "title_id": "1158",
-    "title_url": "https://global.manga-up.com/manga/1158"
-   },
-   "PARANORMASIGHT: The Encounter with Mio Kurosuzu": {
-    "title_id": "1116",
-    "title_url": "https://global.manga-up.com/manga/1116"
+   "The Daily Lives of High School Girls": {
+    "title_id": "1212",
+    "title_url": "https://global.manga-up.com/manga/1212"
    }
   },
   "removed": [],
   "changed": {}
  },
  "mangaplus": {
-  "new": {
-   "Love’s a Fanfare!": {
-    "title_id": "100883",
-    "title_url": "https://mangaplus.shueisha.co.jp/titles/100883",
-    "status": "serializing"
-   },
-   "MCD: Magical Crime Department": {
-    "title_id": "100882",
-    "title_url": "https://mangaplus.shueisha.co.jp/titles/100882",
-    "status": "serializing"
-   },
-   "OKA-LOVE~Hasuna Okano's Lovely Life~": {
-    "title_id": "100881",
-    "title_url": "https://mangaplus.shueisha.co.jp/titles/100881",
-    "status": "serializing"
-   }
-  },
+  "new": {},
   "removed": [],
   "changed": {
-   ".A -dot Alice-": {
+   "Gunze Arabaki's Magnificently Maniacal Menagerie!": {
     "old": {
      "status": "serializing",
-     "title_id": "100644",
-     "title_url": "https://mangaplus.shueisha.co.jp/titles/100644"
+     "title_id": "100492",
+     "title_url": "https://mangaplus.shueisha.co.jp/titles/100492"
     },
     "new": {
-     "title_id": "100644",
-     "title_url": "https://mangaplus.shueisha.co.jp/titles/100644",
+     "title_id": "100492",
+     "title_url": "https://mangaplus.shueisha.co.jp/titles/100492",
+     "status": "completed"
+    }
+   },
+   "Witch Watch": {
+    "old": {
+     "status": "serializing",
+     "title_id": "300005",
+     "title_url": "https://mangaplus.shueisha.co.jp/titles/300005"
+    },
+    "new": {
+     "title_id": "300005",
+     "title_url": "https://mangaplus.shueisha.co.jp/titles/300005",
      "status": "completed"
     }
    }
@@ -77,68 +1552,240 @@
   "new": {},
   "removed": [],
   "changed": {
-   "black-summoner-manga": {
+   "an-archdemon-s-dilemma-how-to-love-your-slave-elf-bride": {
     "old": {
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [
-      {
-       "number": 24,
-       "prepub_expiry": "2027-01-15",
-       "publishing": "2026-12-09T18:00:00Z",
-       "readerStreamingEnabled": false,
-       "title": "Black Summoner (Manga) Volume 24"
-      }
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
      ],
-     "status": "DEFAULT",
-     "title": "Black Summoner (Manga)"
-    },
-    "new": {
-     "title": "Black Summoner (Manga)",
-     "status": "DEFAULT",
-     "library": false,
-     "library_vols": [],
-     "prepub_active": []
-    }
-   },
-   "did-i-seriously-just-get-reincarnated-as-my-gag-character-manga": {
-    "old": {
-     "library": false,
-     "library_vols": [],
      "prepub_active": [],
      "status": "DEFAULT",
-     "title": "Did I Seriously Just Get Reincarnated as My Gag Character?! (Manga)"
+     "title": "An Archdemon's Dilemma: How to Love Your Elf Bride"
     },
     "new": {
-     "title": "Did I Seriously Just Get Reincarnated as My Gag Character?! (Manga)",
+     "title": "An Archdemon's Dilemma: How to Love Your Elf Bride",
      "status": "DEFAULT",
      "library": true,
      "library_vols": [
       1,
-      2
+      2,
+      3
      ],
+     "prepub_active": [
+      {
+       "number": 22,
+       "title": "An Archdemon's Dilemma: How to Love Your Elf Bride: Volume 22",
+       "publishing": "2027-03-25T05:00:00Z",
+       "prepub_expiry": "2027-04-15",
+       "readerStreamingEnabled": false
+      }
+     ]
+    }
+   },
+   "ascendance-of-a-bookworm-manga": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 107,
+       "prepub_expiry": "2027-01-15",
+       "publishing": "2026-12-16T15:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Ascendance of a Bookworm (Manga) Part 3 Volume 7"
+      }
+     ],
+     "status": "DEFAULT",
+     "title": "Ascendance of a Bookworm (Manga)"
+    },
+    "new": {
+     "title": "Ascendance of a Bookworm (Manga)",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
      "prepub_active": []
     }
    },
-   "even-exiled-she-s-still-the-beloved-saint-st-evelyn-s-weird-and-wonderful-friends-manga": {
+   "bibliophile-princess-manga": {
     "old": {
      "library": false,
      "library_vols": [],
      "prepub_active": [],
      "status": "DEFAULT",
-     "title": "Even Exiled, She's Still the Beloved Saint! St. Evelyn's Weird and Wonderful Friends (Manga)"
+     "title": "Bibliophile Princess (Manga)"
     },
     "new": {
-     "title": "Even Exiled, She's Still the Beloved Saint! St. Evelyn's Weird and Wonderful Friends (Manga)",
+     "title": "Bibliophile Princess (Manga)",
      "status": "DEFAULT",
      "library": false,
      "library_vols": [],
      "prepub_active": [
       {
-       "number": 5,
-       "title": "Even Exiled, She's Still the Beloved Saint! St. Evelyn's Weird and Wonderful Friends (Manga) Volume 5",
-       "publishing": "2027-02-24T17:00:00Z",
+       "number": 11,
+       "title": "Bibliophile Princess (Manga) Volume 11",
+       "publishing": "2027-03-10T18:00:00Z",
+       "prepub_expiry": "2027-04-15",
+       "readerStreamingEnabled": false
+      }
+     ]
+    }
+   },
+   "chivalry-of-a-failed-knight": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 13,
+       "prepub_expiry": "2027-01-15",
+       "publishing": "2026-12-15T06:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Chivalry of a Failed Knight: Volume 12"
+      },
+      {
+       "number": 14,
        "prepub_expiry": "2027-03-15",
+       "publishing": "2027-02-18T06:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Chivalry of a Failed Knight: Volume 13"
+      }
+     ],
+     "status": "DEFAULT",
+     "title": "Chivalry of a Failed Knight"
+    },
+    "new": {
+     "title": "Chivalry of a Failed Knight",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 14,
+       "title": "Chivalry of a Failed Knight: Volume 13",
+       "publishing": "2027-02-18T06:00:00Z",
+       "prepub_expiry": "2027-03-15",
+       "readerStreamingEnabled": false
+      }
+     ]
+    }
+   },
+   "cooking-with-wild-game-manga": {
+    "old": {
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
+     ],
+     "prepub_active": [
+      {
+       "number": 14,
+       "prepub_expiry": "2027-02-15",
+       "publishing": "2027-01-11T15:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Cooking With Wild Game (Manga) Volume 14"
+      }
+     ],
+     "status": "DEFAULT",
+     "title": "Cooking With Wild Game (Manga)"
+    },
+    "new": {
+     "title": "Cooking With Wild Game (Manga)",
+     "status": "DEFAULT",
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
+     ],
+     "prepub_active": [
+      {
+       "number": 14,
+       "title": "Cooking With Wild Game (Manga) Volume 14",
+       "publishing": "2027-01-13T15:00:00Z",
+       "prepub_expiry": "2027-02-15",
+       "readerStreamingEnabled": false
+      }
+     ]
+    }
+   },
+   "forget-being-the-villainess-i-want-to-be-an-adventurer-manga": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 6,
+       "prepub_expiry": "2027-01-15",
+       "publishing": "2026-12-16T18:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Forget Being the Villainess, I Want to Be an Adventurer! (Manga): Volume 6"
+      }
+     ],
+     "status": "DEFAULT",
+     "title": "Forget Being the Villainess, I Want to Be an Adventurer! (Manga)"
+    },
+    "new": {
+     "title": "Forget Being the Villainess, I Want to Be an Adventurer! (Manga)",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
+     "prepub_active": []
+    }
+   },
+   "in-another-world-with-household-spells": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [],
+     "status": "DEFAULT",
+     "title": "In Another World with Household Spells"
+    },
+    "new": {
+     "title": "In Another World with Household Spells",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 7,
+       "title": "In Another World with Household Spells: Volume 7",
+       "publishing": "2027-03-15T05:00:00Z",
+       "prepub_expiry": "2027-04-15",
+       "readerStreamingEnabled": false
+      }
+     ]
+    }
+   },
+   "in-another-world-with-my-smartphone": {
+    "old": {
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
+     ],
+     "prepub_active": [],
+     "status": "DEFAULT",
+     "title": "In Another World With My Smartphone"
+    },
+    "new": {
+     "title": "In Another World With My Smartphone",
+     "status": "DEFAULT",
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
+     ],
+     "prepub_active": [
+      {
+       "number": 32,
+       "title": "In Another World With My Smartphone: Volume 32",
+       "publishing": "2027-03-25T05:00:00Z",
+       "prepub_expiry": "2027-04-15",
        "readerStreamingEnabled": false
       }
      ]
@@ -159,6 +1806,13 @@
        "publishing": "2026-12-15T06:00:00Z",
        "readerStreamingEnabled": false,
        "title": "Isekai Tensei: Recruited to Another World Volume 15"
+      },
+      {
+       "number": 16,
+       "prepub_expiry": "2027-05-17",
+       "publishing": "2027-04-27T05:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Isekai Tensei: Recruited to Another World Volume 16"
       }
      ],
      "status": "DEFAULT",
@@ -175,13 +1829,6 @@
      ],
      "prepub_active": [
       {
-       "number": 15,
-       "title": "Isekai Tensei: Recruited to Another World Volume 15",
-       "publishing": "2026-12-15T06:00:00Z",
-       "prepub_expiry": "2027-01-15",
-       "readerStreamingEnabled": false
-      },
-      {
        "number": 16,
        "title": "Isekai Tensei: Recruited to Another World Volume 16",
        "publishing": "2027-04-27T05:00:00Z",
@@ -191,38 +1838,38 @@
      ]
     }
    },
-   "looks-like-a-job-for-a-maid-the-tales-of-a-dismissed-supermaid": {
+   "proud-to-be-the-villainess": {
     "old": {
      "library": false,
      "library_vols": [],
      "prepub_active": [
       {
-       "number": 5,
+       "number": 3,
        "prepub_expiry": "2027-01-15",
-       "publishing": "2026-12-28T06:00:00Z",
+       "publishing": "2026-12-16T06:00:00Z",
        "readerStreamingEnabled": false,
-       "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid: Volume 5"
+       "title": "Proud to Be the Villainess: Volume 3"
+      },
+      {
+       "number": 4,
+       "prepub_expiry": "2027-05-17",
+       "publishing": "2027-04-12T05:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Proud to Be the Villainess: Volume 4"
       }
      ],
      "status": "DEFAULT",
-     "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid"
+     "title": "Proud to Be the Villainess"
     },
     "new": {
-     "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid",
+     "title": "Proud to Be the Villainess",
      "status": "DEFAULT",
      "library": false,
      "library_vols": [],
      "prepub_active": [
       {
-       "number": 5,
-       "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid: Volume 5",
-       "publishing": "2026-12-28T06:00:00Z",
-       "prepub_expiry": "2027-01-15",
-       "readerStreamingEnabled": false
-      },
-      {
-       "number": 6,
-       "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid: Volume 6",
+       "number": 4,
+       "title": "Proud to Be the Villainess: Volume 4",
        "publishing": "2027-04-12T05:00:00Z",
        "prepub_expiry": "2027-05-17",
        "readerStreamingEnabled": false
@@ -230,290 +1877,158 @@
      ]
     }
    },
-   "looks-like-a-job-for-a-maid-the-tales-of-a-dismissed-supermaid-manga": {
+   "record-of-wortenia-war": {
     "old": {
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [],
-     "status": "DEFAULT",
-     "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid (Manga)"
-    },
-    "new": {
-     "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid (Manga)",
-     "status": "DEFAULT",
-     "library": false,
-     "library_vols": [],
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
+     ],
      "prepub_active": [
       {
-       "number": 7,
-       "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid (Manga) Volume 7",
-       "publishing": "2027-02-24T15:00:00Z",
+       "number": 31,
+       "prepub_expiry": "2027-01-15",
+       "publishing": "2026-12-18T06:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Record of Wortenia War: Volume 31"
+      },
+      {
+       "number": 32,
+       "prepub_expiry": "2027-03-15",
+       "publishing": "2027-03-05T06:00:00Z",
+       "readerStreamingEnabled": false,
+       "title": "Record of Wortenia War: Volume 32"
+      }
+     ],
+     "status": "DEFAULT",
+     "title": "Record of Wortenia War"
+    },
+    "new": {
+     "title": "Record of Wortenia War",
+     "status": "DEFAULT",
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
+     ],
+     "prepub_active": [
+      {
+       "number": 32,
+       "title": "Record of Wortenia War: Volume 32",
+       "publishing": "2027-03-05T06:00:00Z",
        "prepub_expiry": "2027-03-15",
        "readerStreamingEnabled": false
       }
      ]
     }
    },
-   "min-maxing-my-trpg-build-in-another-world": {
-    "old": {
-     "library": true,
-     "library_vols": [
-      1,
-      2,
-      3
-     ],
-     "prepub_active": [],
-     "status": "DEFAULT",
-     "title": "Min-Maxing My TRPG Build in Another World"
-    },
-    "new": {
-     "title": "Min-Maxing My TRPG Build in Another World",
-     "status": "DEFAULT",
-     "library": true,
-     "library_vols": [
-      1,
-      2,
-      3
-     ],
-     "prepub_active": [
-      {
-       "number": 14,
-       "title": "Min-Maxing My TRPG Build in Another World: Volume 11 Canto II",
-       "publishing": "2027-06-10T05:00:00Z",
-       "prepub_expiry": "2027-07-15",
-       "readerStreamingEnabled": false
-      }
-     ]
-    }
-   },
-   "my-friend-s-little-sister-has-it-in-for-me": {
-    "old": {
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [],
-     "status": "DEFAULT",
-     "title": "My Friend's Little Sister Has It In for Me!"
-    },
-    "new": {
-     "title": "My Friend's Little Sister Has It In for Me!",
-     "status": "DEFAULT",
-     "library": true,
-     "library_vols": [
-      1,
-      2,
-      3
-     ],
-     "prepub_active": []
-    }
-   },
-   "nia-liston-the-merciless-maiden": {
+   "revenge-of-the-soul-eater-cast-out-as-a-weakling-by-my-sword-saint-father": {
     "old": {
      "library": false,
      "library_vols": [],
      "prepub_active": [
       {
-       "number": 11,
+       "number": 7,
        "prepub_expiry": "2027-01-15",
-       "publishing": "2026-12-09T06:00:00Z",
+       "publishing": "2026-12-17T06:00:00Z",
        "readerStreamingEnabled": false,
-       "title": "Nia Liston: The Merciless Maiden Volume 11"
-      }
-     ],
-     "status": "DEFAULT",
-     "title": "Nia Liston: The Merciless Maiden"
-    },
-    "new": {
-     "title": "Nia Liston: The Merciless Maiden",
-     "status": "DEFAULT",
-     "library": false,
-     "library_vols": [],
-     "prepub_active": []
-    }
-   },
-   "reborn-to-reign-imposing-my-rules-with-my-mastery-of-magic": {
-    "old": {
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [
+       "title": "Revenge of the Soul Eater: Cast Out as a Weakling by My Sword Saint Father Volume 7"
+      },
       {
-       "number": 2,
-       "prepub_expiry": "2027-01-15",
-       "publishing": "2026-12-11T06:00:00Z",
+       "number": 8,
+       "prepub_expiry": "2027-05-17",
+       "publishing": "2027-04-15T05:00:00Z",
        "readerStreamingEnabled": false,
-       "title": "Reborn to Reign: Imposing My Rules with My Mastery of Magic Volume 2"
+       "title": "Revenge of the Soul Eater: Cast Out as a Weakling by My Sword Saint Father Volume 8"
       }
      ],
      "status": "DEFAULT",
-     "title": "Reborn to Reign: Imposing My Rules with My Mastery of Magic"
+     "title": "Revenge of the Soul Eater: Cast Out as a Weakling by My Sword Saint Father"
     },
     "new": {
-     "title": "Reborn to Reign: Imposing My Rules with My Mastery of Magic",
-     "status": "DEFAULT",
-     "library": false,
-     "library_vols": [],
-     "prepub_active": []
-    }
-   },
-   "record-of-wortenia-war-manga": {
-    "old": {
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [],
-     "status": "DEFAULT",
-     "title": "Record of Wortenia War (Manga)"
-    },
-    "new": {
-     "title": "Record of Wortenia War (Manga)",
-     "status": "DEFAULT",
-     "library": true,
-     "library_vols": [
-      1,
-      2,
-      3
-     ],
-     "prepub_active": []
-    }
-   },
-   "she-s-the-cutest-but-we-re-just-friends": {
-    "old": {
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [],
-     "status": "COMPLETE",
-     "title": "She's the Cutest... But We're Just Friends!"
-    },
-    "new": {
-     "title": "She's the Cutest... But We're Just Friends!",
-     "status": "COMPLETE",
-     "library": true,
-     "library_vols": [
-      1,
-      2
-     ],
-     "prepub_active": []
-    }
-   },
-   "the-coppersmith-s-bride": {
-    "old": {
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [],
-     "status": "DEFAULT",
-     "title": "The Coppersmith's Bride"
-    },
-    "new": {
-     "title": "The Coppersmith's Bride",
+     "title": "Revenge of the Soul Eater: Cast Out as a Weakling by My Sword Saint Father",
      "status": "DEFAULT",
      "library": false,
      "library_vols": [],
      "prepub_active": [
       {
        "number": 8,
-       "title": "The Coppersmith's Bride: Volume 8",
-       "publishing": "2027-02-24T21:00:00Z",
-       "prepub_expiry": "2027-03-15",
+       "title": "Revenge of the Soul Eater: Cast Out as a Weakling by My Sword Saint Father Volume 8",
+       "publishing": "2027-04-15T05:00:00Z",
+       "prepub_expiry": "2027-05-17",
        "readerStreamingEnabled": false
       }
      ]
     }
    },
-   "the-frontier-lord-begins-with-zero-subjects-tales-of-blue-dias-and-the-beastkin-alna": {
+   "the-greatest-magicmaster-s-retirement-plan": {
     "old": {
-     "library": false,
-     "library_vols": [],
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
+     ],
      "prepub_active": [
       {
-       "number": 14,
+       "number": 20,
        "prepub_expiry": "2027-01-15",
-       "publishing": "2026-12-09T17:00:00Z",
+       "publishing": "2026-12-17T06:00:00Z",
        "readerStreamingEnabled": false,
-       "title": "The Frontier Lord Begins with Zero Subjects (Manga): Tales of Blue Dias and the Onikin Alna: Volume 14"
+       "title": "The Greatest Magicmaster's Retirement Plan: Volume 20"
       }
      ],
      "status": "DEFAULT",
-     "title": "The Frontier Lord Begins with Zero Subjects (Manga): Tales of Blue Dias and the Onikin Alna"
+     "title": "The Greatest Magicmaster's Retirement Plan"
     },
     "new": {
-     "title": "The Frontier Lord Begins with Zero Subjects (Manga): Tales of Blue Dias and the Onikin Alna",
+     "title": "The Greatest Magicmaster's Retirement Plan",
      "status": "DEFAULT",
-     "library": false,
-     "library_vols": [],
+     "library": true,
+     "library_vols": [
+      1,
+      2,
+      3
+     ],
      "prepub_active": []
     }
    },
-   "the-tiny-witch-from-the-deep-woods": {
+   "the-villainess-speaks-not": {
     "old": {
      "library": false,
      "library_vols": [],
      "prepub_active": [
       {
-       "number": 6,
+       "number": 3,
        "prepub_expiry": "2027-01-15",
        "publishing": "2026-12-28T06:00:00Z",
        "readerStreamingEnabled": false,
-       "title": "The Tiny Witch from the Deep Woods: Volume 6"
+       "title": "The Villainess Speaks Not: Volume 3"
       }
      ],
      "status": "DEFAULT",
-     "title": "The Tiny Witch from the Deep Woods"
+     "title": "The Villainess Speaks Not"
     },
     "new": {
-     "title": "The Tiny Witch from the Deep Woods",
+     "title": "The Villainess Speaks Not",
      "status": "DEFAULT",
      "library": false,
      "library_vols": [],
      "prepub_active": [
       {
-       "number": 6,
-       "title": "The Tiny Witch from the Deep Woods: Volume 6",
+       "number": 3,
+       "title": "The Villainess Speaks Not: Volume 3",
        "publishing": "2026-12-28T06:00:00Z",
        "prepub_expiry": "2027-01-15",
        "readerStreamingEnabled": false
       },
       {
-       "number": 7,
-       "title": "The Tiny Witch from the Deep Woods: Volume 7",
-       "publishing": "2027-04-02T05:00:00Z",
-       "prepub_expiry": "2027-04-15",
-       "readerStreamingEnabled": false
-      }
-     ]
-    }
-   },
-   "the-trials-and-tribulations-of-my-next-life-as-a-noblewoman": {
-    "old": {
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [
-      {
-       "number": 9,
-       "prepub_expiry": "2027-01-15",
-       "publishing": "2026-12-11T06:00:00Z",
-       "readerStreamingEnabled": false,
-       "title": "The Trials and Tribulations of My Next Life as a Noblewoman: Volume 5 Part 2"
-      },
-      {
-       "number": 10,
-       "prepub_expiry": "2027-04-15",
-       "publishing": "2027-03-24T05:00:00Z",
-       "readerStreamingEnabled": false,
-       "title": "The Trials and Tribulations of My Next Life as a Noblewoman: Volume 6 Part 1"
-      }
-     ],
-     "status": "DEFAULT",
-     "title": "The Trials and Tribulations of My Next Life as a Noblewoman"
-    },
-    "new": {
-     "title": "The Trials and Tribulations of My Next Life as a Noblewoman",
-     "status": "DEFAULT",
-     "library": false,
-     "library_vols": [],
-     "prepub_active": [
-      {
-       "number": 10,
-       "title": "The Trials and Tribulations of My Next Life as a Noblewoman: Volume 6 Part 1",
-       "publishing": "2027-03-24T05:00:00Z",
-       "prepub_expiry": "2027-04-15",
+       "number": 4,
+       "title": "The Villainess Speaks Not: Volume 4",
+       "publishing": "2027-06-02T05:00:00Z",
+       "prepub_expiry": "2027-06-15",
        "readerStreamingEnabled": false
       }
      ]
@@ -522,2076 +2037,214 @@
   }
  },
  "jnc_nina": {
-  "new": {},
+  "new": {
+   "dem-mond-das-gift-der-nacht-die-medizin": {
+    "title": "Dem Mond das Gift, der Nacht die Medizin",
+    "status": "DEFAULT",
+    "library": false,
+    "library_vols": [],
+    "prepub_active": []
+   },
+   "makeine-too-many-loosing-heroines-light-novel": {
+    "title": "Makeine: Too Many Loosing Heroines!",
+    "status": "DEFAULT",
+    "library": false,
+    "library_vols": [],
+    "prepub_active": [
+     {
+      "number": 1,
+      "title": "Makeine: Too Many Loosing Heroines!, Band 01",
+      "publishing": "2026-12-21T23:00:00Z",
+      "prepub_expiry": "2027-01-15"
+     },
+     {
+      "number": 2,
+      "title": "Makeine: Too Many Loosing Heroines!, Band 02",
+      "publishing": "2026-12-21T23:00:00Z",
+      "prepub_expiry": "2027-01-15"
+     }
+    ]
+   },
+   "the-holy-grail-of-eris-light-novel": {
+    "title": "The Holy Grail of Eris (Light Novel)",
+    "status": "DEFAULT",
+    "library": false,
+    "library_vols": [],
+    "prepub_active": [
+     {
+      "number": 1,
+      "title": "The Holy Grail of Eris (Light Novel), Band 01",
+      "publishing": "2026-12-21T23:00:00Z",
+      "prepub_expiry": "2027-01-15"
+     },
+     {
+      "number": 2,
+      "title": "The Holy Grail of Eris (Light Novel), Band 02",
+      "publishing": "2026-12-21T23:00:00Z",
+      "prepub_expiry": "2027-01-15"
+     }
+    ]
+   }
+  },
   "removed": [
    "_api_base",
    "_generated_at"
   ],
-  "changed": {}
+  "changed": {
+   "die-leere-schachtel-und-zeroth-maria": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 6,
+       "prepub_expiry": "2027-01-15",
+       "publishing": "2026-12-26T23:00:00Z",
+       "title": "Die leere Schachtel und Zeroth Maria: Band 6"
+      }
+     ],
+     "status": "DEFAULT",
+     "title": "Die leere Schachtel und Zeroth Maria"
+    },
+    "new": {
+     "title": "Die leere Schachtel und Zeroth Maria",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 6,
+       "title": "Die leere Schachtel und Zeroth Maria: Band 6",
+       "publishing": "2026-12-26T23:00:00Z",
+       "prepub_expiry": "2027-01-15"
+      },
+      {
+       "number": 7,
+       "title": "Die leere Schachtel und Zeroth Maria: Band 7",
+       "publishing": "2027-05-15T22:00:00Z",
+       "prepub_expiry": "2027-06-15"
+      }
+     ]
+    }
+   },
+   "die-tagebuecher-der-apothekerin": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 8,
+       "prepub_expiry": "2027-01-15",
+       "publishing": "2026-12-22T23:00:00Z",
+       "title": "Die Tagebücher der Apothekerin: Band 8"
+      }
+     ],
+     "status": "DEFAULT",
+     "title": "Die Tagebücher der Apothekerin"
+    },
+    "new": {
+     "title": "Die Tagebücher der Apothekerin",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 8,
+       "title": "Die Tagebücher der Apothekerin: Band 8",
+       "publishing": "2027-01-26T23:00:00Z",
+       "prepub_expiry": "2027-02-15"
+      }
+     ]
+    }
+   },
+   "reincarnated-as-a-sword-another-wish-manga": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [],
+     "status": "DEFAULT",
+     "title": "Reincarnated as a Sword: Another Wish (Manga)"
+    },
+    "new": {
+     "title": "Reincarnated as a Sword: Another Wish (Manga)",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 3,
+       "title": "Reincarnated as a Sword: Another Wish: Band 3",
+       "publishing": "2026-12-21T23:00:00Z",
+       "prepub_expiry": "2027-01-15"
+      }
+     ]
+    }
+   },
+   "the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 5,
+       "prepub_expiry": "2027-01-15",
+       "publishing": "2026-12-26T23:00:00Z",
+       "title": "The World’s Finest Assassin Gets Reincarnated in Another World as an Aristocrat Band 5"
+      }
+     ],
+     "status": "DEFAULT",
+     "title": "The World’s Finest Assassin Gets Reincarnated in Another World as an Aristocrat"
+    },
+    "new": {
+     "title": "The World’s Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 5,
+       "title": "The World’s Finest Assassin Gets Reincarnated in Another World as an Aristocrat Band 5",
+       "publishing": "2026-12-26T23:00:00Z",
+       "prepub_expiry": "2027-01-15"
+      },
+      {
+       "number": 6,
+       "title": "The World’s Finest Assassin Gets Reincarnated in Another World as an Aristocrat Band 6",
+       "publishing": "2027-04-17T22:00:00Z",
+       "prepub_expiry": "2027-05-17"
+      }
+     ]
+    }
+   },
+   "vom-yakuza-zur-villainess-wiedergeboren-in-einem-otome-game-manga": {
+    "old": {
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [],
+     "status": "DEFAULT",
+     "title": "Vom Yakuza zur Villainess: Wiedergeboren in einem Otome-Game (Manga)"
+    },
+    "new": {
+     "title": "Vom Yakuza zur Villainess: Wiedergeboren in einem Otome-Game (Manga)",
+     "status": "DEFAULT",
+     "library": false,
+     "library_vols": [],
+     "prepub_active": [
+      {
+       "number": 4,
+       "title": "Vom Yakuza zur Villainess: Wiedergeboren in einem Otome-Game (Manga), Band 4",
+       "publishing": "2026-12-21T23:00:00Z",
+       "prepub_expiry": "2027-01-15"
+      }
+     ]
+    }
+   }
+  }
  },
  "mal_aliases": {
-  "count": 1941,
+  "count": 1958,
   "with_english": 1070,
   "open_titles_matched": 0,
   "jikan_fallback": false
- },
- "webtoon_de": {
-  "new": {
-   "lookism big deal": {
-    "title": "Lookism: Big Deal",
-    "title_no": 12127,
-    "genre": "ACTION",
-    "status": "new_series",
-    "episodes": 1,
-    "free_episodes": 1,
-    "access": "free",
-    "origin": "original",
-    "completed": false
-   }
-  },
-  "removed": [],
-  "changed": {
-   "adoptiert von einer assassinenfamilie": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "als die schurkin das schwert ergriff": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "aufopferung": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "das k ken des weissen tigerclans": {
-    "status": {
-     "old": "new_episode",
-     "new": "new_series"
-    }
-   },
-   "dein haus ist mein haus": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "delusion": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "der allwissende leser": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "der geniale schwertk mpfer der akademie": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 111,
-     "new": 112
-    },
-    "free_episodes": {
-     "old": 111,
-     "new": 112
-    }
-   },
-   "der gr ssten schurkin des kaiserreichs verfallen": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 11,
-     "new": 12
-    },
-    "free_episodes": {
-     "old": 11,
-     "new": 12
-    }
-   },
-   "der herzog der der dunkelheit verfiel ist vernarrt in die schurkin": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 8,
-     "new": 9
-    },
-    "free_episodes": {
-     "old": 8,
-     "new": 9
-    }
-   },
-   "der nekromant der schwertmeisterfamilie": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "der taugenichts des markgrafen magier der 10 klasse": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "die bestie meiner wahl": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "die geborene grossherzogin": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 14,
-     "new": 15
-    },
-    "free_episodes": {
-     "old": 14,
-     "new": 15
-    }
-   },
-   "die r ckkehr der huashan sekte": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "die skandalmacherin ist zur ck": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "ich wurde zum patron der schurken": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "infinite decryption the strongest level 0": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 24,
-     "new": 25
-    },
-    "free_episodes": {
-     "old": 24,
-     "new": 25
-    }
-   },
-   "jungle juice": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "limit breaker": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "love bites": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "miss pendleton": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 40,
-     "new": 41
-    },
-    "free_episodes": {
-     "old": 40,
-     "new": 41
-    }
-   },
-   "nano maschine": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "savior of divine blood": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "spiegelwelt g ttliche rache": {
-    "status": {
-     "old": "new_series",
-     "new": "new_episode"
-    }
-   },
-   "teenage mercenary": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the stellar swordmaster": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 88,
-     "new": 89
-    },
-    "free_episodes": {
-     "old": 88,
-     "new": 89
-    }
-   },
-   "tsunami warnung": {
-    "status": {
-     "old": "new_series",
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 6,
-     "new": 7
-    },
-    "free_episodes": {
-     "old": 6,
-     "new": 7
-    }
-   },
-   "undercover an der elite schule": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 28,
-     "new": 29
-    },
-    "free_episodes": {
-     "old": 28,
-     "new": 29
-    }
-   }
-  }
- },
- "webtoon_en": {
-  "new": {
-   "i thought i killed my husband": {
-    "title": "I Thought I Killed My Husband",
-    "title_no": 11835,
-    "genre": "DRAMA",
-    "status": "new_series",
-    "episodes": 3,
-    "free_episodes": 3,
-    "access": "free",
-    "origin": "original",
-    "completed": false
-   },
-   "lookism big deal": {
-    "title": "Lookism: Big Deal",
-    "title_no": 12019,
-    "genre": "ACTION",
-    "status": "new_series",
-    "episodes": 1,
-    "free_episodes": 1,
-    "access": "free",
-    "origin": "original",
-    "completed": false
-   }
-  },
-  "removed": [],
-  "changed": {
-   "66 666 years advent of the dark mage": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "a deadbeat's meal": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "a delinquent's first love": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "a fallen star": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "a happy ending for villains": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 50,
-     "new": 51
-    },
-    "free_episodes": {
-     "old": 50,
-     "new": 51
-    }
-   },
-   "a kind intruder": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "a savage proposal": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "a sibling's pov": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "a warrior's daily log": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "absolute reign": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "academy of marginalized superpowers": {
-    "episodes": {
-     "old": 66,
-     "new": 67
-    },
-    "free_episodes": {
-     "old": 66,
-     "new": 67
-    }
-   },
-   "acting gangster": {
-    "episodes": {
-     "old": 64,
-     "new": 65
-    },
-    "free_episodes": {
-     "old": 64,
-     "new": 65
-    }
-   },
-   "aidie": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "all class awakening god slayer ii": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "all colors of snow": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 64,
-     "new": 65
-    },
-    "free_episodes": {
-     "old": 64,
-     "new": 65
-    }
-   },
-   "all you need is perfection": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "ancient animal tales": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "another typical fantasy romance": {
-    "episodes": {
-     "old": 51,
-     "new": 52
-    },
-    "free_episodes": {
-     "old": 51,
-     "new": 52
-    }
-   },
-   "azure night guest house": {
-    "status": {
-     "old": "new_episode",
-     "new": "new_series"
-    }
-   },
-   "back on the road with my apprentice": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "beware of love": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "beyond our marriage contract": {
-    "episodes": {
-     "old": 40,
-     "new": 41
-    },
-    "free_episodes": {
-     "old": 40,
-     "new": 41
-    }
-   },
-   "bloodbath of the fallen the reborn hero gron": {
-    "episodes": {
-     "old": 24,
-     "new": 25
-    },
-    "free_episodes": {
-     "old": 24,
-     "new": 25
-    }
-   },
-   "bodyguard babysitter": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "campfire friends": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 63,
-     "new": 64
-    },
-    "free_episodes": {
-     "old": 63,
-     "new": 64
-    }
-   },
-   "can't go too far with the unrelenting duke": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "cat bird dog": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "cat girl": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "chetamja the king's eyes": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "chronicles of the lazy sovereign": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "clevatess": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "clinic of horrors": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "copycat": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "critical role vox machina": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "daybreak": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "deadman's undecember": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "defense breaker": {
-    "episodes": {
-     "old": 52,
-     "new": 53
-    },
-    "free_episodes": {
-     "old": 52,
-     "new": 53
-    }
-   },
-   "demon breaker the king's demon hunters": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "demon devourer": {
-    "episodes": {
-     "old": 17,
-     "new": 18
-    },
-    "free_episodes": {
-     "old": 17,
-     "new": 18
-    }
-   },
-   "destined killer": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "did you love me": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "double mafia godfather": {
-    "episodes": {
-     "old": 23,
-     "new": 24
-    },
-    "free_episodes": {
-     "old": 23,
-     "new": 24
-    }
-   },
-   "duchess's lo fi coffeehouse": {
-    "episodes": {
-     "old": 42,
-     "new": 43
-    },
-    "free_episodes": {
-     "old": 42,
-     "new": 43
-    }
-   },
-   "eleceed": {
-    "episodes": {
-     "old": 415,
-     "new": 416
-    },
-    "free_episodes": {
-     "old": 415,
-     "new": 416
-    }
-   },
-   "emblem wars": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "ex love review": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "farewell my love": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "father i don't want this marriage": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "fence": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "fight delivery": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "fight for me": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "fog land": {
-    "episodes": {
-     "old": 50,
-     "new": 51
-    },
-    "free_episodes": {
-     "old": 50,
-     "new": 51
-    }
-   },
-   "forced to be the heavenly demon": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "four options": {
-    "episodes": {
-     "old": 44,
-     "new": 45
-    },
-    "free_episodes": {
-     "old": 44,
-     "new": 45
-    }
-   },
-   "game master": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "genius grandson of the loan shark king": {
-    "episodes": {
-     "old": 34,
-     "new": 35
-    },
-    "free_episodes": {
-     "old": 34,
-     "new": 35
-    }
-   },
-   "goblin inc": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "good work today": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "goth boy and the jock": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "gotham by daylight": {
-    "episodes": {
-     "old": 10,
-     "new": 11
-    },
-    "free_episodes": {
-     "old": 10,
-     "new": 11
-    }
-   },
-   "green skin": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "hardcore leveling warrior earth game": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "hidden class gravity user": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "hiding out in an apocalypse": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "how far is too far": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "how is this hot duke just a background character": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "i am your revenge": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 11,
-     "new": 12
-    },
-    "free_episodes": {
-     "old": 11,
-     "new": 12
-    }
-   },
-   "i became the scoundrel of the cheon clan": {
-    "episodes": {
-     "old": 3,
-     "new": 4
-    },
-    "free_episodes": {
-     "old": 3,
-     "new": 4
-    }
-   },
-   "i married the dragon i killed": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "i only need our child your grace": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "i want to kiss 100 monster girls": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "i'd rather live as a villain": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "i'm the queen in this life": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "if obsession runs deeper than blood": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "in his hands": {
-    "episodes": {
-     "old": 4,
-     "new": 5
-    },
-    "free_episodes": {
-     "old": 4,
-     "new": 5
-    }
-   },
-   "in your own home": {
-    "status": {
-     "old": "new_episode",
-     "new": "new_series"
-    }
-   },
-   "infinite leveling murim": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "island of stars and chains": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "it's just business": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "it's my life": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "jungle juice": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "juvenile detention center": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "katlaya rising": {
-    "episodes": {
-     "old": 41,
-     "new": 42
-    },
-    "free_episodes": {
-     "old": 41,
-     "new": 42
-    }
-   },
-   "kestrel": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "kindergarten for divine beasts": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "kissing is the easy part": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "knee pads": {
-    "episodes": {
-     "old": 15,
-     "new": 16
-    },
-    "free_episodes": {
-     "old": 15,
-     "new": 16
-    }
-   },
-   "kubera": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "legend of dangun": {
-    "episodes": {
-     "old": 16,
-     "new": 17
-    },
-    "free_episodes": {
-     "old": 16,
-     "new": 17
-    }
-   },
-   "legend of the holy sword": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "leveling up reshaping the world": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "like mother like daughter": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "maybe undefeatable": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "miyeon": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "momfluencer": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "mr baek": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "mr tiger's snacks": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "murim psychopath": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "my avatars' path to greatness": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 94,
-     "new": 95
-    },
-    "free_episodes": {
-     "old": 94,
-     "new": 95
-    }
-   },
-   "my bias is obsessed with me": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 47,
-     "new": 48
-    },
-    "free_episodes": {
-     "old": 47,
-     "new": 48
-    }
-   },
-   "my butler is a mafioso": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "my dad is the zenith": {
-    "status": {
-     "old": "new_series",
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 4,
-     "new": 5
-    },
-    "free_episodes": {
-     "old": 4,
-     "new": 5
-    }
-   },
-   "my girlfriend is the man": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "my girlfriend returned as a dragon": {
-    "status": {
-     "old": "new_series",
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 3,
-     "new": 4
-    },
-    "free_episodes": {
-     "old": 3,
-     "new": 4
-    }
-   },
-   "my husband was stolen twice": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "my meddler in love": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "my s class hunters": {
-    "episodes": {
-     "old": 183,
-     "new": 184
-    },
-    "free_episodes": {
-     "old": 183,
-     "new": 184
-    }
-   },
-   "my second first marriage": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "my second life is a healing life": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "my secretary wants to kill me": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "my wavering husband": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "my wife came to her funeral": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "myst might mayhem": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "nano machine": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "nebula's civilization": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 130,
-     "new": 131
-    },
-    "free_episodes": {
-     "old": 130,
-     "new": 131
-    }
-   },
-   "no benefits for the reincarnated": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "no office romance": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "nuna club": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "omniscient reader": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "our ancestors are watching": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 12,
-     "new": 13
-    },
-    "free_episodes": {
-     "old": 12,
-     "new": 13
-    }
-   },
-   "our contract marriage ends here": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "overwatch undivided": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 41,
-     "new": 42
-    },
-    "free_episodes": {
-     "old": 41,
-     "new": 42
-    }
-   },
-   "paranoid mage": {
-    "episodes": {
-     "old": 132,
-     "new": 133
-    },
-    "free_episodes": {
-     "old": 132,
-     "new": 133
-    }
-   },
-   "please assist with this s class mission": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 42,
-     "new": 43
-    },
-    "free_episodes": {
-     "old": 42,
-     "new": 43
-    }
-   },
-   "plus one": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "praesepe outside the cage": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "primoral descent": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "princess's princes": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 42,
-     "new": 43
-    },
-    "free_episodes": {
-     "old": 42,
-     "new": 43
-    }
-   },
-   "project mars": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "protected by my dragon knight": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 37,
-     "new": 38
-    },
-    "free_episodes": {
-     "old": 37,
-     "new": 38
-    }
-   },
-   "puppies and werewolves": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "rabbit holes": {
-    "episodes": {
-     "old": 13,
-     "new": 14
-    },
-    "free_episodes": {
-     "old": 13,
-     "new": 14
-    }
-   },
-   "radiant rewind": {
-    "episodes": {
-     "old": 106,
-     "new": 107
-    },
-    "free_episodes": {
-     "old": 106,
-     "new": 107
-    }
-   },
-   "raising a child with a ceo": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "rakshasa demon rising": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "reality quest": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "rebirth monarch of the dead": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "recollection a star trek story": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "red hot revenge": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "return of the blossoming blade": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "return of the demonic instructor": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "revenge with my new husband": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "revive": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "richer with every click": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "road to mastery": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "sable curse": {
-    "episodes": {
-     "old": 54,
-     "new": 55
-    },
-    "free_episodes": {
-     "old": 54,
-     "new": 55
-    }
-   },
-   "screw it i'm selling cola": {
-    "status": {
-     "old": "new_series",
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 6,
-     "new": 7
-    },
-    "free_episodes": {
-     "old": 6,
-     "new": 7
-    }
-   },
-   "sea rious in love": {
-    "status": {
-     "old": "new_series",
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 4,
-     "new": 6
-    },
-    "free_episodes": {
-     "old": 4,
-     "new": 6
-    }
-   },
-   "self immolation": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "serim's golden rule": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "shadows in paradise": {
-    "episodes": {
-     "old": 16,
-     "new": 17
-    },
-    "free_episodes": {
-     "old": 16,
-     "new": 17
-    }
-   },
-   "shamoneyism": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 63,
-     "new": 64
-    },
-    "free_episodes": {
-     "old": 63,
-     "new": 64
-    }
-   },
-   "shutter flutters": {
-    "episodes": {
-     "old": 15,
-     "new": 16
-    },
-    "free_episodes": {
-     "old": 15,
-     "new": 16
-    }
-   },
-   "simon says": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "singles' royale": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "sir preston's secret governess": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "situationship": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "skool of street": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "soul sealer's school life": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "spring fever": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "stargazers a star trek story": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "survivalism": {
-    "status": {
-     "old": "new_episode",
-     "new": "new_series"
-    }
-   },
-   "survive": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "surviving as the butler of the connett estate": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 20,
-     "new": 21
-    },
-    "free_episodes": {
-     "old": 20,
-     "new": 21
-    }
-   },
-   "that was my lucky break": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the absolute beastmaster's modern life": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the acting empress still spends the first night": {
-    "episodes": {
-     "old": 89,
-     "new": 90
-    },
-    "free_episodes": {
-     "old": 89,
-     "new": 90
-    }
-   },
-   "the aura of a genius actor": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the barbarian from the middle ages": {
-    "status": {
-     "old": "new_episode",
-     "new": "new_series"
-    }
-   },
-   "the bathroom ghost": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the beloved incompetent stepmom": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the build up": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the cost of desire": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the d ckheads": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the dark duke's pet bird": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the despised dark mage lives again": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the dungeon cleaning life of a once genius hunter": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the emperor's puppy": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the end has come": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the evil ring": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the extra's academy survival guide": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the forbidden marriage": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the fox club": {
-    "episodes": {
-     "old": 135,
-     "new": 136
-    },
-    "free_episodes": {
-     "old": 135,
-     "new": 136
-    }
-   },
-   "the genius swordmaster returns": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the genius wants an ordinary life": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the glass": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the god of improv": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the greatest mercenary's dungeon tactics": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the gwichon village mystery": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the holy emperor's grandson is a necromancer": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 121,
-     "new": 122
-    },
-    "free_episodes": {
-     "old": 121,
-     "new": 122
-    }
-   },
-   "the hunger and the dusk": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the imperial court of internal affairs": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the journey of ice and steel": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the legend of korra": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the mafia nanny": {
-    "episodes": {
-     "old": 135,
-     "new": 136
-    },
-    "free_episodes": {
-     "old": 135,
-     "new": 136
-    }
-   },
-   "the margrave's 10th class outcast": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the merman trapped in my lake": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the monkey king's journey to the murim": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the ordinary jackpot": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the outcast is a fighter": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the overpowered support": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the possessed acting prodigy": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the primal hunter": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the prince of southland": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the producer's second life": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the psycho duke and i": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the regressed mercenary has a plan": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the roguish guard in a medieval fantasy": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the s class hunter's peaceful life with monsters": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the serpent in the empress's chamber": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the seventh client": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the shepherd wizard": {
-    "episodes": {
-     "old": 34,
-     "new": 35
-    },
-    "free_episodes": {
-     "old": 34,
-     "new": 35
-    }
-   },
-   "the stellar swordmaster": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the sword eating swordmaster": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the transfer assassin": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the underworld transcendent returns": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the veteran healer is overpowered": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "the villain's pure love": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the villainess is bothered by male leads": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the villainess lives again": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "the witch's mirror": {
-    "status": {
-     "old": "new_series",
-     "new": null
-    }
-   },
-   "they all live in the little lady's garden": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "this punk wants love": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "tidal warning": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 7,
-     "new": 8
-    },
-    "free_episodes": {
-     "old": 7,
-     "new": 8
-    }
-   },
-   "ties that bind us": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "time limited genius dark knight": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 169,
-     "new": 170
-    },
-    "free_episodes": {
-     "old": 169,
-     "new": 170
-    }
-   },
-   "title unlocked this life i dominate the game": {
-    "episodes": {
-     "old": 12,
-     "new": 13
-    },
-    "free_episodes": {
-     "old": 12,
-     "new": 13
-    }
-   },
-   "to die or to fall in love": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "to hell with this mistress": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "to tame a fire": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "tomb raider king end line": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "too close for comfort": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 9,
-     "new": 10
-    },
-    "free_episodes": {
-     "old": 9,
-     "new": 10
-    }
-   },
-   "trapped together": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "ultimate shut in": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "unnie i like you": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "unofficial campus couple": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "until no demon remains": {
-    "status": {
-     "old": "new_series",
-     "new": "new_episode"
-    }
-   },
-   "war of corpses": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   },
-   "warrior grandpa and his supreme granddaughter": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "where the golden rose was plucked": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    },
-    "episodes": {
-     "old": 60,
-     "new": 61
-    },
-    "free_episodes": {
-     "old": 60,
-     "new": 61
-    }
-   },
-   "why you shouldn't enter a haunted house": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "wild west murim": {
-    "status": {
-     "old": "new_episode",
-     "new": null
-    }
-   },
-   "will my doting husband love me again": {
-    "status": {
-     "old": null,
-     "new": "new_episode"
-    }
-   }
-  }
  }
 }

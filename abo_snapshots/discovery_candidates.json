@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T22:42:23.471350+00:00",
+ "generated_at": "2026-12-18T10:57:33.956009+00:00",
  "note": "Vorfilter fuer Abo-Discovery-Check (20./Monat). Fund != Empfehlung: Kandidaten vom Agenten verifizieren (Doppelkauf-Check-Sequenz + MAL-Lesestand nach Format-Lesarten). already_tracked nicht als Neufund melden (Status-Drift pruefen). mp_noise ignorieren.",
  "counts": {
-  "candidates": 113,
+  "candidates": 115,
   "already_tracked": 46,
   "mp_noise": 3
  },
@@ -41,6 +41,18 @@
     "platform": "mangaup",
     "patterns": [
      "Food/Slow-Life"
+    ],
+    "mal_id": null,
+    "mal_status": null,
+    "mal_score": null
+   },
+   {
+    "title": "Death Loop on My Wedding Night",
+    "title_id": "1176",
+    "title_url": "https://global.manga-up.com/manga/1176",
+    "platform": "mangaup",
+    "patterns": [
+     "Ehe-Praemisse"
     ],
     "mal_id": null,
     "mal_status": null,
@@ -1354,6 +1366,18 @@
     "platform": "jnc",
     "patterns": [
      "Food/Slow-Life"
+    ],
+    "mal_id": null,
+    "mal_status": null,
+    "mal_score": null
+   },
+   {
+    "title": "[jnc_nina] Dem Mond das Gift, der Nacht die Medizin",
+    "title_id": "dem-mond-das-gift-der-nacht-die-medizin",
+    "title_url": "https://j-novel.club/series/dem-mond-das-gift-der-nacht-die-medizin",
+    "platform": "jnc",
+    "patterns": [
+     "Yuri"
     ],
     "mal_id": null,
     "mal_status": null,
