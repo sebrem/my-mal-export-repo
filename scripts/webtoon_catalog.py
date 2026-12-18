@@ -60,6 +60,14 @@ v2 (01.12.2026):
   gegen --details-every; synopsis/tags nie im Vergleich). webtoon_changes.json
   wird je Lauf komplett neu geschrieben (keine Akkumulation), Groessen-Warnung
   bei > 1,5 MB nach dem Schreiben von webtoon_changes.json / abo_changes.json.
+- v6 (18.12.2026): Synopsen-Slim-Index webtoon_synopsis_index_{lang}.json —
+  reine Abfragedatei fuer Work-Sessions (webtoon_details_*.json liegt ueber
+  der ~1-MB-Connector-Grenze). Pro Titel NUR title_no + synopsis (HTML-Tags
+  gestrippt, Zeichen-Cap adaptiv 600/400/300/200, erstes Cap unter dem
+  900-KB-Budget gewinnt; kompakt serialisiert). KEINE Tags/Episoden.
+  Emission direkt nach dem Detail-Schritt aus dem Speicher (vor diff(), das
+  synopsis/tags bei >2-MB-Snapshot in die Details-Datei verschiebt).
+  Wird NICHT in abo_changes.json / webtoon_changes.json gedifft.
 Robustheit: Fehler pro Genre werden geloggt (Snapshot-Feld "errors"),
 Brechen den Lauf nicht ab. Bewusst reine stdlib (urllib).
 CLI: --language de|en (Default de), --sort MANA|UPDATE|LIKEIT,
@@ -447,6 +455,57 @@ def slim_field_diffs(old_e, new_e):
     return diffs
 
 
+# v6: Synopsen-Slim-Index — Cap-Stufen (erstes Cap unter dem Budget gewinnt)
+# und Zielgroesse deutlich unter der ~1-MB-Connector-Grenze.
+SYNOPSIS_CAPS = (600, 400, 300, 200)
+SYNOPSIS_BUDGET = 900_000
+
+
+def strip_html(s):
+    """HTML-Tags entfernen, Entities dekodieren, Whitespace kollabieren."""
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def write_synopsis_index(lang, entries):
+    """v6: abo_snapshots/webtoon_synopsis_index_{lang}.json schreiben.
+    Key = norm_title (identische Normierung wie webtoon_index_{lang}.json),
+    Wert = {title_no, synopsis (gestrippt, gekappt)}. Reine Abfragedatei,
+    landet NICHT in den Deltas. Liefert (anzahl, bytes, cap)."""
+    raw = {nk: (e.get("title_no"), strip_html(e.get("synopsis")))
+           for nk, e in entries.items() if e.get("synopsis")}
+    path = SNAP_DIR / f"webtoon_synopsis_index_{lang}.json"
+    cap = SYNOPSIS_CAPS[0]
+    size = 0
+    for cap in SYNOPSIS_CAPS:
+        doc = {
+            "generated_at": datetime.now(timezone.utc).strftime(
+                "%Y-%m-%dT%H:%M:%SZ"),
+            "source": "webtoons",
+            "language": lang,
+            "note": ("Synopsen-Slim-Index (norm_title -> title_no/synopsis); "
+                     "reine Abfragedatei, NICHT in abo_changes.json gedifft. "
+                     "HTML gestrippt, Cap %d Zeichen; kompakt serialisiert, "
+                     "damit der Connector-Abruf unter ~1 MB bleibt. "
+                     "Volltext/Tags -> webtoon_details_%s.json" % (cap, lang)),
+            "synopsis_cap": cap,
+            "count": len(raw),
+            "entries": {nk: {"title_no": tno, "synopsis": s[:cap]}
+                        for nk, (tno, s) in raw.items()},
+        }
+        text = json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n"
+        size = len(text.encode("utf-8"))
+        if size <= SYNOPSIS_BUDGET:
+            break
+    path.write_text(text, encoding="utf-8")
+    if size > SYNOPSIS_BUDGET:
+        print(f"WARNUNG: webtoon_synopsis_index_{lang}.json ist "
+              f"{size/1_000:.0f} KB gross (> {SYNOPSIS_BUDGET/1_000:.0f} KB "
+              f"Budget) auch mit Cap {cap} — Connector-Abruf riskant!")
+    return len(raw), size, cap
+
+
 def check_file_size(path, label, limit=1_500_000):
     """v5: Sicherheitsschutz — Dateigroesse nach dem Schreiben pruefen und bei
     Ueberschreitung eine klare Warnung ausgeben, damit Wachstum frueh auffaellt."""
@@ -664,6 +723,13 @@ def main():
     (SNAP_DIR / f"webtoon_index_{lang}.json").write_text(
         json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True),
         encoding="utf-8")
+    # v6: Synopsen-Slim-Index direkt aus dem Speicher emissionieren — VOR
+    # diff(), das synopsis/tags bei >2-MB-Snapshot in webtoon_details_*.json
+    # verschiebt. Reine Abfragedatei, kein Delta in abo_changes.json.
+    n_syn, syn_size, syn_cap = write_synopsis_index(lang, entries)
+    print(f"webtoon[{lang}]: Synopsen-Index {n_syn} Titel, "
+          f"{syn_size/1_000:.0f} KB (Cap {syn_cap}) -> "
+          f"webtoon_synopsis_index_{lang}.json")
     sp = snap_path(lang)
     delta = diff(entries, meta, sp)
 
