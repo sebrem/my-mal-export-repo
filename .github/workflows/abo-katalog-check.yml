@@ -165,10 +165,17 @@ jobs:
         continue-on-error: true
 
       # NEU 21.11.2026: Abo-Slim-Index (normierte Titel -> Katalog-
-      # Zugehoerigkeit ueber alle 7 Quellkataloge; Schritt-0-Schnelltest
+      # Zugehoerigkeit ueber alle Quellkataloge; Schritt-0-Schnelltest
       # kuenftig in EINEM kleinen Abruf, statt title_index.* mit >1MB
       # Connector-Grenze). index_manifest.json ("Index-Index") laeuft
       # bei jedem make_indexes-Aufruf always-on mit.
+      # NEU 18.12.2026: WEBTOON-Kanaele webtoon_de/webtoon_en fliessen
+      # hier automatisch mit ein - make_indexes liest die Slim-Indizes
+      # abo_snapshots/webtoon_index_{de,en}.json aus dem frischen Repo-
+      # Checkout (geharvestet vom webtoon-catalog.yml, Di 06:30 UTC;
+      # KEIN eigener Harvest-Step hier, damit nichts doppelt laeuft).
+      # mal_id-Anreicherung in abo_index/abo_alias_bridge mit Safety-
+      # Guard gegen Kurz-/Suffix-Kollisionen (DEEP/145375).
       - name: Abo-Slim-Index + Index-Manifest
         run: python3 scripts/make_indexes.py --aboindex
         env:

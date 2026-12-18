@@ -33,7 +33,9 @@ Zweiter Ausbau (2026-11-02, Nachfrage "weitere Indizes"):
 Dritter Ausbau (2026-11-21, Beleg Session "Season-Scan Winter 2027"):
 - abo_snapshots/abo_index.json  (NEU, Flag --aboindex)
       Slim-Abo-Index: normierter Titel -> Katalog-Zugehoerigkeiten
-      (mangaplus, mangaup, mangaplaza, jnc, jnc_nina, manga_million, akibapass).
+      (mangaplus, mangaup, mangaplaza, jnc, jnc_nina, manga_million, akibapass;
+       seit 2026-12-18 zusaetzlich webtoon_de + webtoon_en aus den WEBTOON-
+       Slim-Indizes, mal_id nur mit Kollisions-/Genre-Guard).
       Zweck: Schritt-0-Abo-Schnelltest in EINEM kleinen Abruf, ohne die
       zu grossen Sammel-Dateien title_index.tsv/json (1,6/3 MB – Connector
       liefert sie nicht mehr) oder die einzelnen Katalog-Snapshots anfassen
@@ -383,7 +385,72 @@ ABO_SOURCES = [
     ("jnc_nina", "abo_snapshots/jnc_nina_availability.json", "nina"),
     ("manga_million", "abo_snapshots/manga_million_index.json", "mm"),
     ("akibapass", "abo_snapshots/akibapass_catalog.json", "akibapass"),
+    # WEBTOON (2026-12-18): eigener Kanal pro Sprache (analog den getrennten
+    # Deltas webtoon_de/webtoon_en in abo_changes.json). Quelle sind die
+    # Slim-Indizes aus webtoon-catalog.yml (Di 06:30 UTC), die der
+    # abo-katalog-check-Montag aus dem Repo-Checkout mitliest.
+    ("webtoon_de", "abo_snapshots/webtoon_index_de.json", "webtoon"),
+    ("webtoon_en", "abo_snapshots/webtoon_index_en.json", "webtoon"),
 ]
+
+# WEBTOON-Genre -> AniList-Genres (casefold) fuer den Plausibilitaets-Check
+# bei kurzen Titeln (Kurz-/Suffix-Kollisions-Risiko, z. B. DEEP -> MAL 145375).
+WEBTOON_GENRE_TO_ANILIST = {
+    "ACTION": {"action"},
+    "COMEDY": {"comedy"},
+    "DRAMA": {"drama"},
+    "FANTASY": {"fantasy"},
+    "GRAPHIC_NOVEL": set(),
+    "HEARTWARMING": {"slice of life", "drama", "romance"},
+    "HISTORICAL": {"historical"},
+    "HORROR": {"horror"},
+    "MYSTERY": {"mystery"},
+    "ROMANCE": {"romance"},
+    "SF": {"sci-fi"},
+    "SLICE_OF_LIFE": {"slice of life"},
+    "SPORTS": {"sports"},
+    "SUPER_HERO": {"action", "fantasy"},
+    "SUPERNATURAL": {"supernatural", "fantasy"},
+    "THRILLER": {"thriller", "mystery", "psychological"},
+    "TIPTOON": set(),
+}
+
+# Titel mit >= dieser Wortzahl gelten als kollisionsarm (exakter Match).
+WEBTOON_SAFE_WORDS = 4
+
+
+def load_anilist_genres():
+    """idMal -> genres (casefold) aus anilist_index.json, fuer den
+    Genre-Plausibilitaets-Check. Fehlt die Datei -> leere Map."""
+    data = load_json(os.path.join(ROOT, "anilist_index.json"))
+    out = {}
+    if data:
+        for mid, e in (data.get("entries") or {}).items():
+            out[str(mid)] = {str(g).casefold() for g in (e.get("genres") or [])}
+    return out
+
+
+def webtoon_mal_id_safe(nrm, meta, anilist_genres):
+    """Guard fuer die mal_id-Uebernahme aus den WEBTOON-Slim-Indizes.
+
+    Norm-Titel mit >= WEBTOON_SAFE_WORDS Woertern: kollisionsarm -> safe.
+    Kurze Titel (< 4 Woerter, z. B. 'deep') oder Suffix-/Teilbestandteil-
+    Kollisionen: KEINE blinde Uebernahme, sondern Genre-Plausibilitaets-
+    Check gegen die AniList-Genres der mal_id. Kein AniList-Eintrag oder
+    kein Genre-Match -> unsafe (mal_id wird verworfen).
+    """
+    if not meta.get("mal_id"):
+        return False
+    words = (nrm or "").split()
+    if len(words) >= WEBTOON_SAFE_WORDS:
+        return True
+    want = WEBTOON_GENRE_TO_ANILIST.get((meta.get("genre") or "").upper())
+    if want is None:
+        return False            # Genre nicht gemappt -> lieber unsafe
+    have = anilist_genres.get(str(meta.get("mal_id"))) or set()
+    if not have:
+        return False            # keine Pruefmoeglichkeit -> unsafe
+    return bool(want & have)
 
 
 def norm_title(t):
@@ -400,6 +467,7 @@ def norm_title(t):
 
 def abo_index():
     entries = {}
+    anilist_genres = None  # lazy: nur laden, wenn ein webtoon-Source existiert
 
     def add(nrm, catalog, payload, display):
         if not nrm:
@@ -462,6 +530,27 @@ def abo_index():
                 add(norm_title(title), key,
                     {"slug": slug, "url": meta.get("url")}, title)
                 n_added += 1
+        elif art == "webtoon":
+            if anilist_genres is None:
+                anilist_genres = load_anilist_genres()
+            for nrm, meta in ((data or {}).get("entries") or {}).items():
+                meta = meta or {}
+                display = meta.get("title") or nrm
+                payload = {"title_no": meta.get("title_no"),
+                           "genre": meta.get("genre"),
+                           "status": meta.get("status")}
+                for f in ("access", "completed", "episodes",
+                          "free_episodes", "origin"):
+                    if f in meta:
+                        payload[f] = meta[f]
+                # mal_id/anilist_id NUR bei kollisionsarmem Titel bzw.
+                # bestandener Genre-Plausibilitaet uebernehmen (DEEP-Bug).
+                if webtoon_mal_id_safe(nrm, meta, anilist_genres):
+                    payload["mal_id"] = str(meta["mal_id"])
+                    if meta.get("anilist_id"):
+                        payload["anilist_id"] = meta["anilist_id"]
+                add(nrm, key, payload, display)
+                n_added += 1
         print("OK abo_index <- %s (%d Titel)" % (key, n_added))
 
     if not entries:
@@ -507,16 +596,62 @@ def abo_alias_bridge():
                 mal_by_norm.setdefault(nrm, set()).add(str(mid))
     entries = {}
     matched_keys = set()
+    anilist_genres = load_anilist_genres()
+    join_unsafe = 0
     for key, payload in (abo.get("entries") or {}).items():
         ids = mal_by_norm.get(key)
         if not ids:
             continue
-        matched_keys.add(key)
+        # Safety-Guard auch auf der Join-Seite: kurze Norm-Keys (< 4
+        # Woerter) mit WEBTOON-Katalog im Entry duerfen eine MAL-ID nur
+        # bei Genre-Plausibilitaet matchen (DEEP/145375: MAL-Variante
+        # 'Deep' kollidiert mit WEBTOON-Thriller 'DEEP'). Ohne WEBTOON-
+        # Genre im Entry bleibt das bisherige Verhalten (kein Regress).
+        wt_genres = set()
+        for ck, cp in ((payload.get("catalogs") or {}).items()):
+            if ck.startswith("webtoon") and cp.get("genre"):
+                wt_genres |= WEBTOON_GENRE_TO_ANILIST.get(
+                    str(cp["genre"]).upper(), set())
+        short = len(key.split()) < WEBTOON_SAFE_WORDS
         for mid in sorted(ids):
+            if short and wt_genres:
+                have = anilist_genres.get(str(mid)) or set()
+                if not (wt_genres & have):
+                    join_unsafe += 1
+                    continue
+            matched_keys.add(key)
             e = entries.setdefault(mid, {
                 "title": alias["entries"][mid].get("main"),
                 "keys": set()})
             e["keys"].add(key)
+    # WEBTOON-Anreicherung (2026-12-18): mal_id direkt aus den WEBTOON-
+    # Slim-Indizes (Harvester-Enrichment), soweit sie den Safety-Guard
+    # besteht (Kurz-/Suffix-Kollision -> Genre-Plausibilitaet, sonst
+    # unsafe und keine Uebernahme; DEEP/145375 darf nicht durchgereicht
+    # werden).
+    wt_matched = 0
+    wt_unsafe = 0
+    for lang in ("de", "en"):
+        wt = load_json(os.path.join(
+            ROOT, "abo_snapshots", "webtoon_index_%s.json" % lang))
+        if wt is None:
+            print("SKIP abo_alias_bridge: webtoon_index_%s.json fehlt" % lang)
+            continue
+        for nrm, meta in (wt.get("entries") or {}).items():
+            meta = meta or {}
+            if not meta.get("mal_id"):
+                continue
+            if not webtoon_mal_id_safe(nrm, meta, anilist_genres):
+                wt_unsafe += 1
+                continue
+            mid = str(meta["mal_id"])
+            e = entries.setdefault(mid, {
+                "title": (alias.get("entries") or {}).get(mid, {}).get("main")
+                         or meta.get("title"),
+                "keys": set()})
+            if nrm not in e["keys"]:
+                e["keys"].add(nrm)
+                wt_matched += 1
     entries = {mid: {"title": e["title"], "keys": sorted(e["keys"])}
                for mid, e in entries.items()}
     out = {
@@ -527,19 +662,28 @@ def abo_alias_bridge():
                  "(Kanal-Details NICHT dupliziert -> via "
                  "abo_index.entries[key] nachschlagen). Join: abo_index "
                  "(norm-EXAKT) gegen mal_alias_index-Varianten (MAL "
-                 "alternative_titles + AniList-Synonyms). Ein fehlender "
-                 "Eintrag ist KEIN Beleg fuer Nicht-Verfuegbarkeit "
-                 "(Join = Schnittmenge beider Quellen). Multi-ID moeglich. "
+                 "alternative_titles + AniList-Synonyms) PLUS direkte "
+                 "WEBTOON-mal_id-Anreicherung aus webtoon_index_{de,en}.json "
+                 "mit Safety-Guard (kurze Titel nur bei Genre-Plausibilitaet, "
+                 "sonst unsafe -> keine Uebernahme). Ein fehlender Eintrag "
+                 "ist KEIN Beleg fuer Nicht-Verfuegbarkeit (Join = "
+                 "Schnittmenge beider Quellen). Multi-ID moeglich. "
                  "Bewusst schlank: nur der Schnitt beider Quellen, waechst "
                  "nur mit realen Neu-Matches."),
-        "sources": ["abo_snapshots/abo_index.json", "mal_alias_index.json"],
+        "sources": ["abo_snapshots/abo_index.json", "mal_alias_index.json",
+                    "abo_snapshots/webtoon_index_de.json",
+                    "abo_snapshots/webtoon_index_en.json"],
         "matched_abo_keys": len(matched_keys),
+        "webtoon_mal_matches": wt_matched,
+        "webtoon_unsafe_skipped": wt_unsafe,
+        "join_unsafe_skipped": join_unsafe,
         "entries": entries,
     }
     dst = os.path.join(ROOT, "abo_snapshots", "abo_alias_bridge.json")
     dump_json(dst, out)
-    print("OK abo_snapshots/abo_alias_bridge.json (%d MAL-IDs, %d Treffer-Katalogtitel)"
-          % (len(entries), len(matched_keys)))
+    print("OK abo_snapshots/abo_alias_bridge.json (%d MAL-IDs, %d Treffer-Katalogtitel, "
+          "%d WEBTOON-mal_matches, %d+%d unsafe uebersprungen)"
+          % (len(entries), len(matched_keys), wt_matched, wt_unsafe, join_unsafe))
     return dst
 
 
@@ -563,11 +707,25 @@ MANIFEST_REGISTRY = [
     ("abo_snapshots/de_licenses_index.json", "id -> MangaUpdates-Lizenzstatus/Verlage",
      "abo_snapshots/de_licenses.json", "--delicenses", "de-license-check.yml (Mo)"),
     ("abo_snapshots/abo_index.json", "norm. Titel -> Abo-Katalog-Zugehoerigkeit (Schritt-0)",
-     "7 Katalog-Snapshots (mangaplus/mangaup/mangaplaza/jnc/jnc_nina/mm/akibapass)",
-     "--aboindex", "Abo-Katalog-Check (taegl.)"),
+     "9 Katalog-Quellen (mangaplus/mangaup/mangaplaza/jnc/jnc_nina/mm/akibapass + "
+     "webtoon_index_de + webtoon_index_en)",
+     "--aboindex", "Abo-Katalog-Check (Mo) + liest WEBTOON-Indizes aus webtoon-catalog.yml mit"),
     ("abo_snapshots/abo_alias_bridge.json", "MAL-ID -> Abo-Kanaele (Alias-Bruecke Schritt-0)",
-     "abo_snapshots/abo_index.json + mal_alias_index.json",
-     "--aboindex", "Abo-Katalog-Check (taegl.)"),
+     "abo_snapshots/abo_index.json + mal_alias_index.json + webtoon_index_{de,en}.json "
+     "(mal_id mit Safety-Guard)",
+     "--aboindex", "Abo-Katalog-Check (Mo)"),
+    ("abo_snapshots/webtoon_index_de.json", "WEBTOON-Slim-Index DE (norm. Titel -> title_no/genre/status/...)",
+     "abo_snapshots/webtoon_catalog_de.json", "(webtoon_catalog.py --language de)",
+     "webtoon-catalog.yml (Di)"),
+    ("abo_snapshots/webtoon_index_en.json", "WEBTOON-Slim-Index EN (norm. Titel -> title_no/genre/status/...)",
+     "abo_snapshots/webtoon_catalog_en.json", "(webtoon_catalog.py --language en)",
+     "webtoon-catalog.yml (Di)"),
+    ("abo_snapshots/webtoon_reading.json", "WEBTOON-Titel mit MAL-Status reading (Release-Radar)",
+     "webtoon_index_{de,en}.json + mal_manga_index.json", "(webtoon_catalog.py)",
+     "webtoon-catalog.yml (Di)"),
+    ("abo_snapshots/webtoon_changes.json", "WEBTOON-Deltas (new/removed/changed, slim)",
+     "webtoon_catalog_{de,en}.json (Vor-Snapshot)", "(webtoon_catalog.py)",
+     "webtoon-catalog.yml (Di)"),
     ("mal_alias_index.json", "norm-EXAKT-Titel -> MAL-ID (Alias-Bruecke)",
      "MAL API (alias-harvest in mal-export.yml)", "--mal (mitgefuehrt)",
      "mal-export.yml + streaming-rollcheck.yml"),
