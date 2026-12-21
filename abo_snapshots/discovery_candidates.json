@@ -1,26 +1,13 @@
 {
- "generated_at": "2026-12-18T10:57:33.956009+00:00",
+ "generated_at": "2026-12-21T13:01:09.441340+00:00",
  "note": "Vorfilter fuer Abo-Discovery-Check (20./Monat). Fund != Empfehlung: Kandidaten vom Agenten verifizieren (Doppelkauf-Check-Sequenz + MAL-Lesestand nach Format-Lesarten). already_tracked nicht als Neufund melden (Status-Drift pruefen). mp_noise ignorieren.",
  "counts": {
-  "candidates": 115,
+  "candidates": 116,
   "already_tracked": 46,
   "mp_noise": 3
  },
  "candidates": {
   "mangaup": [
-   {
-    "title": "The Marquis and His Second Wife's Idea of a Peaceful Family Dinner Table",
-    "title_id": "1083",
-    "title_url": "https://global.manga-up.com/manga/1083",
-    "platform": "mangaup",
-    "patterns": [
-     "Ehe-Praemisse",
-     "Food/Slow-Life"
-    ],
-    "mal_id": null,
-    "mal_status": null,
-    "mal_score": null
-   },
    {
     "title": "The World is Full of Monsters, but With My Fluffy Feline Companion, I'll Be Okay",
     "title_id": "981",
@@ -223,6 +210,18 @@
     "platform": "mangaplus",
     "patterns": [
      "Slow-Life/Iyashikei"
+    ],
+    "mal_id": null,
+    "mal_status": null,
+    "mal_score": null
+   },
+   {
+    "title": "The Gyaru Who Stops Time",
+    "title_id": "100890",
+    "title_url": "https://mangaplus.shueisha.co.jp/titles/100890",
+    "platform": "mangaplus",
+    "patterns": [
+     "Gal-x-Introvert"
     ],
     "mal_id": null,
     "mal_status": null,
@@ -1336,6 +1335,18 @@
     "mal_score": null
    },
    {
+    "title": "[jnc] What's with the Bag, Kamiyama-san? (Manga)",
+    "title_id": "what-s-with-the-bag-kamiyama-san-manga",
+    "title_url": "https://j-novel.club/series/what-s-with-the-bag-kamiyama-san-manga",
+    "platform": "jnc",
+    "patterns": [
+     "Food/Slow-Life"
+    ],
+    "mal_id": null,
+    "mal_status": null,
+    "mal_score": null
+   },
+   {
     "title": "[jnc_nina] 7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy! (Light Novel)",
     "title_id": "7th-time-loop-the-villainess-enjoys-a-carefree-life-married-to-her-worst-enemy-light-novel",
     "title_url": "https://j-novel.club/series/7th-time-loop-the-villainess-enjoys-a-carefree-life-married-to-her-worst-enemy-light-novel",
@@ -1504,6 +1515,19 @@
    ],
    "mal_id": 157784,
    "mal_status": "reading",
+   "mal_score": 8
+  },
+  {
+   "title": "The Marquis and His Second Wife's Idea of a Peaceful Family Dinner Table",
+   "title_id": "1083",
+   "title_url": "https://global.manga-up.com/manga/1083",
+   "platform": "mangaup",
+   "patterns": [
+    "Ehe-Praemisse",
+    "Food/Slow-Life"
+   ],
+   "mal_id": 197834,
+   "mal_status": "completed",
    "mal_score": 8
   },
   {
@@ -1946,18 +1970,6 @@
     "Kreaturen/Fantasy"
    ],
    "mal_id": 174676,
-   "mal_status": "plan_to_read",
-   "mal_score": 0
-  },
-  {
-   "title": "[jnc] What's with the Bag, Kamiyama-san? (Manga)",
-   "title_id": "what-s-with-the-bag-kamiyama-san-manga",
-   "title_url": "https://j-novel.club/series/what-s-with-the-bag-kamiyama-san-manga",
-   "platform": "jnc",
-   "patterns": [
-    "Food/Slow-Life"
-   ],
-   "mal_id": 139352,
    "mal_status": "plan_to_read",
    "mal_score": 0
   },
