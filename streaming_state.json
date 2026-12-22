@@ -239,7 +239,37 @@
     62550,
     40421,
     54791,
-    58222
+    58222,
+    62634,
+    49053,
+    60427,
+    37349,
+    21273,
+    29787,
+    64468,
+    852,
+    7578,
+    43692,
+    48707,
+    53148,
+    17895,
+    8425,
+    56843,
+    45620,
+    16,
+    31859,
+    387,
+    43438,
+    20583,
+    59457,
+    36094,
+    4551,
+    54362,
+    59055,
+    21855,
+    55597,
+    58735,
+    9289
   ],
   "cycle": 3,
   "cycle_started": "2026-12-14T19:14:16.997Z",
@@ -342,6 +372,37 @@
         }
       ],
       "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "852": {
+      "title": "Gokinjo Monogatari",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Monogatari",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GEVUW339P"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [
+        {
+          "provider": "ada",
+          "name": "ADN (Amazon-Channel)",
+          "tier": "adn_channel_caveat",
+          "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.380b4162-7c0f-4a4f-a54a-4bd56612a7de"
+        }
+      ],
       "legal_de_other_providers": []
     },
     "918": {
@@ -622,6 +683,52 @@
         }
       ]
     },
+    "8425": {
+      "title": "Gosick",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Gosick",
+      "my_direct_hits": [
+        {
+          "provider": "amp",
+          "name": "Amazon Prime Video",
+          "tier": "direct",
+          "note": null,
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.91b75e17-bbb0-43d9-9d74-8ab7ed521338"
+        }
+      ],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.91b75e17-bbb0-43d9-9d74-8ab7ed521338"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "jyn",
+          "name": "Joyn (nicht abonniert)",
+          "tier": "other",
+          "note": "Echter Streaming-Dienst ohne Sebastians Abo -> Re-Lizenz-Monitoring-Signal.",
+          "url": "https://www.joyn.de/serien/gosick"
+        },
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.efc29f8d-82e7-429a-81fe-f7870534ce25"
+        }
+      ]
+    },
     "8676": {
       "title": "Amagami SS",
       "mal_status": "plan_to_watch",
@@ -650,6 +757,29 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.744c5f80-f490-4f62-981b-1f6d0f24e659"
         }
       ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "9289": {
+      "title": "Hanasaku Iroha",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_channel",
+      "match_confidence": "exact",
+      "jw_title": "Hanasaku Iroha",
+      "my_direct_hits": [],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.f9b7be31-ba83-437d-9b7d-c1136dbf3972"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
@@ -1115,6 +1245,103 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "20583": {
+      "title": "Haikyuu!!",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Haikyu!!",
+      "my_direct_hits": [
+        {
+          "provider": "nfx",
+          "name": "Netflix",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.netflix.com/title/80090673"
+        },
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GEVUWJE3G"
+        },
+        {
+          "provider": "nfa",
+          "name": "Netflix (Standard with Ads)",
+          "tier": "direct",
+          "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+          "url": "https://www.netflix.com/title/80090673"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [
+        {
+          "provider": "rlm",
+          "name": "RTL+ Max (Amazon Channel)",
+          "tier": "channel_candidate",
+          "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8f8919a-fb5e-4ad7-be5b-7cf5bbb8d3ab"
+        }
+      ],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.c11fc63a-a06b-48f3-a671-7d6883e24a91"
+        }
+      ],
+      "adn_channel_caveat": [
+        {
+          "provider": "ada",
+          "name": "ADN (Amazon-Channel)",
+          "tier": "adn_channel_caveat",
+          "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8f8919a-fb5e-4ad7-be5b-7cf5bbb8d3ab"
+        }
+      ],
+      "legal_de_other_providers": [
+        {
+          "provider": "rps",
+          "name": "RTL+",
+          "tier": "other",
+          "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+          "url": "https://plus.rtl.de/video-tv/serien/haikyu-1044326"
+        },
+        {
+          "provider": "tog",
+          "name": "TOGGO (kostenlos, ad-financed)",
+          "tier": "other",
+          "note": "RTL-Kids-Plattform toggo.de, gratis/werbefinanziert – legales Streaming-Signal, aber kein Abo-Dienst.",
+          "url": "https://www.toggo.de/haikyu-pty652"
+        },
+        {
+          "provider": "akp",
+          "name": "Akibapass (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://www.akibapass.tv/products/haikyu-s1-1"
+        },
+        {
+          "provider": "akp",
+          "name": "Akibapass (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://www.akibapass.tv/products/haikyu-de-season-1-2"
+        },
+        {
+          "provider": "rkl",
+          "name": null,
+          "tier": "other",
+          "note": "unmapped shortName – Map verfeinern",
+          "url": "https://www.rakuten.tv/de/live_channels/akiba-anime?info_channel_id=akiba-anime&info_type=live_programs&info_content_id=1032672834"
+        }
+      ]
+    },
     "21405": {
       "title": "Bokura wa Minna Kawai-sou",
       "mal_status": "plan_to_watch",
@@ -1134,6 +1361,37 @@
           "tier": "adn_channel_caveat",
           "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0c225403-8e3b-44c8-b68a-66ca24c58cdc"
+        }
+      ],
+      "legal_de_other_providers": []
+    },
+    "21855": {
+      "title": "Hanamonogatari",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Monogatari",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GEVUW339P"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [
+        {
+          "provider": "ada",
+          "name": "ADN (Amazon-Channel)",
+          "tier": "adn_channel_caveat",
+          "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.380b4162-7c0f-4a4f-a54a-4bd56612a7de"
         }
       ],
       "legal_de_other_providers": []
@@ -1585,6 +1843,29 @@
         }
       ]
     },
+    "31859": {
+      "title": "Hai to Gensou no Grimgar",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Grimgar, Ashes and Illusions",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G4VUQEP24"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "31904": {
       "title": "Big Order (TV)",
       "mal_status": "plan_to_watch",
@@ -1992,6 +2273,45 @@
       "crunchyroll_channel_caveat": [],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
+    },
+    "37349": {
+      "title": "Goblin Slayer",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Goblin Slayer",
+      "my_direct_hits": [
+        {
+          "provider": "amp",
+          "name": "Amazon Prime Video",
+          "tier": "direct",
+          "note": null,
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.08ad52e9-8818-4ecb-8f35-058685210cf5"
+        }
+      ],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.08ad52e9-8818-4ecb-8f35-058685210cf5"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.61834376-ed4f-4023-aeb8-77d64030b60e"
+        }
+      ]
     },
     "37379": {
       "title": "Chihayafuru 3",
@@ -3126,6 +3446,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "54362": {
+      "title": "Hametsu no Oukoku",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "The Kingdoms of Ruin",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1U24980"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.883811dc-d474-496a-be19-c0f7e67d6348"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "54703": {
       "title": "Fumetsu no Anata e Season 3",
       "mal_status": "plan_to_watch",
@@ -3274,6 +3625,37 @@
       ],
       "legal_de_other_providers": []
     },
+    "55597": {
+      "title": "Hananoi-kun to Koi no Yamai",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Hananoi-kun to Koi no Yamai",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GN7UDMDP5"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0ac1baef-db51-4b52-906d-4225f31c7f8c"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "55830": {
       "title": "Fate/strange Fake",
       "mal_status": "plan_to_watch",
@@ -3405,6 +3787,37 @@
       ],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
+    },
+    "56843": {
+      "title": "Goukon ni Ittara Onna ga Inakatta Hanashi",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_channel",
+      "match_confidence": "exact",
+      "jw_title": "How I Attended an All-Guy's Mixer",
+      "my_direct_hits": [],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.022c19b1-7121-4b05-ac1f-02a55f9eea6d"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "akp",
+          "name": "Akibapass (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://www.akibapass.tv/products/how-i-attended-an-all-guy-s-mixer-omu-season-1"
+        }
+      ]
     },
     "56877": {
       "title": "Ao no Orchestra Season 2",
@@ -3769,6 +4182,37 @@
         }
       ]
     },
+    "59457": {
+      "title": "Haite Kudasai, Takamine-san",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Please Put Them On, Takamine-san",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G31UVE9ZP"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.297aa1ab-69b0-48ae-acdd-61908ef22e82"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "59467": {
       "title": "Chiyu Mahou no Machigatta Tsukaikata 2nd Season",
       "mal_status": "plan_to_watch",
@@ -3903,6 +4347,37 @@
           "tier": "cr_channel_caveat",
           "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.fa00fbd0-54ee-4610-a950-e86c470a2d63"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "60427": {
+      "title": "Gnosia",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-22T10:13:25.998Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "GNOSIA",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GE00365134ENUS"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.48218e5a-b445-47bf-9570-831d03aac40f"
         }
       ],
       "adn_channel_caveat": [],
