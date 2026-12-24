@@ -299,7 +299,37 @@
     62804,
     21877,
     58913,
-    62584
+    62584,
+    61015,
+    55774,
+    28825,
+    36296,
+    65653,
+    37007,
+    62100,
+    64551,
+    33654,
+    20853,
+    56646,
+    64487,
+    63601,
+    65103,
+    20431,
+    35075,
+    37029,
+    14753,
+    54856,
+    65778,
+    63293,
+    10408,
+    61199,
+    17919,
+    8426,
+    10935,
+    35557,
+    40230,
+    431,
+    63469
   ],
   "cycle": 3,
   "cycle_started": "2026-12-14T19:14:16.997Z",
@@ -1112,6 +1142,51 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "14753": {
+      "title": "Hori-san to Miyamura-kun",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Horimiya",
+      "my_direct_hits": [
+        {
+          "provider": "nfx",
+          "name": "Netflix",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.netflix.com/title/81020819"
+        },
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GVWU8N11G"
+        },
+        {
+          "provider": "nfa",
+          "name": "Netflix (Standard with Ads)",
+          "tier": "direct",
+          "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+          "url": "https://www.netflix.com/title/81020819"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e84aaf58-e58f-47c4-a9a4-32ff9819d308"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "15039": {
       "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. Movie",
       "mal_status": "plan_to_watch",
@@ -1471,6 +1546,37 @@
           "url": "https://www.rakuten.tv/de/live_channels/akiba-anime?info_channel_id=akiba-anime&info_type=live_programs&info_content_id=1032672834"
         }
       ]
+    },
+    "20853": {
+      "title": "Hitsugi no Chaika",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Joran: The Princess of Snow and Blood",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G9DUEDN50"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.33b08100-a3ce-4d7b-826d-f095a2d41654"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
     },
     "21405": {
       "title": "Bokura wa Minna Kawai-sou",
@@ -2281,6 +2387,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "35557": {
+      "title": "Houseki no Kuni",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_channel",
+      "match_confidence": "exact",
+      "jw_title": "Das Land der Juwelen",
+      "my_direct_hits": [],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d6a43d1e-936e-4443-a719-cc30976c3ea7"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.da49e65d-5b70-4775-9d0f-95ef3d9acb78"
+        }
+      ]
+    },
     "35608": {
       "title": "Chuunibyou demo Koi ga Shitai! Movie: Take On Me",
       "mal_status": "plan_to_watch",
@@ -2378,6 +2515,37 @@
       "my_channel_hits": [],
       "channel_candidates": [],
       "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "36296": {
+      "title": "Hinamatsuri",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Hinamatsuri",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G4VUQJ3G7"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.5aec3e20-e712-4365-a160-b801c80bcc5a"
+        }
+      ],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
@@ -2930,6 +3098,37 @@
           "tier": "cr_channel_caveat",
           "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.1eb280ba-185d-051d-9d8b-cd2026397d07"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "40230": {
+      "title": "Housekishou Richard-shi no Nazo Kantei",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "The Case Files of Jeweler Richard",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GRW4WWDMY"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.6b6d26d9-c186-4c9d-9a46-3b985ec1df90"
         }
       ],
       "adn_channel_caveat": [],
@@ -4088,6 +4287,51 @@
         }
       ]
     },
+    "54856": {
+      "title": "Horimiya: Piece",
+      "mal_status": "on_hold",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Horimiya",
+      "my_direct_hits": [
+        {
+          "provider": "nfx",
+          "name": "Netflix",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.netflix.com/title/81020819"
+        },
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GVWU8N11G"
+        },
+        {
+          "provider": "nfa",
+          "name": "Netflix (Standard with Ads)",
+          "tier": "direct",
+          "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+          "url": "https://www.netflix.com/title/81020819"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e84aaf58-e58f-47c4-a9a4-32ff9819d308"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "54915": {
       "title": "5-toubun no Hanayome∽",
       "mal_status": "plan_to_watch",
@@ -4197,6 +4441,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "55774": {
+      "title": "Himesama \"Goumon\" no Jikan desu",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "'Tis Time for \"Torture,\" Princess",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GMKUXP07K/episode-1"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.071f8443-314d-4ed4-b3f9-f5bab20f1d22"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "55830": {
       "title": "Fate/strange Fake",
       "mal_status": "plan_to_watch",
@@ -4281,6 +4556,29 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.86890942-b13d-4ee9-9a78-9c870eb17d1a"
         }
       ]
+    },
+    "56646": {
+      "title": "Hokuto no Ken: Fist of the North Star",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Fist of the North Star: HOKUTO NO KEN",
+      "my_direct_hits": [
+        {
+          "provider": "amp",
+          "name": "Amazon Prime Video",
+          "tier": "direct",
+          "note": null,
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d1393f28-73de-40bb-a1e3-45f3212cee27"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
     },
     "56647": {
       "title": "Ao no Miburo",
@@ -5725,6 +6023,37 @@
         }
       ]
     },
+    "63293": {
+      "title": "Hotaru no Yomeiri",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Firefly Wedding",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GE00384155FRFR"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d518b586-4bdb-4c0a-8877-a182a4a853b0"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "63409": {
       "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
       "mal_status": "watching",
@@ -6032,6 +6361,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "64551": {
+      "title": "Hitoribocchi no Isekai Kouryaku 2nd Season",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Hitoribocchi no Marumaruseikatsu",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GR9VKZ7W6"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.bff5c70b-bc2b-4d5e-84d3-d9cdc737d641"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "64569": {
       "title": "7-nin no Nemurihime",
       "mal_status": "plan_to_watch",
@@ -6178,6 +6538,37 @@
           "tier": "cr_channel_caveat",
           "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.0744ef87-5c21-4f15-a33a-4f028cb9067d"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "65103": {
+      "title": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Kizokuin no Toshokan wo Sukuitai!",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-24T10:23:03.152Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Ascendance of a Bookworm",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GY9V1N88R"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.60eaee33-6c82-4648-a11e-d13915022b25"
         }
       ],
       "adn_channel_caveat": [],
