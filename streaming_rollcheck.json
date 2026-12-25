@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-24T10:23:03.152Z",
+  "run": "2026-12-25T10:31:42.350Z",
   "source": "apis.justwatch.com/graphql (DE, Katalogstufe)",
   "chunk_size": 30,
   "disclaimer": "Fund != Empfehlung; Katalogstufe, keine Video-Ebenen-Verifikation. Treffer-Tiers: hit_direct (Abo-Dienst direkt) > hit_channel (aniverse-Prime-Channel) > hit_channel_candidate (Prime-Channel-Verdacht) > hit_cr_channel_caveat / hit_adn_channel_caveat (Channel-Katalog weicht ab – nicht CR-/ADN-direct!) ; de_legal_only = legal in DE verfügbar, aber nicht auf eigenen Diensten (Re-Lizenz-Monitoring-Signal). buy_physical = Disc/Kauf, kein Streaming-Signal. werstreamt.es verworfen: 301-Selbstloop (Anti-Bot), für Automation unbrauchbar. V8.5: adn_video-Feld = ADN-Video-Ebenen-Check (available/languages/episode_count aus ADN-Show-Seite); Geo-Caveat – s. adn_check.geo_suspect.",
@@ -14,29 +14,29 @@
   },
   "universe": {
     "status_filter": "alles außer dropped/completed",
-    "count": 994
+    "count": 996
   },
   "cycle": {
     "number": 3,
     "started": "2026-12-14T19:14:16.997Z",
-    "processed_before": 300,
-    "universe": 994,
+    "processed_before": 330,
+    "universe": 996,
     "cycle_completed_last_run": false
   },
   "chunk": {
     "count": 30,
-    "first_mal_id": 61015,
-    "last_mal_id": 63469
+    "first_mal_id": 58919,
+    "last_mal_id": 228
   },
   "chunk_results": [
     {
-      "mal_id": 61015,
-      "title": "Himekishi-sama no Himo",
+      "mal_id": 58919,
+      "title": "Hyakuemu.",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Himekishi-sama no Himo",
-        "jw_id": "ts469798",
-        "jw_title": "He Is a Kept Man for Princess Knight.",
+        "searched_as": "ひゃくえむ。",
+        "jw_id": "ts326835",
+        "jw_title": "バナナマン日村が歩く!ウォーキングのひむ太郎",
         "jw_path": null,
         "match_confidence": null,
         "verdict": "no_hit",
@@ -52,128 +52,13 @@
       "errors": []
     },
     {
-      "mal_id": 55774,
-      "title": "Himesama \"Goumon\" no Jikan desu",
+      "mal_id": 9996,
+      "title": "Hyouge Mono",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Himesama \"Goumon\" no Jikan desu",
-        "jw_id": "ts396184",
-        "jw_title": "'Tis Time for \"Torture,\" Princess",
-        "jw_path": "/de/Serie/tis-time-for-torture-princess",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GMKUXP07K/episode-1"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.071f8443-314d-4ed4-b3f9-f5bab20f1d22"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 28825,
-      "title": "Himouto! Umaru-chan",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Himouto! Umaru-chan",
-        "jw_id": "ts43485",
-        "jw_title": "Himouto! Umaru-chan",
-        "jw_path": "/de/Serie/Himouto-Umaru-chan",
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 36296,
-      "title": "Hinamatsuri",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hinamatsuri",
-        "jw_id": "ts78392",
-        "jw_title": "Hinamatsuri",
-        "jw_path": "/de/Serie/hinamatsuri",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/G4VUQJ3G7"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.5aec3e20-e712-4365-a160-b801c80bcc5a"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1056567158"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 65653,
-      "title": "Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi",
-      "status": "plan_to_watch",
-      "result": {
-        "verdict": "no_match"
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 37007,
-      "title": "Hinomaruzumou",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hinomaruzumou",
-        "jw_id": "ts84395",
-        "jw_title": "Hinomaru Sumo",
+        "searched_as": "Hyouge Mono",
+        "jw_id": "ts79028",
+        "jw_title": "Hyouge Mono",
         "jw_path": null,
         "match_confidence": null,
         "verdict": "no_hit",
@@ -189,134 +74,14 @@
       "errors": []
     },
     {
-      "mal_id": 62100,
-      "title": "Hirayasumi",
+      "mal_id": 12189,
+      "title": "Hyouka",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Hirayasumi",
-        "jw_id": "ts491550",
-        "jw_title": "Hirayasumi",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 64551,
-      "title": "Hitoribocchi no Isekai Kouryaku 2nd Season",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "ひとりぼっちの異世界攻略 第2期",
-        "jw_id": "ts87519",
-        "jw_title": "Hitoribocchi no Marumaruseikatsu",
-        "jw_path": "/de/Serie/hitoribotsuchino-Sheng-Huo",
-        "match_confidence": "token",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GR9VKZ7W6"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.bff5c70b-bc2b-4d5e-84d3-d9cdc737d641"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 33654,
-      "title": "Hitorijime My Hero",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hitorijime My Hero",
-        "jw_id": "ts58048",
-        "jw_title": "Hitorijime My Hero",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 20853,
-      "title": "Hitsugi no Chaika",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Chaika -The Coffin Princess-",
-        "jw_id": "ts272294",
-        "jw_title": "Joran: The Princess of Snow and Blood",
-        "jw_path": "/de/Serie/Joran-The-Princess-of-Snow-and-Blood",
-        "match_confidence": "token",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/G9DUEDN50"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.33b08100-a3ce-4d7b-826d-f095a2d41654"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 56646,
-      "title": "Hokuto no Ken: Fist of the North Star",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hokuto no Ken: Fist of the North Star",
-        "jw_id": "ts522949",
-        "jw_title": "Fist of the North Star: HOKUTO NO KEN",
-        "jw_path": "/de/Serie/fist-of-the-north-star-hokuto-no-ken",
+        "searched_as": "Hyouka",
+        "jw_id": "ts39133",
+        "jw_title": "Hyouka",
+        "jw_path": "/de/Serie/Hyouka",
         "match_confidence": "exact",
         "verdict": "hit_direct",
         "my_direct_hits": [
@@ -325,21 +90,58 @@
             "name": "Amazon Prime Video",
             "tier": "direct",
             "note": null,
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d1393f28-73de-40bb-a1e3-45f3212cee27"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.baedb50e-be46-46d1-98d4-5d9d1b3d0250"
           }
         ],
-        "my_channel_hits": [],
+        "my_channel_hits": [
+          {
+            "provider": "ava",
+            "name": "aniverse (Prime Channel)",
+            "tier": "channel",
+            "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.baedb50e-be46-46d1-98d4-5d9d1b3d0250"
+          }
+        ],
         "channel_candidates": [],
         "crunchyroll_channel_caveat": [],
         "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "jyn",
+            "name": "Joyn (nicht abonniert)",
+            "tier": "other",
+            "note": "Echter Streaming-Dienst ohne Sebastians Abo -> Re-Lizenz-Monitoring-Signal.",
+            "url": "https://www.joyn.de/serien/hyouka"
+          },
+          {
+            "provider": "amz",
+            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+            "tier": "other",
+            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.6aabe60d-6907-49d9-bf3e-92807cc65cf2"
+          }
+        ],
         "buy_physical_offers": [
           {
             "provider": "pva",
             "name": "Prime Video (Kauf/Leihe, pva)",
             "tier": "buy_physical",
             "note": "Transaktional, kein Abo-Signal (Nutzer-Check Yona 23.10.2026).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d1393f28-73de-40bb-a1e3-45f3212cee27"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.baedb50e-be46-46d1-98d4-5d9d1b3d0250"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1063316610"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B07WWSJ5N2?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
           }
         ],
         "de_legal_availability": true
@@ -347,8 +149,8 @@
       "errors": []
     },
     {
-      "mal_id": 64487,
-      "title": "Hokuto no Ken: Fist of the North Star Part 2",
+      "mal_id": 13469,
+      "title": "Hyouka: Motsubeki Mono wa",
       "status": "plan_to_watch",
       "result": {
         "verdict": "no_match"
@@ -356,36 +158,14 @@
       "errors": []
     },
     {
-      "mal_id": 63601,
-      "title": "Hone Dragon no Mana Musume",
+      "mal_id": 64254,
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Hone Dragon no Mana Musume",
-        "jw_id": "ts558885",
-        "jw_title": "Hone Dragon no Manamusume",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 65103,
-      "title": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Kizokuin no Toshokan wo Sukuitai!",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Kizokuin no Toshokan wo Sukuitai!",
-        "jw_id": "ts217704",
-        "jw_title": "Ascendance of a Bookworm",
-        "jw_path": "/de/Serie/Ben-Hao-kinoXia-Ke-Shang",
+        "searched_as": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+        "jw_id": "ts377736",
+        "jw_title": "The Iceblade Sorcerer Shall Rule the World",
+        "jw_path": "/de/Serie/the-iceblade-sorcerer-shall-rule-the-world",
         "match_confidence": "token",
         "verdict": "hit_direct",
         "my_direct_hits": [
@@ -394,7 +174,7 @@
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/GY9V1N88R"
+            "url": "https://www.crunchyroll.com/watch/G2XU0GVJ1"
           }
         ],
         "my_channel_hits": [],
@@ -405,7 +185,7 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.60eaee33-6c82-4648-a11e-d13915022b25"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e9770b58-b8ee-433d-bf48-6f2b6169c4a4"
           }
         ],
         "adn_channel_caveat": [],
@@ -416,283 +196,65 @@
       "errors": []
     },
     {
-      "mal_id": 20431,
-      "title": "Hoozuki no Reitetsu",
+      "mal_id": 62018,
+      "title": "Ichijouma Mankitsugurashi!",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Hoozuki no Reitetsu",
-        "jw_id": "ts23229",
-        "jw_title": "Hozuki's Coolheadedness",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 35075,
-      "title": "Hoozuki no Reitetsu 2nd Season",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hoozuki no Reitetsu 2nd Season",
-        "jw_id": "ts23229",
-        "jw_title": "Hozuki's Coolheadedness",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 37029,
-      "title": "Hoozuki no Reitetsu 2nd Season: Sono Ni",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hoozuki no Reitetsu 2nd Season: Sono Ni",
-        "jw_id": "ts80716",
-        "jw_title": "Hoozuki no Reitetsu 2nd Season: Sono Ni",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 14753,
-      "title": "Hori-san to Miyamura-kun",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hori-san to Miyamura-kun",
-        "jw_id": "ts254486",
-        "jw_title": "Horimiya",
-        "jw_path": "/de/Serie/Horimiya",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/81020819"
-          },
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GVWU8N11G"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/81020819"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e84aaf58-e58f-47c4-a9a4-32ff9819d308"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B0DZCH9MS5?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B0DZCHWGRS?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "bue",
-            "name": "Bücher.de (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.awin1.com/pclick.php?p=43811273390&a=400165&m=14584"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1073252701"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1073259135"
-          },
-          {
-            "provider": "bue",
-            "name": "Bücher.de (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.awin1.com/pclick.php?p=43811273517&a=400165&m=14584"
-          },
-          {
-            "provider": "hgl",
-            "name": "Hugendubel (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-50276542)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fdvd%2Fhorimiya_staffel_1_vol_1_dvd_mit_sammelschuber-50276542-produkt-details.html)"
-          }
-        ],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 54856,
-      "title": "Horimiya: Piece",
-      "status": "on_hold",
-      "result": {
-        "searched_as": "Horimiya: Piece",
-        "jw_id": "ts254486",
-        "jw_title": "Horimiya",
-        "jw_path": "/de/Serie/Horimiya",
+        "searched_as": "Ichijouma Mankitsugurashi!",
+        "jw_id": "ts488482",
+        "jw_title": "Ichijōma Mankitsu Gurashi!",
+        "jw_path": "/de/Serie/ichijoma-mankitsu-gurashi",
         "match_confidence": "token",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "nfx",
-            "name": "Netflix",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.netflix.com/title/81020819"
-          },
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GVWU8N11G"
-          },
-          {
-            "provider": "nfa",
-            "name": "Netflix (Standard with Ads)",
-            "tier": "direct",
-            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
-            "url": "https://www.netflix.com/title/81020819"
-          }
-        ],
+        "verdict": "hit_adn_channel_caveat",
+        "my_direct_hits": [],
         "my_channel_hits": [],
         "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [
           {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e84aaf58-e58f-47c4-a9a4-32ff9819d308"
+            "provider": "ada",
+            "name": "ADN (Amazon-Channel)",
+            "tier": "adn_channel_caveat",
+            "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.346ce92f-d242-4d70-9624-9e987e8f9d96"
           }
         ],
-        "adn_channel_caveat": [],
         "legal_de_other_providers": [],
-        "buy_physical_offers": [
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B0DZCH9MS5?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "adb",
-            "name": "Amazon (Kauf)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.amazon.de/dp/B0DZCHWGRS?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
-          },
-          {
-            "provider": "bue",
-            "name": "Bücher.de (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.awin1.com/pclick.php?p=43811273390&a=400165&m=14584"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1073252701"
-          },
-          {
-            "provider": "thl",
-            "name": "Thalia (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.thalia.de/shop/home/artikeldetails/A1073259135"
-          },
-          {
-            "provider": "bue",
-            "name": "Bücher.de (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://www.awin1.com/pclick.php?p=43811273517&a=400165&m=14584"
-          },
-          {
-            "provider": "hgl",
-            "name": "Hugendubel (Disc)",
-            "tier": "buy_physical",
-            "note": null,
-            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-50276542)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fdvd%2Fhorimiya_staffel_1_vol_1_dvd_mit_sammelschuber-50276542-produkt-details.html)"
-          }
-        ],
+        "buy_physical_offers": [],
         "de_legal_availability": true
       },
       "errors": []
     },
     {
-      "mal_id": 65778,
-      "title": "Hoshi Tabi Shounen",
+      "mal_id": 35413,
+      "title": "Imouto sae Ireba Ii.",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Hoshi Tabi Shounen",
-        "jw_id": "ts82229",
-        "jw_title": "Shounen Onmyouji",
+        "searched_as": "Imouto sae Ireba Ii.",
+        "jw_id": "ts75766",
+        "jw_title": "A Sister's All You Need",
+        "jw_path": "/de/Serie/A-Sisters-All-You-Need",
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 20457,
+      "title": "Inari, Konkon, Koi Iroha.",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Inari, Konkon, Koi Iroha.",
+        "jw_id": "ts39096",
+        "jw_title": "Inari Kon Kon",
         "jw_path": null,
         "match_confidence": null,
         "verdict": "no_hit",
@@ -708,46 +270,8 @@
       "errors": []
     },
     {
-      "mal_id": 63293,
-      "title": "Hotaru no Yomeiri",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hotaru no Yomeiri",
-        "jw_id": "ts516716",
-        "jw_title": "Firefly Wedding",
-        "jw_path": "/de/Serie/firefly-wedding",
-        "match_confidence": "exact",
-        "verdict": "hit_direct",
-        "my_direct_hits": [
-          {
-            "provider": "cru",
-            "name": "Crunchyroll",
-            "tier": "direct",
-            "note": null,
-            "url": "https://www.crunchyroll.com/watch/GE00384155FRFR"
-          }
-        ],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [
-          {
-            "provider": "cra",
-            "name": "Crunchyroll (Amazon-Channel)",
-            "tier": "cr_channel_caveat",
-            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d518b586-4bdb-4c0a-8877-a182a4a853b0"
-          }
-        ],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": true
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 10408,
-      "title": "Hotarubi no Mori e",
+      "mal_id": 22057,
+      "title": "Inari, Konkon, Koi Iroha. Inari, Konkon, Semishigure.",
       "status": "plan_to_watch",
       "result": {
         "verdict": "no_match"
@@ -755,13 +279,35 @@
       "errors": []
     },
     {
-      "mal_id": 61199,
-      "title": "Houkago Kitaku Biyori",
+      "mal_id": 63310,
+      "title": "Ingoku Danchi",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Houkago Kitaku Biyori",
-        "jw_id": "ts569325",
-        "jw_title": "Houkago Kitaku Biyori",
+        "searched_as": "Ingoku Danchi",
+        "jw_id": "ts524496",
+        "jw_title": "Ingoku Danchi: Deviant's Apartment Complex",
+        "jw_path": "/de/Serie/ingoku-danchi-deviants-apartment-complex",
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 468,
+      "title": "Innocence",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Innocence",
+        "jw_id": "ts272227",
+        "jw_title": "Innocence",
         "jw_path": null,
         "match_confidence": null,
         "verdict": "no_hit",
@@ -777,81 +323,403 @@
       "errors": []
     },
     {
-      "mal_id": 17919,
-      "title": "Houkago no Pleiades (TV)",
+      "mal_id": 249,
+      "title": "InuYasha",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Houkago no Pleiades (TV)",
-        "jw_id": "ts88290",
-        "jw_title": "Wish Upon the Pleiades",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 8426,
-      "title": "Hourou Musuko",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hourou Musuko",
-        "jw_id": "ts34788",
-        "jw_title": "Wandering Son",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 10935,
-      "title": "Hourou Musuko Specials",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Hourou Musuko Specials",
-        "jw_id": "ts34788",
-        "jw_title": "Wandering Son",
-        "jw_path": null,
-        "match_confidence": null,
-        "verdict": "no_hit",
-        "my_direct_hits": [],
-        "my_channel_hits": [],
-        "channel_candidates": [],
-        "crunchyroll_channel_caveat": [],
-        "adn_channel_caveat": [],
-        "legal_de_other_providers": [],
-        "buy_physical_offers": [],
-        "de_legal_availability": false
-      },
-      "errors": []
-    },
-    {
-      "mal_id": 35557,
-      "title": "Houseki no Kuni",
-      "status": "plan_to_watch",
-      "result": {
-        "searched_as": "Houseki no Kuni",
-        "jw_id": "ts75773",
-        "jw_title": "Das Land der Juwelen",
-        "jw_path": "/de/Serie/Das-Land-der-Juwelen",
+        "searched_as": "InuYasha",
+        "jw_id": "ts21034",
+        "jw_title": "Inuyasha",
+        "jw_path": "/de/Serie/Inuyasha",
         "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GJWU2E33D"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [
+          {
+            "provider": "rlm",
+            "name": "RTL+ Max (Amazon Channel)",
+            "tier": "channel_candidate",
+            "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8871598-c612-41b2-b573-4d8ea2e4036e"
+          }
+        ],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d329cf1f-8542-4b1f-a45a-a7196729be49"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "amz",
+            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+            "tier": "other",
+            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d8a7d1df-bec0-49c3-81d8-dde91ee63f64"
+          },
+          {
+            "provider": "rps",
+            "name": "RTL+",
+            "tier": "other",
+            "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+            "url": "https://plus.rtl.de/video-tv/serien/inuyasha-1062246"
+          }
+        ],
+        "buy_physical_offers": [
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-23842124)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fdvd%2Fmasashi_ikeda_yasunao_aoki-inuyasha_tv_serie_box_1-23842124-produkt-details.html)"
+          },
+          {
+            "provider": "vdb",
+            "name": "Videobuster (Kauf/Leihe)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.videobuster.de/dvd-bluray-verleih/74415/inuyasha-the-movie-1-affections-touching-across-time?campaign=vb50feed#rental&rental-dvd"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1052013730"
+          },
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-34002963)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fblu_ray%2Fmasashi_ikeda_yasunao_aoki-inuyasha_tv_serie_box_7_final_arc_episoden_1_26_3_blu_rays_-34002963-produkt-details.html)"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1051701766"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 452,
+      "title": "InuYasha Movie 1: Toki wo Koeru Omoi",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "InuYasha Movie 1: Toki wo Koeru Omoi",
+        "jw_id": "ts21034",
+        "jw_title": "Inuyasha",
+        "jw_path": "/de/Serie/Inuyasha",
+        "match_confidence": "token",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GJWU2E33D"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [
+          {
+            "provider": "rlm",
+            "name": "RTL+ Max (Amazon Channel)",
+            "tier": "channel_candidate",
+            "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8871598-c612-41b2-b573-4d8ea2e4036e"
+          }
+        ],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d329cf1f-8542-4b1f-a45a-a7196729be49"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "amz",
+            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+            "tier": "other",
+            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d8a7d1df-bec0-49c3-81d8-dde91ee63f64"
+          },
+          {
+            "provider": "rps",
+            "name": "RTL+",
+            "tier": "other",
+            "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+            "url": "https://plus.rtl.de/video-tv/serien/inuyasha-1062246"
+          }
+        ],
+        "buy_physical_offers": [
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-23842124)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fdvd%2Fmasashi_ikeda_yasunao_aoki-inuyasha_tv_serie_box_1-23842124-produkt-details.html)"
+          },
+          {
+            "provider": "vdb",
+            "name": "Videobuster (Kauf/Leihe)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.videobuster.de/dvd-bluray-verleih/74415/inuyasha-the-movie-1-affections-touching-across-time?campaign=vb50feed#rental&rental-dvd"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1052013730"
+          },
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-34002963)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fblu_ray%2Fmasashi_ikeda_yasunao_aoki-inuyasha_tv_serie_box_7_final_arc_episoden_1_26_3_blu_rays_-34002963-produkt-details.html)"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1051701766"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 450,
+      "title": "InuYasha Movie 2: Kagami no Naka no Mugenjou",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "InuYasha the Movie 2: The Castle Beyond the Looking Glass",
+        "jw_id": "ts21034",
+        "jw_title": "Inuyasha",
+        "jw_path": "/de/Serie/Inuyasha",
+        "match_confidence": "token",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GJWU2E33D"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [
+          {
+            "provider": "rlm",
+            "name": "RTL+ Max (Amazon Channel)",
+            "tier": "channel_candidate",
+            "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8871598-c612-41b2-b573-4d8ea2e4036e"
+          }
+        ],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d329cf1f-8542-4b1f-a45a-a7196729be49"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "amz",
+            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+            "tier": "other",
+            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d8a7d1df-bec0-49c3-81d8-dde91ee63f64"
+          },
+          {
+            "provider": "rps",
+            "name": "RTL+",
+            "tier": "other",
+            "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+            "url": "https://plus.rtl.de/video-tv/serien/inuyasha-1062246"
+          }
+        ],
+        "buy_physical_offers": [
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-23842124)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fdvd%2Fmasashi_ikeda_yasunao_aoki-inuyasha_tv_serie_box_1-23842124-produkt-details.html)"
+          },
+          {
+            "provider": "vdb",
+            "name": "Videobuster (Kauf/Leihe)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.videobuster.de/dvd-bluray-verleih/74415/inuyasha-the-movie-1-affections-touching-across-time?campaign=vb50feed#rental&rental-dvd"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1052013730"
+          },
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-34002963)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fblu_ray%2Fmasashi_ikeda_yasunao_aoki-inuyasha_tv_serie_box_7_final_arc_episoden_1_26_3_blu_rays_-34002963-produkt-details.html)"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1051701766"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 6811,
+      "title": "InuYasha: Kanketsu-hen",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "InuYasha: Kanketsu-hen",
+        "jw_id": "ts21034",
+        "jw_title": "Inuyasha",
+        "jw_path": "/de/Serie/Inuyasha",
+        "match_confidence": "token",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GJWU2E33D"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [
+          {
+            "provider": "rlm",
+            "name": "RTL+ Max (Amazon Channel)",
+            "tier": "channel_candidate",
+            "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8871598-c612-41b2-b573-4d8ea2e4036e"
+          }
+        ],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d329cf1f-8542-4b1f-a45a-a7196729be49"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "amz",
+            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+            "tier": "other",
+            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d8a7d1df-bec0-49c3-81d8-dde91ee63f64"
+          },
+          {
+            "provider": "rps",
+            "name": "RTL+",
+            "tier": "other",
+            "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+            "url": "https://plus.rtl.de/video-tv/serien/inuyasha-1062246"
+          }
+        ],
+        "buy_physical_offers": [
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-23842124)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fdvd%2Fmasashi_ikeda_yasunao_aoki-inuyasha_tv_serie_box_1-23842124-produkt-details.html)"
+          },
+          {
+            "provider": "vdb",
+            "name": "Videobuster (Kauf/Leihe)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.videobuster.de/dvd-bluray-verleih/74415/inuyasha-the-movie-1-affections-touching-across-time?campaign=vb50feed#rental&rental-dvd"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1052013730"
+          },
+          {
+            "provider": "hgl",
+            "name": "Hugendubel (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://pdt.tradedoubler.com/click?a(2850890)p(249407)product(108906-34002963)ttid(3)url(https%3A%2F%2Fwww.hugendubel.de%2Fde%2Fblu_ray%2Fmasashi_ikeda_yasunao_aoki-inuyasha_tv_serie_box_7_final_arc_episoden_1_26_3_blu_rays_-34002963-produkt-details.html)"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1051701766"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 37497,
+      "title": "Irozuku Sekai no Ashita kara",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Irozuku Sekai no Ashita kara",
+        "jw_id": "ts84286",
+        "jw_title": "Die Welt in allen Farben: Iroduku",
+        "jw_path": "/de/Serie/Se-dukuShi-Jie-noMing-Ri-kara",
+        "match_confidence": "token",
         "verdict": "hit_channel",
         "my_direct_hits": [],
         "my_channel_hits": [
@@ -860,36 +728,36 @@
             "name": "aniverse (Prime Channel)",
             "tier": "channel",
             "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d6a43d1e-936e-4443-a719-cc30976c3ea7"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e587021e-1402-459e-b3fe-415f901b7191"
           }
         ],
         "channel_candidates": [],
         "crunchyroll_channel_caveat": [],
         "adn_channel_caveat": [],
-        "legal_de_other_providers": [
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
           {
-            "provider": "amz",
-            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
-            "tier": "other",
-            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.da49e65d-5b70-4775-9d0f-95ef3d9acb78"
+            "provider": "vdb",
+            "name": "Videobuster (Kauf/Leihe)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.videobuster.de/dvd-bluray-verleih/623614/iroduku-die-welt-in-allen-farben?campaign=vb50feed#rental&rental-dvd"
           }
         ],
-        "buy_physical_offers": [],
         "de_legal_availability": true
       },
       "errors": []
     },
     {
-      "mal_id": 40230,
-      "title": "Housekishou Richard-shi no Nazo Kantei",
+      "mal_id": 65437,
+      "title": "Isekai Douraku ni Akitara",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Housekishou Richard-shi no Nazo Kantei",
-        "jw_id": "ts221850",
-        "jw_title": "The Case Files of Jeweler Richard",
-        "jw_path": "/de/Serie/Bao-Shi-Shang-richiyadoShi-noMi-Jian-Ding",
-        "match_confidence": "exact",
+        "searched_as": "Isekai Douraku ni Akitara",
+        "jw_id": "ts58032",
+        "jw_title": "In Another World With My Smartphone",
+        "jw_path": "/de/Serie/In-Another-World-With-My-Smartphone",
+        "match_confidence": "token",
         "verdict": "hit_direct",
         "my_direct_hits": [
           {
@@ -897,7 +765,7 @@
             "name": "Crunchyroll",
             "tier": "direct",
             "note": null,
-            "url": "https://www.crunchyroll.com/watch/GRW4WWDMY"
+            "url": "https://www.crunchyroll.com/watch/GPWUK51VP"
           }
         ],
         "my_channel_hits": [],
@@ -908,7 +776,337 @@
             "name": "Crunchyroll (Amazon-Channel)",
             "tier": "cr_channel_caveat",
             "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
-            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.6b6d26d9-c186-4c9d-9a46-3b985ec1df90"
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.f4b2025a-ab39-899e-0076-13f8d333772f"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "amz",
+            "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+            "tier": "other",
+            "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b4b2024f-30b8-767c-d10f-c5adb439d72f"
+          }
+        ],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B07HBBZNGJ?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0CKWG816B?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1069899003"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811261866&a=400165&m=14584"
+          },
+          {
+            "provider": "bue",
+            "name": "Bücher.de (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.awin1.com/pclick.php?p=43811261867&a=400165&m=14584"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 34420,
+      "title": "Isekai Izakaya: Koto Aitheria no Izakaya Nobu",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Isekai Izakaya: Koto Aitheria no Izakaya Nobu",
+        "jw_id": "ts80099",
+        "jw_title": "Isekai Izakaya - Japanese Food From Another World",
+        "jw_path": "/de/Serie/Yi-Shi-Jie-Ju-Jiu-Wu-Gu-Du-aiterianoJu-Jiu-Wu-nobu",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GRVDW2MDR"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 63912,
+      "title": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu Ult",
+      "status": "plan_to_watch",
+      "result": {
+        "verdict": "no_match"
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 60253,
+      "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+        "jw_id": "ts456523",
+        "jw_title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 49220,
+      "title": "Isekai Ojisan",
+      "status": "on_hold",
+      "result": {
+        "searched_as": "Isekai Ojisan",
+        "jw_id": "ts296291",
+        "jw_title": "Uncle from Another World",
+        "jw_path": "/de/Serie/Uncle-from-Another-World",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "nfx",
+            "name": "Netflix",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.netflix.com/title/81499847"
+          },
+          {
+            "provider": "nfa",
+            "name": "Netflix (Standard with Ads)",
+            "tier": "direct",
+            "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+            "url": "https://www.netflix.com/title/81499847"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 62808,
+      "title": "Isshiki-san wa Koi wo Shiritai.",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Isshiki-san wa Koi wo Shiritai.",
+        "jw_id": "ts521416",
+        "jw_title": "Isshiki-san Wants to Know Love",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 63254,
+      "title": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi, Yami Healer toshite Tanoshiku Ikiru 2nd Season",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi, Yami Healer toshite Tanoshiku Ikiru 2nd Season",
+        "jw_id": "ts456620",
+        "jw_title": "The Brilliant Healer's New Life in the Shadows",
+        "jw_path": "/de/Serie/the-brilliant-healers-new-life-in-the-shadows",
+        "match_confidence": "token",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/G0DUMXG9D"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 21327,
+      "title": "Isshuukan Friends.",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Isshuukan Friends.",
+        "jw_id": "ts21381",
+        "jw_title": "One Week Friends",
+        "jw_path": "/de/Serie/One-Week-Friends",
+        "match_confidence": "exact",
+        "verdict": "no_stream_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1056963769"
+          }
+        ],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 37286,
+      "title": "It's My Life",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "It's My Life",
+        "jw_id": "ts85288",
+        "jw_title": "It's My Life",
+        "jw_path": null,
+        "match_confidence": null,
+        "verdict": "no_hit",
+        "my_direct_hits": [],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [],
+        "de_legal_availability": false
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 3731,
+      "title": "Itazura na Kiss",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Itazura na Kiss",
+        "jw_id": "ts42500",
+        "jw_title": "Itazura na Kiss: Love in Tokyo",
+        "jw_path": "/de/Serie/itazuranaKiss-Love-in-TOKYO",
+        "match_confidence": "token",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/G619NDZGY"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b3a444b1-d717-44dc-bb21-3bc75d994f25"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [
+          {
+            "provider": "vik",
+            "name": "Rakuten Viki (nicht abonniert)",
+            "tier": "other",
+            "note": null,
+            "url": "https://www.viki.com/videos/1027821v-mischievous-kiss-love-in-tokyo-episode-1"
+          }
+        ],
+        "buy_physical_offers": [],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 36220,
+      "title": "Itsudatte Bokura no Koi wa 10 cm Datta.",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Itsudatte Bokura no Koi wa 10 cm Datta.",
+        "jw_id": "ts75774",
+        "jw_title": "Our love has always been 10 centimeters apart.",
+        "jw_path": "/de/Serie/itsudatsutePu-ranoLian-ha10senchidatsuta",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GY5V454KY"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b52c1f77-7ef7-4eaa-a3ce-4d4ecda1ce2f"
           }
         ],
         "adn_channel_caveat": [],
@@ -919,23 +1117,113 @@
       "errors": []
     },
     {
-      "mal_id": 431,
-      "title": "Howl no Ugoku Shiro",
+      "mal_id": 62469,
+      "title": "Izure Saikyou no Renkinjutsushi? 2nd Season",
       "status": "plan_to_watch",
       "result": {
-        "verdict": "no_match"
+        "searched_as": "Izure Saikyou no Renkinjutsushi? 2nd Season",
+        "jw_id": "ts449338",
+        "jw_title": "Possibly the Greatest Alchemist of All Time",
+        "jw_path": "/de/Serie/possibly-the-greatest-alchemist-of-all-time",
+        "match_confidence": "token",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GG1UX57PQ"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d1732819-dd32-4dcb-b5bb-4f7a3fc40a6e"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0GJ6ZJ1L9?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          },
+          {
+            "provider": "thl",
+            "name": "Thalia (Disc)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.thalia.de/shop/home/artikeldetails/A1077740925"
+          }
+        ],
+        "de_legal_availability": true
       },
       "errors": []
     },
     {
-      "mal_id": 63469,
-      "title": "Hyakki Yakoushou",
+      "mal_id": 40530,
+      "title": "Jaku-Chara Tomozaki-kun",
       "status": "plan_to_watch",
       "result": {
-        "searched_as": "Hyakki Yakoushou",
-        "jw_id": "ts526733",
-        "jw_title": "Beyond Twilight",
-        "jw_path": null,
+        "searched_as": "Jaku-Chara Tomozaki-kun",
+        "jw_id": "ts225135",
+        "jw_title": "Jaku-chara Tomozaki-kun",
+        "jw_path": "/de/Serie/Bottom-Tier-Character-Tomozaki",
+        "match_confidence": "exact",
+        "verdict": "hit_direct",
+        "my_direct_hits": [
+          {
+            "provider": "cru",
+            "name": "Crunchyroll",
+            "tier": "direct",
+            "note": null,
+            "url": "https://www.crunchyroll.com/watch/GG1U203G2"
+          }
+        ],
+        "my_channel_hits": [],
+        "channel_candidates": [],
+        "crunchyroll_channel_caveat": [
+          {
+            "provider": "cra",
+            "name": "Crunchyroll (Amazon-Channel)",
+            "tier": "cr_channel_caveat",
+            "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+            "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.88a784a8-1334-4ca5-8cd9-9d40b88089ed"
+          }
+        ],
+        "adn_channel_caveat": [],
+        "legal_de_other_providers": [],
+        "buy_physical_offers": [
+          {
+            "provider": "adb",
+            "name": "Amazon (Kauf)",
+            "tier": "buy_physical",
+            "note": null,
+            "url": "https://www.amazon.de/dp/B0BZ7S5MZR?tag=movie0c6-21&linkCode=osi&th=1&psc=1"
+          }
+        ],
+        "de_legal_availability": true
+      },
+      "errors": []
+    },
+    {
+      "mal_id": 228,
+      "title": "Jigoku Shoujo",
+      "status": "plan_to_watch",
+      "result": {
+        "searched_as": "Jigoku Shoujo",
+        "jw_id": "ts27064",
+        "jw_title": "Hell Girl",
+        "jw_path": "/de/Serie/hell-girl",
         "match_confidence": null,
         "verdict": "no_hit",
         "my_direct_hits": [],
@@ -951,17 +1239,17 @@
     }
   ],
   "cycle_hits_summary": {
-    "hit_direct": 153,
+    "hit_direct": 167,
     "de_legal_only": 4,
-    "hit_adn_channel_caveat": 12,
-    "hit_channel": 16,
+    "hit_adn_channel_caveat": 13,
+    "hit_channel": 17,
     "hit_cr_channel_caveat": 2
   },
   "cycle_progress": {
-    "processed": 330,
-    "of": 994,
-    "remaining": 664,
-    "eta_runs": 23
+    "processed": 360,
+    "of": 996,
+    "remaining": 636,
+    "eta_runs": 22
   },
   "cycle_hits": {
     "1": {
@@ -994,6 +1282,60 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "249": {
+      "title": "InuYasha",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Inuyasha",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GJWU2E33D"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [
+        {
+          "provider": "rlm",
+          "name": "RTL+ Max (Amazon Channel)",
+          "tier": "channel_candidate",
+          "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8871598-c612-41b2-b573-4d8ea2e4036e"
+        }
+      ],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d329cf1f-8542-4b1f-a45a-a7196729be49"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d8a7d1df-bec0-49c3-81d8-dde91ee63f64"
+        },
+        {
+          "provider": "rps",
+          "name": "RTL+",
+          "tier": "other",
+          "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+          "url": "https://plus.rtl.de/video-tv/serien/inuyasha-1062246"
+        }
+      ]
+    },
     "356": {
       "title": "Fate/stay night",
       "mal_status": "plan_to_watch",
@@ -1022,6 +1364,114 @@
           "tier": "other",
           "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e448d09a-170f-4075-903d-7c8d2e648dae"
+        }
+      ]
+    },
+    "450": {
+      "title": "InuYasha Movie 2: Kagami no Naka no Mugenjou",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Inuyasha",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GJWU2E33D"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [
+        {
+          "provider": "rlm",
+          "name": "RTL+ Max (Amazon Channel)",
+          "tier": "channel_candidate",
+          "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8871598-c612-41b2-b573-4d8ea2e4036e"
+        }
+      ],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d329cf1f-8542-4b1f-a45a-a7196729be49"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d8a7d1df-bec0-49c3-81d8-dde91ee63f64"
+        },
+        {
+          "provider": "rps",
+          "name": "RTL+",
+          "tier": "other",
+          "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+          "url": "https://plus.rtl.de/video-tv/serien/inuyasha-1062246"
+        }
+      ]
+    },
+    "452": {
+      "title": "InuYasha Movie 1: Toki wo Koeru Omoi",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Inuyasha",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GJWU2E33D"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [
+        {
+          "provider": "rlm",
+          "name": "RTL+ Max (Amazon Channel)",
+          "tier": "channel_candidate",
+          "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8871598-c612-41b2-b573-4d8ea2e4036e"
+        }
+      ],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d329cf1f-8542-4b1f-a45a-a7196729be49"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d8a7d1df-bec0-49c3-81d8-dde91ee63f64"
+        },
+        {
+          "provider": "rps",
+          "name": "RTL+",
+          "tier": "other",
+          "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+          "url": "https://plus.rtl.de/video-tv/serien/inuyasha-1062246"
         }
       ]
     },
@@ -1280,6 +1730,45 @@
         }
       ]
     },
+    "3731": {
+      "title": "Itazura na Kiss",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Itazura na Kiss: Love in Tokyo",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G619NDZGY"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b3a444b1-d717-44dc-bb21-3bc75d994f25"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "vik",
+          "name": "Rakuten Viki (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://www.viki.com/videos/1027821v-mischievous-kiss-love-in-tokyo-episode-1"
+        }
+      ]
+    },
     "5081": {
       "title": "Bakemonogatari",
       "mal_status": "plan_to_watch",
@@ -1431,6 +1920,60 @@
           "tier": "other",
           "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.8bf1d687-9699-416d-9abc-f381b35eea24"
+        }
+      ]
+    },
+    "6811": {
+      "title": "InuYasha: Kanketsu-hen",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Inuyasha",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GJWU2E33D"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [
+        {
+          "provider": "rlm",
+          "name": "RTL+ Max (Amazon Channel)",
+          "tier": "channel_candidate",
+          "note": "RTL+-Prime-Channel (Offer-URL watch.amazon.de): Katalogabweichung moeglich, Fund != RTL+-direct. Video-Ebene im Prime-Check verifizieren.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e8871598-c612-41b2-b573-4d8ea2e4036e"
+        }
+      ],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d329cf1f-8542-4b1f-a45a-a7196729be49"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d8a7d1df-bec0-49c3-81d8-dde91ee63f64"
+        },
+        {
+          "provider": "rps",
+          "name": "RTL+",
+          "tier": "other",
+          "note": "RTL+-Abo-Dienst (Offer-URL plus.rtl.de); nicht abonniert -> Re-Lizenz-Monitoring-Signal.",
+          "url": "https://plus.rtl.de/video-tv/serien/inuyasha-1062246"
         }
       ]
     },
@@ -1715,6 +2258,52 @@
           "tier": "other",
           "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.daf6279b-5a4f-4543-b7c1-e093922dfaf9"
+        }
+      ]
+    },
+    "12189": {
+      "title": "Hyouka",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Hyouka",
+      "my_direct_hits": [
+        {
+          "provider": "amp",
+          "name": "Amazon Prime Video",
+          "tier": "direct",
+          "note": null,
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.baedb50e-be46-46d1-98d4-5d9d1b3d0250"
+        }
+      ],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.baedb50e-be46-46d1-98d4-5d9d1b3d0250"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "jyn",
+          "name": "Joyn (nicht abonniert)",
+          "tier": "other",
+          "note": "Echter Streaming-Dienst ohne Sebastians Abo -> Re-Lizenz-Monitoring-Signal.",
+          "url": "https://www.joyn.de/serien/hyouka"
+        },
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.6aabe60d-6907-49d9-bf3e-92807cc65cf2"
         }
       ]
     },
@@ -2955,6 +3544,29 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "34420": {
+      "title": "Isekai Izakaya: Koto Aitheria no Izakaya Nobu",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Isekai Izakaya - Japanese Food From Another World",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GRVDW2MDR"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "34881": {
       "title": "Aho Girl",
       "mal_status": "plan_to_watch",
@@ -3145,6 +3757,37 @@
       "my_channel_hits": [],
       "channel_candidates": [],
       "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "36220": {
+      "title": "Itsudatte Bokura no Koi wa 10 cm Datta.",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Our love has always been 10 centimeters apart.",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GY5V454KY"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b52c1f77-7ef7-4eaa-a3ce-4d4ecda1ce2f"
+        }
+      ],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
@@ -3392,6 +4035,29 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.45202c1e-5f6a-41b2-98b6-aee6aa164a05"
         }
       ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "37497": {
+      "title": "Irozuku Sekai no Ashita kara",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_channel",
+      "match_confidence": "token",
+      "jw_title": "Die Welt in allen Farben: Iroduku",
+      "my_direct_hits": [],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e587021e-1402-459e-b3fe-415f901b7191"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
@@ -3818,6 +4484,37 @@
         }
       ]
     },
+    "40530": {
+      "title": "Jaku-Chara Tomozaki-kun",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Jaku-chara Tomozaki-kun",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1U203G2"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.88a784a8-1334-4ca5-8cd9-9d40b88089ed"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "40904": {
       "title": "Bokutachi no Remake",
       "mal_status": "plan_to_watch",
@@ -4217,6 +4914,36 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.3caba2c2-6ebc-4fed-8e2e-1e472d7c643c"
         }
       ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "49220": {
+      "title": "Isekai Ojisan",
+      "mal_status": "on_hold",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Uncle from Another World",
+      "my_direct_hits": [
+        {
+          "provider": "nfx",
+          "name": "Netflix",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.netflix.com/title/81499847"
+        },
+        {
+          "provider": "nfa",
+          "name": "Netflix (Standard with Ads)",
+          "tier": "direct",
+          "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+          "url": "https://www.netflix.com/title/81499847"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
@@ -6276,6 +7003,29 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "62018": {
+      "title": "Ichijouma Mankitsugurashi!",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_adn_channel_caveat",
+      "match_confidence": "token",
+      "jw_title": "Ichijōma Mankitsu Gurashi!",
+      "my_direct_hits": [],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [
+        {
+          "provider": "ada",
+          "name": "ADN (Amazon-Channel)",
+          "tier": "adn_channel_caveat",
+          "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.346ce92f-d242-4d70-9624-9e987e8f9d96"
+        }
+      ],
+      "legal_de_other_providers": []
+    },
     "62428": {
       "title": "Heika Watashi wo Wasurete Kudasai",
       "mal_status": "plan_to_watch",
@@ -6325,6 +7075,37 @@
           "tier": "cr_channel_caveat",
           "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.06d52337-b0a0-4a61-b353-fd1c35c32d25"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "62469": {
+      "title": "Izure Saikyou no Renkinjutsushi? 2nd Season",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "Possibly the Greatest Alchemist of All Time",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1UX57PQ"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d1732819-dd32-4dcb-b5bb-4f7a3fc40a6e"
         }
       ],
       "adn_channel_caveat": [],
@@ -6653,6 +7434,29 @@
         }
       ]
     },
+    "63254": {
+      "title": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi, Yami Healer toshite Tanoshiku Ikiru 2nd Season",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "The Brilliant Healer's New Life in the Shadows",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G0DUMXG9D"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "63293": {
       "title": "Hotaru no Yomeiri",
       "mal_status": "plan_to_watch",
@@ -6910,6 +7714,37 @@
           "tier": "cr_channel_caveat",
           "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9c499945-cd72-484d-ad43-7d1603c897e8"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "64254": {
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "The Iceblade Sorcerer Shall Rule the World",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G2XU0GVJ1"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.e9770b58-b8ee-433d-bf48-6f2b6169c4a4"
         }
       ],
       "adn_channel_caveat": [],
@@ -7203,6 +8038,45 @@
       ],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
+    },
+    "65437": {
+      "title": "Isekai Douraku ni Akitara",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-25T10:31:42.350Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "In Another World With My Smartphone",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GPWUK51VP"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.f4b2025a-ab39-899e-0076-13f8d333772f"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b4b2024f-30b8-767c-d10f-c5adb439d72f"
+        }
+      ]
     },
     "65496": {
       "title": "BanG Dream! Yume∞Mita (Shinsaku Animation)",
