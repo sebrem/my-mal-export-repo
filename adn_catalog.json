@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:27:55.335Z",
+  "updated": "2026-12-28T14:46:10.514Z",
   "source": "https://animationdigitalnetwork.com/de/video",
   "locale": "fr (Geo-Redirect vom Runner – vgl. adn_catalog_status.json)",
   "note": "FR-Gesamtkatalog (Superset). DE-Katalog siehe adn_catalog_de.json. Sprach-/Genre-Codes in FR-Sicht.",
@@ -285,8 +285,8 @@
       "originalTitle": "Katekyo Hitman Reborn!",
       "url": "https://animationdigitalnetwork.com/video/108-reborn",
       "urlPath": "/video/108-reborn",
-      "type": "EPS",
-      "episodeCount": 203,
+      "type": "OAV",
+      "episodeCount": 204,
       "age": "10+",
       "languages": [
         "vostf"
@@ -301,7 +301,7 @@
       "free": false,
       "simulcast": false,
       "available": true,
-      "newEpisode": false,
+      "newEpisode": true,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
@@ -970,12 +970,12 @@
         "vf"
       ],
       "genres": [
-        "Animation japonaise",
         "Comédie",
         "Drame",
         "Romance",
         "Shonen",
-        "Tranche de vie"
+        "Tranche de vie",
+        "Animation japonaise"
       ],
       "free": false,
       "simulcast": false,
@@ -988,7 +988,7 @@
         "hd"
       ],
       "basedOn": "manga",
-      "distributions": "fr,pl",
+      "distributions": "fr,de,pl",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -1197,7 +1197,7 @@
         "hd"
       ],
       "basedOn": "manga",
-      "distributions": "fr",
+      "distributions": "fr,de",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -1757,7 +1757,7 @@
         "hd"
       ],
       "basedOn": "manga",
-      "distributions": "fr,pl",
+      "distributions": "fr,de,pl",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -2067,7 +2067,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-26T11:30:00Z",
+      "nextVideoReleaseDate": "2027-01-09T11:30:00Z",
       "qualities": [
         "fhd",
         "sd",
@@ -3743,9 +3743,12 @@
       "url": "https://animationdigitalnetwork.com/video/538-inuyasha",
       "urlPath": "/video/538-inuyasha",
       "type": "EPS",
-      "episodeCount": 0,
+      "episodeCount": 167,
       "age": "10+",
-      "languages": [],
+      "languages": [
+        "vostf",
+        "vf"
+      ],
       "genres": [
         "Aventure",
         "Comédie",
@@ -3758,9 +3761,13 @@
       "free": false,
       "simulcast": false,
       "available": true,
-      "newEpisode": false,
-      "nextVideoReleaseDate": "2026-12-23T08:00:00Z",
-      "qualities": [],
+      "newEpisode": true,
+      "nextVideoReleaseDate": null,
+      "qualities": [
+        "fhd",
+        "sd",
+        "hd"
+      ],
       "basedOn": "manga",
       "distributions": "fr",
       "rating": 3,
@@ -3802,7 +3809,7 @@
     },
     {
       "id": 546,
-      "title": "Black Butler : Book of the Atlantic",
+      "title": "Black Butler: Book of the Atlantic",
       "originalTitle": "Kuroshitsuji Book of the Atlantic",
       "url": "https://animationdigitalnetwork.com/video/546-black-butler-book-of-the-atlantic",
       "urlPath": "/video/546-black-butler-book-of-the-atlantic",
@@ -3831,7 +3838,7 @@
         "hd"
       ],
       "basedOn": "manga",
-      "distributions": "fr",
+      "distributions": "fr,de",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -6898,7 +6905,7 @@
       "free": true,
       "simulcast": true,
       "available": true,
-      "newEpisode": true,
+      "newEpisode": false,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
@@ -8471,7 +8478,7 @@
       "free": true,
       "simulcast": true,
       "available": true,
-      "newEpisode": true,
+      "newEpisode": false,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
@@ -9426,7 +9433,7 @@
         "hd"
       ],
       "basedOn": "original",
-      "distributions": "fr",
+      "distributions": "fr,pl",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -15918,7 +15925,7 @@
         "hd"
       ],
       "basedOn": "manga",
-      "distributions": "fr,de",
+      "distributions": "fr,de,pl",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -16690,8 +16697,8 @@
       "free": false,
       "simulcast": true,
       "available": true,
-      "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-25T16:00:00Z",
+      "newEpisode": false,
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -17324,7 +17331,7 @@
     },
     {
       "id": 1336,
-      "title": "Little Busters",
+      "title": "Little Busters!",
       "originalTitle": "Little Busters!",
       "url": "https://animationdigitalnetwork.com/video/1336-little-busters",
       "urlPath": "/video/1336-little-busters",
@@ -17335,12 +17342,12 @@
         "vostf"
       ],
       "genres": [
-        "Animation japonaise",
         "Action",
         "Comédie",
         "Drame",
         "Romance",
-        "Tranche de vie"
+        "Tranche de vie",
+        "Animation japonaise"
       ],
       "free": false,
       "simulcast": false,
@@ -17353,7 +17360,7 @@
         "hd"
       ],
       "basedOn": "video-game",
-      "distributions": "fr",
+      "distributions": "fr,de",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -18662,7 +18669,7 @@
       "url": "https://animationdigitalnetwork.com/video/1381-rilakkuma",
       "urlPath": "/video/1381-rilakkuma",
       "type": "EPS",
-      "episodeCount": 37,
+      "episodeCount": 38,
       "age": "0+",
       "languages": [
         "vostf"
@@ -18675,7 +18682,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-26T01:00:00Z",
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -19849,7 +19856,7 @@
       "url": "https://animationdigitalnetwork.com/video/1428-even-the-student-council-has-its-holes",
       "urlPath": "/video/1428-even-the-student-council-has-its-holes",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "16+",
       "languages": [
         "vostf"
@@ -19864,7 +19871,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-26T17:00:00Z",
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -19925,7 +19932,7 @@
       "free": false,
       "simulcast": true,
       "available": true,
-      "newEpisode": true,
+      "newEpisode": false,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
@@ -19944,7 +19951,7 @@
       "url": "https://animationdigitalnetwork.com/video/1431-nia-liston-the-merciless-maiden",
       "urlPath": "/video/1431-nia-liston-the-merciless-maiden",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "12+",
       "languages": [
         "vostf"
@@ -19960,7 +19967,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-22T12:55:00Z",
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -19978,7 +19985,7 @@
       "url": "https://animationdigitalnetwork.com/video/1432-dragon-ball-super-beerus",
       "urlPath": "/video/1432-dragon-ball-super-beerus",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "10+",
       "languages": [
         "vostf"
@@ -19995,7 +20002,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-27T17:00:00Z",
+      "nextVideoReleaseDate": "2027-01-10T17:00:00Z",
       "qualities": [
         "fhd",
         "sd",
@@ -20013,7 +20020,7 @@
       "url": "https://animationdigitalnetwork.com/video/1433-suikoden",
       "urlPath": "/video/1433-suikoden",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "10+",
       "languages": [
         "vostf"
@@ -20028,7 +20035,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-22T14:30:00Z",
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -20046,7 +20053,7 @@
       "url": "https://animationdigitalnetwork.com/video/1434-yu-sanchi-from-yu-hachi",
       "urlPath": "/video/1434-yu-sanchi-from-yu-hachi",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "0+",
       "languages": [
         "vostf"
@@ -20059,7 +20066,7 @@
       "simulcast": false,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-25T07:00:00Z",
+      "nextVideoReleaseDate": "2027-01-08T07:00:00Z",
       "qualities": [
         "fhd",
         "sd",
@@ -20160,7 +20167,7 @@
       "free": false,
       "simulcast": false,
       "available": true,
-      "newEpisode": true,
+      "newEpisode": false,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",

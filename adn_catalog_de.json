@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T13:27:55.335Z",
+  "updated": "2026-12-28T14:46:10.514Z",
   "source": "https://animationdigitalnetwork.com/de/video",
   "note": "DE-Katalog = Filter des FR-Gesamtkatalogs auf distributions 'de'. Sprach-/Genre-Codes in FR-Sicht (vostf/vf statt vostde/vde) – DE-Sicht liefert der Show-Seiten-Check im streaming_rollcheck. Titel-IDs und URL-Pfade sind identisch.",
-  "total": 215,
+  "total": 220,
   "shows": [
     {
       "id": 22,
@@ -113,8 +113,8 @@
       "originalTitle": "Katekyo Hitman Reborn!",
       "url": "https://animationdigitalnetwork.com/video/108-reborn",
       "urlPath": "/video/108-reborn",
-      "type": "EPS",
-      "episodeCount": 203,
+      "type": "OAV",
+      "episodeCount": 204,
       "age": "10+",
       "languages": [
         "vostf"
@@ -129,7 +129,7 @@
       "free": false,
       "simulcast": false,
       "available": true,
-      "newEpisode": false,
+      "newEpisode": true,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
@@ -353,6 +353,78 @@
       "ratingsCount": 10
     },
     {
+      "id": 248,
+      "title": "Bakuman",
+      "originalTitle": "Bakuman",
+      "url": "https://animationdigitalnetwork.com/video/248-bakuman",
+      "urlPath": "/video/248-bakuman",
+      "type": "EPS",
+      "episodeCount": 75,
+      "age": "12+",
+      "languages": [
+        "vostf",
+        "vf"
+      ],
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Romance",
+        "Shonen",
+        "Tranche de vie",
+        "Animation japonaise"
+      ],
+      "free": false,
+      "simulcast": false,
+      "available": true,
+      "newEpisode": false,
+      "nextVideoReleaseDate": null,
+      "qualities": [
+        "fhd",
+        "sd",
+        "hd"
+      ],
+      "basedOn": "manga",
+      "distributions": "fr,de,pl",
+      "rating": 3,
+      "ratingsCount": 10
+    },
+    {
+      "id": 273,
+      "title": "Black Butler",
+      "originalTitle": "Kuroshitsuji",
+      "url": "https://animationdigitalnetwork.com/video/273-black-butler-kuroshitsuji",
+      "urlPath": "/video/273-black-butler-kuroshitsuji",
+      "type": "OAV",
+      "episodeCount": 55,
+      "age": "16+",
+      "languages": [
+        "vostf",
+        "vf"
+      ],
+      "genres": [
+        "Action",
+        "Comédie",
+        "Fantasy",
+        "Shonen",
+        "Thriller",
+        "Animation japonaise"
+      ],
+      "free": false,
+      "simulcast": false,
+      "available": true,
+      "newEpisode": false,
+      "nextVideoReleaseDate": null,
+      "qualities": [
+        "fhd",
+        "sd",
+        "hd"
+      ],
+      "basedOn": "manga",
+      "distributions": "fr,de",
+      "rating": 3,
+      "ratingsCount": 10
+    },
+    {
       "id": 278,
       "title": "Beyond the Boundary",
       "originalTitle": "Kyôkai no Kanata",
@@ -420,6 +492,40 @@
       ],
       "basedOn": "manga",
       "distributions": "fr,de",
+      "rating": 3,
+      "ratingsCount": 10
+    },
+    {
+      "id": 311,
+      "title": "Baby Steps",
+      "originalTitle": "Baby Steps",
+      "url": "https://animationdigitalnetwork.com/video/311-baby-steps",
+      "urlPath": "/video/311-baby-steps",
+      "type": "EPS",
+      "episodeCount": 50,
+      "age": "10+",
+      "languages": [
+        "vostf"
+      ],
+      "genres": [
+        "Animation japonaise",
+        "Romance",
+        "Tranche de vie",
+        "Shonen",
+        "Sport"
+      ],
+      "free": false,
+      "simulcast": false,
+      "available": true,
+      "newEpisode": false,
+      "nextVideoReleaseDate": null,
+      "qualities": [
+        "fhd",
+        "sd",
+        "hd"
+      ],
+      "basedOn": "manga",
+      "distributions": "fr,de,pl",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -986,6 +1092,41 @@
       "ratingsCount": 10
     },
     {
+      "id": 546,
+      "title": "Black Butler: Book of the Atlantic",
+      "originalTitle": "Kuroshitsuji Book of the Atlantic",
+      "url": "https://animationdigitalnetwork.com/video/546-black-butler-book-of-the-atlantic",
+      "urlPath": "/video/546-black-butler-book-of-the-atlantic",
+      "type": "MOV",
+      "episodeCount": 1,
+      "age": "16+",
+      "languages": [
+        "vostf",
+        "vf"
+      ],
+      "genres": [
+        "Action",
+        "Comédie",
+        "Fantasy",
+        "Shonen",
+        "Animation japonaise"
+      ],
+      "free": false,
+      "simulcast": false,
+      "available": true,
+      "newEpisode": false,
+      "nextVideoReleaseDate": null,
+      "qualities": [
+        "fhd",
+        "sd",
+        "hd"
+      ],
+      "basedOn": "manga",
+      "distributions": "fr,de",
+      "rating": 3,
+      "ratingsCount": 10
+    },
+    {
       "id": 561,
       "title": "One Piece",
       "originalTitle": "One Piece",
@@ -1389,7 +1530,7 @@
       "free": true,
       "simulcast": true,
       "available": true,
-      "newEpisode": true,
+      "newEpisode": false,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
@@ -1954,7 +2095,7 @@
       "free": true,
       "simulcast": true,
       "available": true,
-      "newEpisode": true,
+      "newEpisode": false,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
@@ -4869,7 +5010,7 @@
         "hd"
       ],
       "basedOn": "manga",
-      "distributions": "fr,de",
+      "distributions": "fr,de,pl",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -5298,8 +5439,8 @@
       "free": false,
       "simulcast": true,
       "available": true,
-      "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-25T16:00:00Z",
+      "newEpisode": false,
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -5826,6 +5967,41 @@
       ],
       "basedOn": "original",
       "distributions": "fr,de,pl",
+      "rating": 3,
+      "ratingsCount": 10
+    },
+    {
+      "id": 1336,
+      "title": "Little Busters!",
+      "originalTitle": "Little Busters!",
+      "url": "https://animationdigitalnetwork.com/video/1336-little-busters",
+      "urlPath": "/video/1336-little-busters",
+      "type": "OAV",
+      "episodeCount": 47,
+      "age": "10+",
+      "languages": [
+        "vostf"
+      ],
+      "genres": [
+        "Action",
+        "Comédie",
+        "Drame",
+        "Romance",
+        "Tranche de vie",
+        "Animation japonaise"
+      ],
+      "free": false,
+      "simulcast": false,
+      "available": true,
+      "newEpisode": false,
+      "nextVideoReleaseDate": null,
+      "qualities": [
+        "fhd",
+        "sd",
+        "hd"
+      ],
+      "basedOn": "video-game",
+      "distributions": "fr,de",
       "rating": 3,
       "ratingsCount": 10
     },
@@ -6546,7 +6722,7 @@
       "url": "https://animationdigitalnetwork.com/video/1381-rilakkuma",
       "urlPath": "/video/1381-rilakkuma",
       "type": "EPS",
-      "episodeCount": 37,
+      "episodeCount": 38,
       "age": "0+",
       "languages": [
         "vostf"
@@ -6559,7 +6735,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-26T01:00:00Z",
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -7109,7 +7285,7 @@
       "url": "https://animationdigitalnetwork.com/video/1428-even-the-student-council-has-its-holes",
       "urlPath": "/video/1428-even-the-student-council-has-its-holes",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "16+",
       "languages": [
         "vostf"
@@ -7124,7 +7300,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-26T17:00:00Z",
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -7185,7 +7361,7 @@
       "free": false,
       "simulcast": true,
       "available": true,
-      "newEpisode": true,
+      "newEpisode": false,
       "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
@@ -7204,7 +7380,7 @@
       "url": "https://animationdigitalnetwork.com/video/1431-nia-liston-the-merciless-maiden",
       "urlPath": "/video/1431-nia-liston-the-merciless-maiden",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "12+",
       "languages": [
         "vostf"
@@ -7220,7 +7396,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-22T12:55:00Z",
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -7238,7 +7414,7 @@
       "url": "https://animationdigitalnetwork.com/video/1432-dragon-ball-super-beerus",
       "urlPath": "/video/1432-dragon-ball-super-beerus",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "10+",
       "languages": [
         "vostf"
@@ -7255,7 +7431,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-27T17:00:00Z",
+      "nextVideoReleaseDate": "2027-01-10T17:00:00Z",
       "qualities": [
         "fhd",
         "sd",
@@ -7273,7 +7449,7 @@
       "url": "https://animationdigitalnetwork.com/video/1433-suikoden",
       "urlPath": "/video/1433-suikoden",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "10+",
       "languages": [
         "vostf"
@@ -7288,7 +7464,7 @@
       "simulcast": true,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-22T14:30:00Z",
+      "nextVideoReleaseDate": null,
       "qualities": [
         "fhd",
         "sd",
@@ -7306,7 +7482,7 @@
       "url": "https://animationdigitalnetwork.com/video/1434-yu-sanchi-from-yu-hachi",
       "urlPath": "/video/1434-yu-sanchi-from-yu-hachi",
       "type": "EPS",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "age": "0+",
       "languages": [
         "vostf"
@@ -7319,7 +7495,7 @@
       "simulcast": false,
       "available": true,
       "newEpisode": true,
-      "nextVideoReleaseDate": "2026-12-25T07:00:00Z",
+      "nextVideoReleaseDate": "2027-01-08T07:00:00Z",
       "qualities": [
         "fhd",
         "sd",
