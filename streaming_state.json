@@ -449,7 +449,37 @@
     62811,
     32281,
     36098,
-    40595
+    40595,
+    65973,
+    38594,
+    41379,
+    61035,
+    35079,
+    22535,
+    37475,
+    7593,
+    60951,
+    64180,
+    9260,
+    31757,
+    31758,
+    2403,
+    65600,
+    28851,
+    634,
+    34934,
+    34984,
+    48643,
+    64380,
+    63709,
+    58196,
+    2155,
+    31952,
+    48742,
+    61770,
+    59361,
+    15227,
+    51958
   ],
   "cycle": 3,
   "cycle_started": "2026-12-14T19:14:16.997Z",
@@ -1473,6 +1503,45 @@
         }
       ]
     },
+    "7593": {
+      "title": "Kiss x Sis (TV)",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Kiss x Sis",
+      "my_direct_hits": [
+        {
+          "provider": "amp",
+          "name": "Amazon Prime Video",
+          "tier": "direct",
+          "note": null,
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9a7ade6e-ed6a-4705-95d1-e4815843d8ad"
+        }
+      ],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9a7ade6e-ed6a-4705-95d1-e4815843d8ad"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.d697efc3-9006-4d27-8f5c-dd3de43c4762"
+        }
+      ]
+    },
     "8425": {
       "title": "Gosick",
       "mal_status": "plan_to_watch",
@@ -2477,6 +2546,29 @@
         }
       ]
     },
+    "22535": {
+      "title": "Kiseijuu: Sei no Kakuritsu",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_adn_channel_caveat",
+      "match_confidence": "exact",
+      "jw_title": "Parasyte - The Maxim",
+      "my_direct_hits": [],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [
+        {
+          "provider": "ada",
+          "name": "ADN (Amazon-Channel)",
+          "tier": "adn_channel_caveat",
+          "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.dcf4ca9f-f50a-46da-ac39-d0c361c944a1"
+        }
+      ],
+      "legal_de_other_providers": []
+    },
     "22763": {
       "title": "Kara no Kyoukai Movie: Mirai Fukuin - Extra Chorus",
       "mal_status": "plan_to_watch",
@@ -3331,6 +3423,52 @@
         }
       ],
       "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
+    "34934": {
+      "title": "Koi to Uso",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "de_legal_only",
+      "match_confidence": "exact",
+      "jw_title": "Love and Lies",
+      "my_direct_hits": [],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "jyn",
+          "name": "Joyn (nicht abonniert)",
+          "tier": "other",
+          "note": "Echter Streaming-Dienst ohne Sebastians Abo -> Re-Lizenz-Monitoring-Signal.",
+          "url": "https://www.joyn.de/serien/love-and-lies"
+        }
+      ]
+    },
+    "34984": {
+      "title": "Koi wa Ameagari no You ni",
+      "mal_status": "watching",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_adn_channel_caveat",
+      "match_confidence": "exact",
+      "jw_title": "After the Rain",
+      "my_direct_hits": [],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [
+        {
+          "provider": "ada",
+          "name": "ADN (Amazon-Channel)",
+          "tier": "adn_channel_caveat",
+          "note": "ADN-Prime-Channel: Katalogabweichung wie beim CR-Channel möglich (cra). Fund ≠ ADN-direct.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.7b72be26-1585-4669-83e7-d0e4d8f70384"
+        }
+      ],
       "legal_de_other_providers": []
     },
     "35082": {
@@ -5169,6 +5307,37 @@
         }
       ]
     },
+    "48643": {
+      "title": "Koi wa Sekai Seifuku no Ato de",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Koi wa Sekai Seifuku no Ato de",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G31UX0MKZ"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.3a51a95f-ba5d-4e07-9483-6e14275e6af1"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "48675": {
       "title": "Kakkou no Iinazuke",
       "mal_status": "plan_to_watch",
@@ -5207,6 +5376,37 @@
           "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.1b5938eb-ce96-4786-9fd9-f30fbb3548ae"
         }
       ]
+    },
+    "48742": {
+      "title": "Kono Healer, Mendokusai",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "Don't Hurt Me, My Healer!",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/GG1U2QPK0"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.693f5a5f-e122-48b2-97db-c1b9715f7032"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
     },
     "48857": {
       "title": "Healer Girl",
@@ -5493,6 +5693,67 @@
       ],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
+    },
+    "51958": {
+      "title": "Kono Subarashii Sekai ni Bakuen wo!",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "KonoSuba - An Explosion on This Wonderful World!",
+      "my_direct_hits": [
+        {
+          "provider": "nfx",
+          "name": "Netflix",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.netflix.com/title/81684552"
+        },
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G0DUN2MJ4"
+        },
+        {
+          "provider": "nfa",
+          "name": "Netflix (Standard with Ads)",
+          "tier": "direct",
+          "note": "Netflix-Werbe-Tarif – zählt als Netflix-direct (Abo vorhanden).",
+          "url": "https://www.netflix.com/title/81684552"
+        }
+      ],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.191c0b2c-94e9-43c9-aab7-a374472e310c"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.191c0b2c-94e9-43c9-aab7-a374472e310c"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.1517f7d8-008f-4bfc-a277-5c3b5a4aacda"
+        }
+      ]
     },
     "51995": {
       "title": "Hibike! Euphonium: Ensemble Contest-hen",
@@ -7565,6 +7826,37 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "60951": {
+      "title": "Kizetsu Yuusha to Ansatsu Hime",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "exact",
+      "jw_title": "The Shy Hero and the Assassin Princesses",
+      "my_direct_hits": [
+        {
+          "provider": "cru",
+          "name": "Crunchyroll",
+          "tier": "direct",
+          "note": null,
+          "url": "https://www.crunchyroll.com/watch/G50UMDW57"
+        }
+      ],
+      "my_channel_hits": [],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [
+        {
+          "provider": "cra",
+          "name": "Crunchyroll (Amazon-Channel)",
+          "tier": "cr_channel_caveat",
+          "note": "Crunchyroll-Prime-Channel: Katalog weicht von Crunchyroll direkt ab (Nutzer-Erfahrung).",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.b8cd81f6-a881-4d33-b9ff-0ab887a27cf7"
+        }
+      ],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": []
+    },
     "61126": {
       "title": "Kimi ga Shinu made Koi wo Shitai",
       "mal_status": "plan_to_watch",
@@ -8450,6 +8742,58 @@
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
     },
+    "63709": {
+      "title": "Komekami! Girls",
+      "mal_status": "plan_to_watch",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_channel_candidate",
+      "match_confidence": "exact",
+      "jw_title": "Girls",
+      "my_direct_hits": [],
+      "my_channel_hits": [],
+      "channel_candidates": [
+        {
+          "provider": "aho",
+          "name": "Prime-Channel (aho)",
+          "tier": "channel_candidate",
+          "note": "watch.amazon.de-Signatur wie ava – Video-Ebene im Prime-Check verifizieren.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.18a9f6e2-6e09-6857-1307-1955780c1982"
+        }
+      ],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "mxx",
+          "name": "HBO Max (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://www.hbomax.com/de/en/show/2262487a-fc52-4543-901d-c07d92ad8844/s1/e1-pilot/3e43a9f7-5b22-428e-b9ba-357cb15cd99a"
+        },
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.14a9f6e1-6251-9077-c7a3-5610bafaad8e"
+        },
+        {
+          "provider": "etv",
+          "name": "MagentaTV (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://www.magenta.tv/serie/girls/staffel-1/GN_SEASON_9020354_DE_1"
+        },
+        {
+          "provider": "fmd",
+          "name": "freenet video (nicht abonniert)",
+          "tier": "other",
+          "note": null,
+          "url": "https://freenet-video.meinvod.de/girls-s01-se42539524"
+        }
+      ]
+    },
     "63735": {
       "title": "Boku no Kokoro no Yabai Yatsu 3rd Season",
       "mal_status": "plan_to_watch",
@@ -8596,6 +8940,45 @@
       ],
       "adn_channel_caveat": [],
       "legal_de_other_providers": []
+    },
+    "64180": {
+      "title": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
+      "mal_status": "watching",
+      "checked_at": "2026-12-29T10:58:05.049Z",
+      "cycle": 3,
+      "verdict": "hit_direct",
+      "match_confidence": "token",
+      "jw_title": "With Vengeance, Sincerely, Your Broken Saintness",
+      "my_direct_hits": [
+        {
+          "provider": "amp",
+          "name": "Amazon Prime Video",
+          "tier": "direct",
+          "note": null,
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9bc2d92c-4803-45c3-9f84-f83c21a51796"
+        }
+      ],
+      "my_channel_hits": [
+        {
+          "provider": "ava",
+          "name": "aniverse (Prime Channel)",
+          "tier": "channel",
+          "note": "Nutzer-verifiziert 23.10.2026 via Prime-Detailseiten.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.9bc2d92c-4803-45c3-9f84-f83c21a51796"
+        }
+      ],
+      "channel_candidates": [],
+      "crunchyroll_channel_caveat": [],
+      "adn_channel_caveat": [],
+      "legal_de_other_providers": [
+        {
+          "provider": "amz",
+          "name": "Amazon Video (Kauf/Leihe bzw. Channel-Kohorte)",
+          "tier": "other",
+          "note": "Amazon Video = transaktional/Channel-Ablage, NICHT Prime-Abo-direct. Bei Prime-Fund: Video-Ebene klären.",
+          "url": "https://watch.amazon.de/detail?gti=amzn1.dv.gti.eb859fdb-2999-4200-b95b-739c939ad5e6"
+        }
+      ]
     },
     "64254": {
       "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
