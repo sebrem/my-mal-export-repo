@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:43:18.473747+00:00",
+  "generated_at": "2026-12-29T20:09:54.828796+00:00",
   "ok": false,
   "grace_hours": 4,
   "late_alarm_hours": 8,
@@ -42,9 +42,9 @@
     },
     {
       "name": "Streaming Rollcheck",
-      "status": "late",
-      "detail": "Erfolg 2026-12-28T11:29:05Z (Run 52285592597), aber 8.2h nach Termin 2026-12-28T03:17:00+00:00 (Schwelle 8h)",
-      "expected": "2026-12-28T03:17:00+00:00"
+      "status": "ok",
+      "detail": "Erfolg 2026-12-29T10:57:37Z (Run 52505810832), +7.7h",
+      "expected": "2026-12-29T03:17:00+00:00"
     },
     {
       "name": "Theme & Seiyuu Harvest",
@@ -61,8 +61,8 @@
     {
       "name": "Anime2You Feed Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-12-28T17:04:57Z (Run 52343474169), aber 10.6h nach Termin 2026-12-28T06:30:00+00:00 (Schwelle 8h)",
-      "expected": "2026-12-28T06:30:00+00:00"
+      "detail": "Erfolg 2026-12-29T15:18:24Z (Run 52550694121), aber 8.8h nach Termin 2026-12-29T06:30:00+00:00 (Schwelle 8h)",
+      "expected": "2026-12-29T06:30:00+00:00"
     },
     {
       "name": "DE-License-Check",
