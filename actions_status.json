@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:59:03.411107+00:00",
+  "generated_at": "2027-01-01T20:04:24.974153+00:00",
   "ok": false,
   "grace_hours": 4,
   "late_alarm_hours": 8,
@@ -43,14 +43,14 @@
     {
       "name": "Streaming Rollcheck",
       "status": "ok",
-      "detail": "Erfolg 2026-12-31T10:54:44Z (Run 52951746252), +7.6h",
-      "expected": "2026-12-31T03:17:00+00:00"
+      "detail": "Erfolg 2027-01-01T11:03:59Z (Run 53129403921), +7.8h",
+      "expected": "2027-01-01T03:17:00+00:00"
     },
     {
       "name": "Theme & Seiyuu Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-12-01T23:41:46Z (Run 46772198446), aber 18.6h nach Termin 2026-12-01T05:03:00+00:00 (Schwelle 8h)",
-      "expected": "2026-12-01T05:03:00+00:00"
+      "detail": "Erfolg 2027-01-01T13:30:53Z (Run 53145375921), aber 8.5h nach Termin 2027-01-01T05:03:00+00:00 (Schwelle 8h)",
+      "expected": "2027-01-01T05:03:00+00:00"
     },
     {
       "name": "ADN Katalog Harvest",
@@ -61,8 +61,8 @@
     {
       "name": "Anime2You Feed Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-12-31T14:48:08Z (Run 52984720861), aber 8.3h nach Termin 2026-12-31T06:30:00+00:00 (Schwelle 8h)",
-      "expected": "2026-12-31T06:30:00+00:00"
+      "detail": "Erfolg 2027-01-01T15:14:02Z (Run 53157107606), aber 8.7h nach Termin 2027-01-01T06:30:00+00:00 (Schwelle 8h)",
+      "expected": "2027-01-01T06:30:00+00:00"
     },
     {
       "name": "DE-License-Check",
@@ -73,14 +73,14 @@
     {
       "name": "Staff Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-12-01T23:39:28Z (Run 46771839825), aber 18.5h nach Termin 2026-12-01T05:07:00+00:00 (Schwelle 8h)",
-      "expected": "2026-12-01T05:07:00+00:00"
+      "detail": "Erfolg 2027-01-01T13:29:18Z (Run 53145187152), aber 8.4h nach Termin 2027-01-01T05:07:00+00:00 (Schwelle 8h)",
+      "expected": "2027-01-01T05:07:00+00:00"
     },
     {
       "name": "Interest-Stacks Harvest",
       "status": "late",
-      "detail": "Erfolg 2026-12-01T23:43:45Z (Run 46772504994), aber 18.5h nach Termin 2026-12-01T05:13:00+00:00 (Schwelle 8h)",
-      "expected": "2026-12-01T05:13:00+00:00"
+      "detail": "Erfolg 2027-01-01T13:34:03Z (Run 53145732699), aber 8.4h nach Termin 2027-01-01T05:13:00+00:00 (Schwelle 8h)",
+      "expected": "2027-01-01T05:13:00+00:00"
     },
     {
       "name": "Manga Million Harvest",
