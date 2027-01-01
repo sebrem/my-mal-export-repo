@@ -71,6 +71,9 @@ jobs:
       - name: Slim-Indexe erzeugen (MAL, Session-Schutz 02.11.2026)
         run: python3 scripts/make_indexes.py --mal
 
+      - name: Uebersetzungs-Index erzeugen (id -> jp/EN/DE/Synonyme, Patch 2027-01-01)
+        run: python3 scripts/make_title_lang_index.py
+
       - name: Alias-Index erzeugen (id -> Titelvarianten, Patch 2026-11-11)
         run: python3 scripts/make_alias_index.py
 
@@ -94,6 +97,7 @@ jobs:
             git reset --hard FETCH_HEAD
             cp -a /tmp/snap/. .
             python3 scripts/make_indexes.py --mal
+            python3 scripts/make_title_lang_index.py
             git add mal_anime.json mal_manga.json mal_anime_index.json mal_manga_index.json mal_alias_index.json mal_title_lang_index.json index_manifest.json
             if git diff --cached --quiet; then
               echo "Nach Remote-Update keine Aenderung mehr - kein Push noetig"
